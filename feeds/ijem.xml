@@ -1,0 +1,453 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
+  <channel>
+    <title>International Journal of Extreme Manufacturing (IJEM)</title>
+    <link>https://iopscience.iop.org/journal/2631-7990</link>
+    <description>Recent Crossref articles from International Journal of Extreme Manufacturing (IJEM).</description>
+    <ttl>1440</ttl>
+    <atom:link href="https://raw.githubusercontent.com/Litangd/IOP-RSS/main/feeds/ijem.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Multi-material 4D printing of liquid crystal elastomer/polyimide composites with built-in circuit for programmable actuation</title>
+      <link>https://doi.org/10.1088/2631-7990/aeca88</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/2631-7990/aeca88</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Ziyao Huo</dc:creator>
+      <dc:creator>Pengyu Chen</dc:creator>
+      <dc:creator>Pei He</dc:creator>
+      <dc:creator>Chenyu Xu</dc:creator>
+      <dc:creator>Guangsheng Li</dc:creator>
+      <dc:creator>Yi Ding</dc:creator>
+      <dc:creator>Kun Yu</dc:creator>
+      <dc:creator>Jiaxin Li</dc:creator>
+      <dc:creator>Dichen Li</dc:creator>
+      <dc:creator>Jiankang He</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Ziyao Huo, Pengyu Chen, Pei He, Chenyu Xu, Guangsheng Li, Yi Ding, Kun Yu, Jiaxin Li, Dichen Li, Jiankang He&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/2631-7990/aeca88&lt;/p&gt;&lt;p&gt;Liquid crystal elastomer (LCE) has shown great potential as a smart electrothermally-responsive material for large and reversible deformation and actuation. Although great effort was made to control the deformation of LCE by regulating its molecular arrangement or incorporating conductive circuits into LCE constructs, it is still challenging for the existing strategies to realize user-defined programmable actuation. Here we present a multi-material strategy to sequentially print LCE, supporting polyimide (PI), and conductive silver paste, enabling flexible control over PI thickness, LCE molecular arrangement as well as circuit patterns in one component for complicated actuation. Owing to the robust interlayer bonding and efficient Joule heating, the 4D-printed electrothermal actuator achieves a curling deformation with a bending angle up to 856° (curvature 0.33 mm⁻¹) at a volumetric power density of 6.3 mW mm⁻³. Systematic tuning of design parameters, either individually or in combination, facilitates the fabrication of diverse electrothermal actuators with programmable capabilities spanning deformation modes, actuation magnitudes, and spatiotemporal response dynamics. Building upon this foundation, we demonstrate a curve-programmed LCE actuator fabricated via multi-material 4D printing, which achieves previously unattainable 3D complex actuation patterns for precision manipulation tasks. This advancement underscores the transformative potential of soft actuators in addressing intricate functional requirements and expanding the horizons of adaptive robotic applications.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Recent Advances in Emerging Neuromorphic Devices for Sensory and Healthcare Applications</title>
+      <link>https://doi.org/10.1088/2631-7990/aec9b0</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/2631-7990/aec9b0</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Dong Gue Roe</dc:creator>
+      <dc:creator>Seonkwon Kim</dc:creator>
+      <dc:creator>Deep Jariwala</dc:creator>
+      <dc:creator>Dong-Hwan Kim</dc:creator>
+      <dc:creator>Jeong Ho Cho</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Dong Gue Roe, Seonkwon Kim, Deep Jariwala, Dong-Hwan Kim, Jeong Ho Cho&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/2631-7990/aec9b0&lt;/p&gt;&lt;p&gt;With the growing demand for intelligent healthcare technologies, there is an increasing need for systems that can not only detect human biometric and environmental signals but also process them efficiently for diagnosis, monitoring, and therapeutic application. Emerging neuromorphic devices offer a promising route toward such systems by emulating key functions of biological nervous systems, including analog signal transduction, synaptic plasticity, memory, and parallel computation. These characteristics make them especially well suited for processing sensor derived analog signals and supporting artificial intelligence (AI) driven computation. As a result, neuromorphic devices are being actively explored for applications ranging from direct sensor signal processing in recognition and diagnostic systems to neuroprosthetic technologies. This Review summarizes recent advances in emerging neuromorphic devices for sensory and healthcare applications. First, we discuss artificial sensory systems, including visual, tactile, olfactory, chemical, auditory, and multimodal platforms, with emphasis on their device structures, operating mechanisms, and application specific advantages. We then review neuromorphic diagnostic systems that process biosignals such as electrocardiography, electromyography, and electroencephalography, as well as other healthcare related signals, for recognition and disease monitoring tasks. Recent progress in neuroprosthetic and biohybrid applications is also discussed, highlighting the potential of neuromorphic devices as functional interfaces with biological tissues and neural pathways. Finally, we outline the key challenges and future opportunities associated with device reliability, scalability, biocompatibility, system integration, and clinical translation. This Review aims to provide a comprehensive perspective on how emerging neuromorphic devices can contribute to next generation sensory, diagnostic, and healthcare systems.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Sliding Ferroelectric Tunnel Junctions with a Tunnelling Electroresistance Ratio over 107</title>
+      <link>https://doi.org/10.1088/2631-7990/aec746</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/2631-7990/aec746</guid>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Yongshuai Wang</dc:creator>
+      <dc:creator>Qing Zhang</dc:creator>
+      <dc:creator>Dechao Geng</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Yongshuai Wang, Qing Zhang, Dechao Geng&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/2631-7990/aec746&lt;/p&gt;&lt;p&gt;The growing disparity between computing speed and memory bandwidth has made data shuttling between logic and storage a dominant contributor to chip-level energy dissipation and latency. Two-terminal nonvolatile memories that can be written and read in place are therefore highly desirable, and ferroelectric tunnel junctions (FTJs), in which flipping the polarization of a ferroelectric barrier alters their tunnelling conductance, represent one of the most compact embodiments of this idea. The appeal of FTJs lies in combining non-destructive resistive readout with a simple vertical geometry, but their practical adoption has been held back by a stubborn materials dilemma: the very switching mechanisms that produce a large readout contrast tend to damage the device, while the mechanisms that survive endless cycling tend to produce only a feeble readout signal.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Achieving aluminum-comparable fatigue performance in as-cast magnesium alloy through trace nanoparticle reinforcement</title>
+      <link>https://doi.org/10.1088/2631-7990/aec745</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/2631-7990/aec745</guid>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Xin Zhang</dc:creator>
+      <dc:creator>Bai-xin Dong</dc:creator>
+      <dc:creator>Hong-Yu Yang</dc:creator>
+      <dc:creator>Feng Qiu</dc:creator>
+      <dc:creator>Qi-Chuan Jiang</dc:creator>
+      <dc:creator>Lai-Chang Zhang</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Xin Zhang, Bai-xin Dong, Hong-Yu Yang, Feng Qiu, Qi-Chuan Jiang, Lai-Chang Zhang&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/2631-7990/aec745&lt;/p&gt;&lt;p&gt;Despite extensive advances in alloy design and processing technologies, achieving substantial improvement in the fatigue resistance of as-cast magnesium alloys without increasing manufacturing complexity or cost remains a major challenge. To address this problem, a trace nanoparticle reinforcement strategy without casting modification and expensive alloying additions is proposed herein, which significantly enhances both the fatigue performance and strength-ductility synergy of magnesium alloys. Through this approach, 0.3 wt% nanoparticle-modified AZ91 (0.3NP-AZ91) alloy achieves tension–compression fatigue limit of 86 MPa, a 15% improvement over the nanoparticle-free AZ91 alloy, while its fatigue life increases by 7–50 times and reaches aluminum-level comparable fatigue performance. The superior performance of 0.3NP-AZ91 is closely associated with its outstanding strength-ductility synergy together with a damage-tolerant microstructure. This work highlights the considerable potential of manufacturing-stage microstructural regulation as a robust and scalable strategy to overcome the intrinsic fatigue limitations of cast magnesium alloys, providing a versatile pathway for enhancing the performance of metallic materials and facilitating their large-scale industrial manufacturing.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Ultrafine-grained alloy with near-solidus thermal stability by scalable extreme high-speed laser cladding</title>
+      <link>https://doi.org/10.1088/2631-7990/aec63d</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/2631-7990/aec63d</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Tian-Xiang Liu</dc:creator>
+      <dc:creator>Chong Yang</dc:creator>
+      <dc:creator>Liang Zhang</dc:creator>
+      <dc:creator>Cheng Zhang</dc:creator>
+      <dc:creator>Lin Liu</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Tian-Xiang Liu, Chong Yang, Liang Zhang, Cheng Zhang, Lin Liu&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/2631-7990/aec63d&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Ultrafine-grained biodegradable Zn–Gd alloy fabricated by high-pressure torsion with enhanced strength, anti-inflammatory, antibacterial, and osteogenic properties for bone implant applications</title>
+      <link>https://doi.org/10.1088/2631-7990/aec5a3</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/2631-7990/aec5a3</guid>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Xian Tong</dc:creator>
+      <dc:creator>Yue Han</dc:creator>
+      <dc:creator>Lanxin Gu</dc:creator>
+      <dc:creator>Runqi Zhou</dc:creator>
+      <dc:creator>Shiya Zhu</dc:creator>
+      <dc:creator>Li Zhu</dc:creator>
+      <dc:creator>Yuncang Li</dc:creator>
+      <dc:creator>Zimu Shi</dc:creator>
+      <dc:creator>Cuie Wen</dc:creator>
+      <dc:creator>Yongsheng Zhou</dc:creator>
+      <dc:creator>Jixing Lin</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Xian Tong, Yue Han, Lanxin Gu, Runqi Zhou, Shiya Zhu, Li Zhu, Yuncang Li, Zimu Shi, Cuie Wen, Yongsheng Zhou, Jixing Lin&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/2631-7990/aec5a3&lt;/p&gt;&lt;p&gt;Alloys based on zinc (Zn) are considered suitable options for biodegradable orthopedic implants because of their machinability, favorable corrosion behavior, anti-inflammatory properties, and ability to support bone regeneration. Notably, the addition of 5 wt.% gadolinium (Gd) to Zn (Zn-5Gd, designated ZG5) significantly enhances both mechanical performance and biofunctionality. However, the underlying biofunctional mechanisms and their associated transcriptomic signatures remain poorly understood. Here, we report on a high-pressure torsion-processed ZG5 alloy with improved mechanical and biofunctional properties intended for use in guided bone-regeneration membranes. The ZG5 alloy achieved an ultimate tensile strength of 326.0 MPa and yield strength of 245.8 MPa, along with a Brinell hardness of 107.7 HB and elongation at break of 39.5%. The ZG5 alloy also exhibited an electrochemical rate of corrosion of 239 µm·y-1 and a rate of degradation of 35 µm·y-1 following immersion for 30 days in Hanks’ solution. An eightfold diluted extract of the ZG5 alloy demonstrated notably higher cell viability, osteogenic differentiation and mineralization, and anti-inflammatory activity than its pure Zn counterpart. The eightfold diluted extract of the alloy promoted osteogenesis by upregulating the Hippo and MAPK signaling pathways, and regulated inflammation by downregulating the cytokine receptor pathway. Furthermore, the ZG5 alloy displayed complete antibacterial activity under both laboratory conditions and also in vivo, along with anti-inflammatory, osteogenic, osteointegrative, and pro-angiogenic functionalities, and demonstrated biosafety in rat models of subcutaneous infection and jawbone defects.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Smart soft matter: from high-resolution fabrication to physical intelligence</title>
+      <link>https://doi.org/10.1088/2631-7990/aec487</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/2631-7990/aec487</guid>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Hanxu Chen</dc:creator>
+      <dc:creator>Mingchao Zhang</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Hanxu Chen, Mingchao Zhang&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/2631-7990/aec487&lt;/p&gt;&lt;p&gt;Soft matter, characterized by flexibility, biocompatibility, and adaptability, has been widely explored in cutting-edge technological domains, including microrobotics, biomedicine, and wearable devices. Integration with high-resolution additive manufacturing, namely three-dimensional printing, enables the bottom-up construction of complex micro-/nanostructures from a broad palette of soft materials with unprecedented spatial resolution and design freedom. Moreover, the realization of physical intelligence in soft matter requires the ability to encode structural, chemical, mechanical, and functional information into materials across multiple length scales. Herein, we first discuss the intrinsic resolution constraints of representative high-resolution fabrication techniques. Then we discuss the critical elements of physical intelligence enabled by high-resolution fabrication. Building on this, we explore the remaining challenges arising from the fabrication process and material properties. Finally, we outline the future development directions of smart soft matter with programmable physical intelligence. This perspective highlights high-resolution fabrication as a critical bridge between soft matter structuring and physical intelligence.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Balancing adaptation and stability in soft bioelectronics</title>
+      <link>https://doi.org/10.1088/2631-7990/aec339</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/2631-7990/aec339</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Janghoon Joo</dc:creator>
+      <dc:creator>Hee Kyu Lee</dc:creator>
+      <dc:creator>Wenjing Song</dc:creator>
+      <dc:creator>Cunjiang Yu</dc:creator>
+      <dc:creator>Sang Min Won</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Janghoon Joo, Hee Kyu Lee, Wenjing Song, Cunjiang Yu, Sang Min Won&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/2631-7990/aec339&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Atomic-scale edge fabrication in InSe via probe vibration processing</title>
+      <link>https://doi.org/10.1088/2631-7990/aec2b6</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/2631-7990/aec2b6</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Jiqiang Wang</dc:creator>
+      <dc:creator>Guangrui Zhao</dc:creator>
+      <dc:creator>Zihan Li</dc:creator>
+      <dc:creator>Yanquan Geng</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Jiqiang Wang, Guangrui Zhao, Zihan Li, Yanquan Geng&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/2631-7990/aec2b6&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Bioinspired humidity-driven origami microflier with programmable aerodynamic reconfiguration</title>
+      <link>https://doi.org/10.1088/2631-7990/aec2b5</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/2631-7990/aec2b5</guid>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Sen Lin</dc:creator>
+      <dc:creator>Hao Zhang</dc:creator>
+      <dc:creator>Jiuqi Sun</dc:creator>
+      <dc:creator>Xuliang Lu</dc:creator>
+      <dc:creator>Yifan Li</dc:creator>
+      <dc:creator>Chunbao Liu</dc:creator>
+      <dc:creator>Zhaohua Lin</dc:creator>
+      <dc:creator>Suqian Ma</dc:creator>
+      <dc:creator>Yunhong Liang</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Sen Lin, Hao Zhang, Jiuqi Sun, Xuliang Lu, Yifan Li, Chunbao Liu, Zhaohua Lin, Suqian Ma, Yunhong Liang&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/2631-7990/aec2b5&lt;/p&gt;&lt;p&gt;Microfliers hold considerable application potential as compact, lightweight platforms with expandable functionality, yet their flight behavior is typically constrained by device size, mass, and limited onboard power. Here, we report a humidity-driven origami microflier that integrates a hygroscopic composite film with a bioinspired autorotating architecture, thereby enabling passive aerodynamic reconfiguration. The film combines rapid humidity-triggered actuation with mechanical robustness, allowing reversible reconfiguration of the wing pitch angle under ambient humidity gradients. At low humidity, the microflier maintains a stable autorotating descent, with a terminal velocity of 0.69 m·s −1 and a spinning rate of 17.05 rad·s −1 . Upon entering a humid region, the microflier initiates wing pitch angle reconfiguration within 0.44 s and transitions to a faster descent state, thereby shortening its airborne residence time. The origami architecture also supports modular payload integration, enabling the delivery of seeds and fertilizer as well as post-landing soil pH indication. This work demonstrates a power-free strategy for adaptive descent regulation and payload delivery, with potential applications in ecological restoration, agricultural seeding, environmental monitoring, and other environment-interactive scenarios.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Advances in algorithm-driven tomographic volumetric (bio)printing toward an AI-led future</title>
+      <link>https://doi.org/10.1088/2631-7990/aec2b4</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/2631-7990/aec2b4</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Dan Ye</dc:creator>
+      <dc:creator>Yunhai Lin</dc:creator>
+      <dc:creator>Xinrong Hu</dc:creator>
+      <dc:creator>Jinpeng Chen</dc:creator>
+      <dc:creator>Liming Lian</dc:creator>
+      <dc:creator>Jia-Qi Lv</dc:creator>
+      <dc:creator>Zhuo Xiong</dc:creator>
+      <dc:creator>Guoxi Xie</dc:creator>
+      <dc:creator>Maobin Xie</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Dan Ye, Yunhai Lin, Xinrong Hu, Jinpeng Chen, Liming Lian, Jia-Qi Lv, Zhuo Xiong, Guoxi Xie, Maobin Xie&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/2631-7990/aec2b4&lt;/p&gt;&lt;p&gt;Tomographic volumetric printing (TVP) is an emerging three-dimensional (3D) technique that enables rapid, layer-free fabrication of sophisticated structures via multi-angle light projection. While tomographic volumetric bioprinting (TVBP) extends to print with living cells, allowing for fast fabrication of cell-laden 3D constructs. Our continuous work and the rapid developments on TVP/TVBP (TV(B)P) encourage us to review the current challenges faced by TV(B)P and the recent trend in algorithm-based optimization vs artificial intelligence (AI)-based optimization. This review summarizes recent algorithmic advances in TV(B)P, with emphasis on algorithmic strategies for improving printing resolution and fidelity, including optimization of light refraction, scattering, and iterative reconstruction. We further explore the emergence of AI-based TV(B)P, enabling automatic parameter optimization, adaptive exposure control, accelerated slicing, and automated quality assessment. Furthermore, we compare the differences between algorithm-based and AI-based strategies, as well as the difference between AI-driven TV(B)P, by which the system is granted autonomous decision-making power at critical stages of manufacturing, and AI-assisted TV(B)P, by which efficiency, robustness, and interpretability are enhanced without replacing existing physical or algorithmic models . In summary, this review offers insights into the future directions of AI-based TV(B)P in materials science, biomedical engineering, and advanced manufacturing.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>From Likharev’s proposal to van der Waals practice: graded-barrier selectors for three-dimensional memory</title>
+      <link>https://doi.org/10.1088/2631-7990/aec20a</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/2631-7990/aec20a</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Weiting Miao</dc:creator>
+      <dc:creator>Weili Zhen</dc:creator>
+      <dc:creator>Linfeng Sun</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Weiting Miao, Weili Zhen, Linfeng Sun&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/2631-7990/aec20a&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>High-damage-threshold metasurfaces with apertures exceeding 100 mm fabricated by spatiotemporally shaped femtosecond laser</title>
+      <link>https://doi.org/10.1088/2631-7990/aec057</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/2631-7990/aec057</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Yao Fang</dc:creator>
+      <dc:creator>Yu Meng</dc:creator>
+      <dc:creator>Li Shen</dc:creator>
+      <dc:creator>Xiong Li</dc:creator>
+      <dc:creator>Qingsong Wang</dc:creator>
+      <dc:creator>Qi Wei</dc:creator>
+      <dc:creator>Fawang Zhang</dc:creator>
+      <dc:creator>Chengjun Zhang</dc:creator>
+      <dc:creator>Lianwei Chen</dc:creator>
+      <dc:creator>Feifei Wang</dc:creator>
+      <dc:creator>Yizhang Ai</dc:creator>
+      <dc:creator>Yan Chen</dc:creator>
+      <dc:creator>Mingbo Pu</dc:creator>
+      <dc:creator>Xiangang Luo</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Yao Fang, Yu Meng, Li Shen, Xiong Li, Qingsong Wang, Qi Wei, Fawang Zhang, Chengjun Zhang, Lianwei Chen, Feifei Wang, Yizhang Ai, Yan Chen, Mingbo Pu, Xiangang Luo&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/2631-7990/aec057&lt;/p&gt;&lt;p&gt;Metasurfaces offer powerful capabilities for light field manipulation, yet their practical deployment in high-power laser systems remains limited by low laser-induced damage thresholds (LIDTs), small apertures, and low absolute conversion efficiency (ACE). Here, we demonstrate a circular Airy-like beam generator and a quarter-wave plate with high LIDTs and large apertures, which are realized through spatiotemporal and polarization co-shaping femtosecond-laser processing. By combining a temporally delayed longitudinal multi-foci strategy in the spatiotemporal domain with elliptical polarization modulation, we achieved a 22.5-fold increase in fabrication efficiency. The fabricated metasurfaces feature large apertures of up to 102 mm, with a low temperature rise of only 4.38 °C under continuous laser irradiation for 100 s at a high-power density of 24 kW·cm −2 and a high LIDT of 77 J·cm −2 for the pulsed laser (1 064 nm, 6 ns). Besides, the metasurface achieves an exceptionally high ACE exceeding 99.57% after a dual-sided anti-reflection coating. Such large-aperture, high-LIDT, and high-ACE metasurfaces offer new opportunities for high-power applications, including inertial confinement fusion, laser energy transmission, and more.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Emerging perovskite quantum dots for optoelectronic sensing–memory–computing neuromorphic systems</title>
+      <link>https://doi.org/10.1088/2631-7990/aec058</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/2631-7990/aec058</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Chen Cao</dc:creator>
+      <dc:creator>Jiarui Hua</dc:creator>
+      <dc:creator>Fangchao Li</dc:creator>
+      <dc:creator>Yamei Xiao</dc:creator>
+      <dc:creator>Chun Zhao</dc:creator>
+      <dc:creator>Kairui Chen</dc:creator>
+      <dc:creator>Qichun Zhang</dc:creator>
+      <dc:creator>Yang Li</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Chen Cao, Jiarui Hua, Fangchao Li, Yamei Xiao, Chun Zhao, Kairui Chen, Qichun Zhang, Yang Li&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/2631-7990/aec058&lt;/p&gt;&lt;p&gt;With the explosive development of artificial intelligence (AI), unprecedented demands have been imposed on modern computing hardware. Conventional von Neumann architectures suffer from inherent data throughput and energy efficiency bottlenecks due to physical isolation between computation and memory units. In this context, a brain-inspired neuromorphic computing system enabled by emerging optoelectronic synaptic devices (OSDs) has emerged as a highly promising and transformative alternative, offering a viable pathway toward next-generation intelligent computing systems featuring parallelism, low power consumption, and high efficiency comparable to biological neural networks. Perovskite quantum dots (PQDs) exhibit exceptional optoelectronic properties, making PQDs-based OSDs (PQDs-OSDs) a research hotspot. This review summarizes recent advances in PQDs-OSDs including the material characteristics and synthesis methods of PQDs, as well as the device structures, working mechanisms, and applications of PQDs-OSDs. We systematically introduce the applications of PQDs-OSDs in brain-inspired computing and artificial vision. Furthermore, the critical challenges of stability and scalability are comprehensively discussed, providing fundamental insights for advancing the application of PQDs-OSDs in optoelectronic sensing-memory-computing neuromorphic systems.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>3D-printed triboelectric nanogenerators: materials, challenges and applications</title>
+      <link>https://doi.org/10.1088/2631-7990/aec056</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/2631-7990/aec056</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Jing Li</dc:creator>
+      <dc:creator>Ning Zhu</dc:creator>
+      <dc:creator>Yifei Wang</dc:creator>
+      <dc:creator>Maofan Zhou</dc:creator>
+      <dc:creator>Ludwig Cardon</dc:creator>
+      <dc:creator>Qijun Sun</dc:creator>
+      <dc:creator>Dagmar R. D’hooge</dc:creator>
+      <dc:creator>Mariya Edeleva</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Jing Li, Ning Zhu, Yifei Wang, Maofan Zhou, Ludwig Cardon, Qijun Sun, Dagmar R. D’hooge, Mariya Edeleva&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/2631-7990/aec056&lt;/p&gt;&lt;p&gt;Three-dimensional printing (3DP) or additive manufacturing (AM) technology offers a systematic solution for revolutionizing triboelectric nanogenerator (TENG) fabrication through multi-scale structural design and functional material integration. This review provides a systematic overview of the technological pathways, materials, challenges and core advancements in 3D-printed TENGs. The precise fabrication of TENG frameworks, molds, and functional components has been achieved primarily through fused deposition modeling (FDM) and direct ink writing (DIW). FDM constructs mechanically robust architectures using thermoplastic composites, while DIW develops high-performance devices through shear-thinning inks and multi-material coextrusion strategies, including coaxial fibers and porous gel structures. Structural optimization and heterogeneous material integration provide routes to enhance triboelectric interfacial charge density and support adaptation to application environments through application-specific geometries, encapsulation/protective interfaces, and reduced direct environmental exposure of active TENG components. The incorporation of 4D-printed dynamic structures (e.g., shape-memory polymer origami and mechanically buckling-guided pop-up devices) and hybrid energy harvesting systems (e.g., coupling TENGs with electromagnetic generators (EMGs) or piezoelectric nanogenerators (PENGs)) expands the application potential in broadband mechanical energy harvesting, adaptive sensing, and self-powered catalysis. We highlight that through innovative coordination of the material–structure–manufacturing–application relationship, 3D-printed TENGs are qualified to be the core technological enablers for scalable and distributed energy networks, intelligent Internet of Things (IoT) systems, and blue energy development, driving their large-scale implementation in smart manufacturing, flexible electronics, and environmental monitoring.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Spatiotemporal variations and control strategies for buckling deformation during laser powder bed fusion of thin-walled structures</title>
+      <link>https://doi.org/10.1088/2631-7990/aec055</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/2631-7990/aec055</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Qingyuan Yin</dc:creator>
+      <dc:creator>Huiliang Wei</dc:creator>
+      <dc:creator>Haolin Liu</dc:creator>
+      <dc:creator>Ying Zhao</dc:creator>
+      <dc:creator>Nan Kang</dc:creator>
+      <dc:creator>Yongqi Liu</dc:creator>
+      <dc:creator>Tingting Liu</dc:creator>
+      <dc:creator>Wenhe Liao</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Qingyuan Yin, Huiliang Wei, Haolin Liu, Ying Zhao, Nan Kang, Yongqi Liu, Tingting Liu, Wenhe Liao&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/2631-7990/aec055&lt;/p&gt;&lt;p&gt;Buckling deformation has been a pervasive challenge in the laser powder bed fusion (LPBF) of thin-walled structures, severely degrading dimensional fidelity and constraining the fabrication of complex components. Despite its prevalence, the spatial distribution, temporal evolution, and effective mitigation of buckling have remained poorly understood. In this study, we systematically investigated the spatiotemporal characteristics and underlying mechanisms of buckling deformation in LPBF-fabricated thin-walled structures covering a broad range of length-to-thickness ratios, geometries, and build heights. We found that buckling deformation exhibited pronounced periodicity along both the circumferential and axial directions. Its evolution proceeded through three distinct stages: thermal shrinkage, initiation of circumferential buckling associated with a concave-to-convex transition (CCT), and subsequent axial propagation. Notably, a hysteretic buckling behavior was identified, which caused false-negative signals in camera-based in situ monitoring. By combining X-ray diffraction measurements with numerical modeling, we demonstrated that buckling was codriven by thermally induced compressive stress and critical buckling conditions. Guided by these mechanistic insights, we developed practical control strategies, including auxiliary infrared heating and the introduction of infill lattice structures, which reduced the buckling amplitude from 0.96 mm to 0.045 mm. A buckling sensitivity map integrating process energy density and structural dimensions was further established to guide the design of thin-walled structures. These novel findings advance the fundamental understanding of buckling in LPBF of thin-walled structures and provide robust frameworks to mitigate buckling in the manufacturing of complex thin-walled structures.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Water–material interactions in underwater laser additive manufacturing: process physics, microstructure evolution, and performance</title>
+      <link>https://doi.org/10.1088/2631-7990/aebfda</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/2631-7990/aebfda</guid>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Mingzhi Chen</dc:creator>
+      <dc:creator>Zhiyuan Jia</dc:creator>
+      <dc:creator>Zhandong Wang</dc:creator>
+      <dc:creator>Kun Yang</dc:creator>
+      <dc:creator>Shengbiao Zhang</dc:creator>
+      <dc:creator>Guifang Sun</dc:creator>
+      <dc:creator>En-Hou Han</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Mingzhi Chen, Zhiyuan Jia, Zhandong Wang, Kun Yang, Shengbiao Zhang, Guifang Sun, En-Hou Han&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/2631-7990/aebfda&lt;/p&gt;&lt;p&gt;A harsh marine environment can cause severe surface damage to underwater infrastructure, jeopardizing its long-term reliability and necessitating in situ underwater repair. Underwater laser additive manufacturing (ULAM) is a promising technique that enables direct deposition of metallic materials on water-exposed components. Nevertheless, there is a consensus that ULAM fundamentally deviates from land-based processing owing to extreme boundary conditions such as strong optical attenuation, intensified heat dissipation, and environment-assisted chemical reactions. Despite substantial progress, a unified mechanistic understanding has not yet been established for defect formation, gas‒water interface dynamics in local dry areas, or the coupled evolution of microstructure and residual stress under the distinctive thermal conditions of ULAM. This review evaluates these disputed mechanisms. By dissecting the multiphysics coupling among the laser, melt pool, and underwater environment, we identify the principal causes of discrepancies in the existing literature. This review establishes a comprehensive process–structure–property framework that systematically links transient thermophysical phenomena to microstructural characteristics and surface degradation behavior. By delineating established knowledge from unresolved contradictions, this work highlights the critical scientific gaps and outlines research priorities for achieving controllable quality and reliable engineering deployment of the ULAM technique.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>3D-printed integrated wearable devices with wireless charging batteries and sensors for multimodal physiological monitoring</title>
+      <link>https://doi.org/10.1088/2631-7990/aebf36</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/2631-7990/aebf36</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Jiani Gong</dc:creator>
+      <dc:creator>Songze Fu</dc:creator>
+      <dc:creator>Haiwei Dou</dc:creator>
+      <dc:creator>Chi Guo</dc:creator>
+      <dc:creator>Changsong Shi</dc:creator>
+      <dc:creator>Xin Zhang</dc:creator>
+      <dc:creator>Jiaying Wang</dc:creator>
+      <dc:creator>Jiawen Zhang</dc:creator>
+      <dc:creator>Xiaolong Chen</dc:creator>
+      <dc:creator>Yunfei Chen</dc:creator>
+      <dc:creator>Zhiyang Lyu</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Jiani Gong, Songze Fu, Haiwei Dou, Chi Guo, Changsong Shi, Xin Zhang, Jiaying Wang, Jiawen Zhang, Xiaolong Chen, Yunfei Chen, Zhiyang Lyu&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/2631-7990/aebf36&lt;/p&gt;&lt;p&gt;Wearable electronics require mechanically compliant, highly integrated platforms that combine multiple functional modules to achieve continuous physiological monitoring. However, existing systems remain constrained by wired or unstable power delivery and insufficient system-level integration, leading to poor functional reliability and wearability. Here, we report a self-contained wearable device that integrates wireless charging batteries and multimodal sensors within a single flexible platform. Each functional module is structurally engineered through customized geometric designs and realized using multimaterial direct-ink-writing 3D printing, enabling high performance together with seamless structural and electrical interconnections. The integrated system consists of a rectangular wireless charging coil for efficient energy harvesting, serpentine battery electrodes for flexible energy storage, and a Hilbert-serpentine temperature sensor combined with an interdigital pressure sensor for accurate physiological signal detection. The resulting device is self-contained and skin-conformal, demonstrating real-time monitoring during daily activities, vigorous exercise, and febrile conditions. This study establishes a generalizable architecture for self-contained wearable electronics, offering a pathway toward next-generation intelligent and autonomous wearable electronics.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Multifunctional helical coaxial fiber platform enabling energy autonomy and intelligent sensing</title>
+      <link>https://doi.org/10.1088/2631-7990/aebf35</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/2631-7990/aebf35</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Liang Wei</dc:creator>
+      <dc:creator>Chao Liu</dc:creator>
+      <dc:creator>Soo Young Cho</dc:creator>
+      <dc:creator>Qijun Sun</dc:creator>
+      <dc:creator>Yixuan Fu</dc:creator>
+      <dc:creator>Rui Gu</dc:creator>
+      <dc:creator>Yao Xiong</dc:creator>
+      <dc:creator>Ziwei Huo</dc:creator>
+      <dc:creator>Jiahong Yang</dc:creator>
+      <dc:creator>Yang Liu</dc:creator>
+      <dc:creator>Jeong Ho Cho</dc:creator>
+      <dc:creator>Zhong Lin Wang</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Liang Wei, Chao Liu, Soo Young Cho, Qijun Sun, Yixuan Fu, Rui Gu, Yao Xiong, Ziwei Huo, Jiahong Yang, Yang Liu, Jeong Ho Cho, Zhong Lin Wang&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/2631-7990/aebf35&lt;/p&gt;&lt;p&gt;Multifunctional self-powered fibers demonstrate significant potential in wearable flexible electronics, human–machine interfaces, and intelligent sensory networks. A critical challenge in this field is achieving the effective integration and versatile application of various functional fibers. This study presents a novel coaxial energy fiber with multifunctionality, including energy scavenging, energy storage, and interactive applications. The fiber features a coaxial architecture that integrates an inner fiber-shaped zinc-ion supercapacitor (F-ZnSC) for energy storage and an outer spiral-yarn triboelectric nanogenerator (TENG) for energy scavenging and self-powered tactile sensors. The F-ZnSC comprises MXene-modified spiral yarn electrodes, a zinc wire anode, and a gelatin/ZnSO 4 gel electrolyte, achieving a high specific capacitance of 455 mF·cm −1 , good rate capability, and excellent cycling stability (e.g., capacitance retention for ~96.6% even after 5 000 cycles). The outer spiral-yarn TENG exhibits a high pressure sensitivity of 8 V·kPa −1 , enabling effective finger motions monitoring in real time. Combined with a deep learning algorithm, the system recognizes five distinct hand gestures with an accuracy of 96.25%, demonstrating its utility in advanced game control and human–machine interaction. Furthermore, the encapsulation layer shared by the TENG and the F-ZnSC forms an additional contact-separation mode energy harvester. Ten such devices connected in parallel yield an output power of 177.1 μW, which is sufficient to power small electronics such as watches and calculators. This work highlights the promise of the coaxial energy fiber as a versatile platform for adaptive wearable energy systems, self-powered interfaces, and intelligent sensing.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Geometry control in wire arc additive manufacturing: challenges, strategies, and future perspectives</title>
+      <link>https://doi.org/10.1088/2631-7990/aebf17</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/2631-7990/aebf17</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Junle Yang</dc:creator>
+      <dc:creator>Lei Yuan</dc:creator>
+      <dc:creator>Fengyang He</dc:creator>
+      <dc:creator>Zhonghao Chen</dc:creator>
+      <dc:creator>Donghong Ding</dc:creator>
+      <dc:creator>Zengxi Pan</dc:creator>
+      <dc:creator>Huijun Li</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Junle Yang, Lei Yuan, Fengyang He, Zhonghao Chen, Donghong Ding, Zengxi Pan, Huijun Li&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/2631-7990/aebf17&lt;/p&gt;&lt;p&gt;The deployment of autonomous artificial intelligence (AI) within complex physical systems remains a grand challenge. While intelligent manufacturing aims to address this by infusing industrial processes with real-time adaptation, the prevailing approach often involves applying machine learning (ML) to isolated, well-defined sub-problems. This component-wise strategy, however, proves insufficient for processes like wire arc additive manufacturing (WAAM), where geometric fidelity is governed by deeply coupled, multi-scale thermo-fluid dynamics that defy simple predictive modelling. Here, using WAAM as a foundational case study of a complex cyber-physical system, we provide a systematic review of the intelligent strategies required for end-to-end geometry control. We deconstruct this challenge into a unified framework spanning the full process chain—pre-deposition, in-process, and post-deposition—and map the corresponding control methods onto the critical physical scales of the bead, layer, and part. Our synthesis reveals that the primary limitations are not a lack of algorithmic novelty but rather fundamental issues of model generalisation from sparse, high-cost data and the integration of heterogeneous physical priors. This analysis points towards a necessary paradigm shift: moving from static, data-driven prediction towards dynamic, autonomous control architectures. We argue that realising the next generation of intelligent manufacturing requires a focus on integrated systems, such as physics-informed digital twins and multi-sensor fusion platforms, that can holistically manage process complexity in real time.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Three-dimensional structural engineering of Zn anodes for advanced aqueous zinc-ion batteries: mechanisms, challenges, and prospects</title>
+      <link>https://doi.org/10.1088/2631-7990/aebe84</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/2631-7990/aebe84</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Jia Jiang</dc:creator>
+      <dc:creator>Wanggen Xie</dc:creator>
+      <dc:creator>Nana Li</dc:creator>
+      <dc:creator>Binbin Guo</dc:creator>
+      <dc:creator>Ziliang Li</dc:creator>
+      <dc:creator>Honglin Chen</dc:creator>
+      <dc:creator>Ning Wang</dc:creator>
+      <dc:creator>Qingxia Liu</dc:creator>
+      <dc:creator>Funian Mo</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Jia Jiang, Wanggen Xie, Nana Li, Binbin Guo, Ziliang Li, Honglin Chen, Ning Wang, Qingxia Liu, Funian Mo&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/2631-7990/aebe84&lt;/p&gt;&lt;p&gt;Benefiting from their intrinsic safety, earth-abundant zinc resources, low manufacturing cost, and environmentally benign chemistry, aqueous zinc-based batteries have emerged as a compelling candidate for next-generation sustainable energy storage systems. Although metallic Zn anodes offer a high theoretical capacity and an advantageous redox potential, their practical application is severely hindered by interfacial instability issues, including dendritic growth, dead-Zn formation, hydrogen evolution, and corrosion, leading to poor Coulombic efficiency and limited cycling durability. While extensive research has focused on material-level optimization, the translation of lab-scale advances into commercially viable devices hinges on scalable and controllable manufacturing technologies. In this review, we address this gap by presenting a manufacturing-centric analysis of three-dimensional (3D) Zn anode engineering. We systematically evaluate how advanced manufacturing processes, including additive manufacturing, laser ablation, electrospinning, template imprinting, and electrodeposition, enable precise regulation of electrode architecture, local electric fields, and Zn 2+ transport pathways. These advantages collectively promote uniform Zn plating/stripping, suppress dendrite growth, and alleviate parasitic side reactions. This review provides a systematic overview of recent progress in topology-guided 3D Zn anodes, encompassing representative fabrication strategies. Furthermore, structure‒performance relationships across various 3D designs have been elucidated. Finally, we outline the remaining challenges and future research directions toward durable, scalable, and high-performance zinc-based energy storage.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Stress-adaptive manufacturing of a cellulose nanofiber/carbon nanotube-liquid metal dual-functional layer for dendrite-free zinc metal deposition</title>
+      <link>https://doi.org/10.1088/2631-7990/aebd25</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/2631-7990/aebd25</guid>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Meng Zhang</dc:creator>
+      <dc:creator>Han Zhang</dc:creator>
+      <dc:creator>Ting Xu</dc:creator>
+      <dc:creator>Yajing Gao</dc:creator>
+      <dc:creator>Yue Sun</dc:creator>
+      <dc:creator>Qiang Dong</dc:creator>
+      <dc:creator>Xuan Wang</dc:creator>
+      <dc:creator>Junjie Qi</dc:creator>
+      <dc:creator>Tairan Pang</dc:creator>
+      <dc:creator>Liyu Zhu</dc:creator>
+      <dc:creator>Kun Liu</dc:creator>
+      <dc:creator>Wei Liu</dc:creator>
+      <dc:creator>Chuanling Si</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Meng Zhang, Han Zhang, Ting Xu, Yajing Gao, Yue Sun, Qiang Dong, Xuan Wang, Junjie Qi, Tairan Pang, Liyu Zhu, Kun Liu, Wei Liu, Chuanling Si&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/2631-7990/aebd25&lt;/p&gt;&lt;p&gt;Zn plating/stripping continuously reconstructs the anode interface, where uncontrolled metal growth induces current-field distortion, Zn 2+ flux heterogeneity, and stress accumulation, ultimately causing dendrite growth, hydrogen evolution, corrosion, and byproduct accumulation. Herein, a manufacturable cellulose nanofiber/carbon nanotube (CNF/CNT)-GaInZn hybrid interface (CC/GaInZn) anode is reported that couples a flexible conductive fibrous scaffold with a deformable solid‒liquid biphasic interface to regulate zinc deposition across electrical, mechanical, and chemical dimensions. CNF/CNT provides a uniform local reaction environment and current distribution, which results in uniform zinc deposition. GaInZn layer reduces the nucleation barrier, suppresses the hydrogen evolution reaction, and dissipates the deposition stress. As a result, the CC/GaInZn symmetric battery operates stably for over 4 200 h at 0.5 mA·cm −2 and 0.5 mAh·cm −2 with low polarization. COMSOL simulations reveal that the CC/GaInZn layer effectively homogenizes Zn 2+ distribution, thereby enabling uniform zinc nucleation and growth. Notably, XRD residual stress analysis reveals a transition from high tensile stress to compressive stress in Zn deposits on CC/GaInZn, providing direct evidence for interfacial stress release and dendrite-suppressed Zn plating. This work demonstrates a strategy for constructing adaptive functional metal interfaces for aqueous zinc energy storage devices.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Tunable microscale assembly with ultrasound vortex tweezers</title>
+      <link>https://doi.org/10.1088/2631-7990/aebc1d</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/2631-7990/aebc1d</guid>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Wenjuan Huo</dc:creator>
+      <dc:creator>Yi Liu</dc:creator>
+      <dc:creator>Feixiang Chen</dc:creator>
+      <dc:creator>Siyuan An</dc:creator>
+      <dc:creator>Xue Jiang</dc:creator>
+      <dc:creator>Dean Ta</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Wenjuan Huo, Yi Liu, Feixiang Chen, Siyuan An, Xue Jiang, Dean Ta&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/2631-7990/aebc1d&lt;/p&gt;&lt;p&gt;Ultrasound tweezers provide a powerful approach for the contactless manipulation of microscale objects, yet achieving structurally simple platforms capable of tunable particle assembly remains challenging. Here, we introduce ultrasound vortex tweezers based on a Fresnel-spiral diffraction grating (FSDG) that converts an incident ultrasonic plane wave into a vortex beam carrying orbital angular momentum. The passive grating structure enables the generation of ultrasound vortex fields with tunable topological charge, producing ring-shaped trapping regions with adjustable spatial scales. Using this platform, we demonstrate the controllable self-rotation of individual microparticles, tunable aggregation of multiple particles, and core-shell encapsulation in bidisperse particle systems. The rotational speed of the trapped particles shows an overall increasing trend with increasing vortex order, while the aggregation and encapsulation processes can be regulated through the vortex order, driving voltage, and actuation time. These results establish ultrasound vortex tweezers as a compact and versatile strategy for tunable microscale assembly, offering new opportunities for high-precision ultrasound manipulation in materials engineering and biofabrication.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Dual-gate IGZO transistor-based time-varying reservoir computing for highly efficient human action processing</title>
+      <link>https://doi.org/10.1088/2631-7990/aebc1c</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/2631-7990/aebc1c</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Baocheng Peng</dc:creator>
+      <dc:creator>Mengtao Han</dc:creator>
+      <dc:creator>Yu Chen</dc:creator>
+      <dc:creator>Qianye Xing</dc:creator>
+      <dc:creator>Zhouyi Hui</dc:creator>
+      <dc:creator>Hangyuan Cui</dc:creator>
+      <dc:creator>Weigao Xu</dc:creator>
+      <dc:creator>Yangming Fu</dc:creator>
+      <dc:creator>Changjin Wan</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Baocheng Peng, Mengtao Han, Yu Chen, Qianye Xing, Zhouyi Hui, Hangyuan Cui, Weigao Xu, Yangming Fu, Changjin Wan&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/2631-7990/aebc1c&lt;/p&gt;&lt;p&gt;Physical reservoir computing (PRC), which leverages the intrinsic dynamics of materials, offers significant advantages for time series processing because of its low training complexity. However, most reported PRC systems suffer from fixed characteristic timescales, which limits their applicability to scenarios involving widely varying temporal dynamics. To address this issue, we demonstrate an on-chip PRC system based on a dual-gate indium gallium zinc oxide (IGZO) transistor. In this device, a modulation gate is introduced to electrically control the relaxation timescale by tuning the ionic relaxation of the electric double layer (EDL). As a result, the device enables ~3.3-fold tunable timescales and is feasible for monolithic integration. A 5-kb IGZO transistor array is fabricated and integrated with a custom field programmable gate array (FPGA) board, providing an array-level and FPGA-based demonstration of a time-varying reservoir computing (TV-RC) system. This TV-RC system enables multiple time series processing tasks, including electrocardiogram (ECG) and speech signal classification. Furthermore, human action recognition, which has not been accomplished by previous on-chip PRC systems, is validated in this system using the university of texas at dallas multimodal human action dataset (UTD-MHAD). The system achieves an average recognition accuracy of 91.85% across 27 actions. It consumes 5.15 mJ·action −1 for inference, with only 3.99 μJ·action −1 for reservoir state generation. Our design would be highly important for extending the boundaries of physical reservoir computing, especially for vision-based intelligent tasks.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Decoding nanoscale asymmetries with engineered electromagnetic nulls</title>
+      <link>https://doi.org/10.1088/2631-7990/aebc1b</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/2631-7990/aebc1b</guid>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Jinsong Zhang</dc:creator>
+      <dc:creator>Xinping Ouyang</dc:creator>
+      <dc:creator>Hao Jiang</dc:creator>
+      <dc:creator>Jian Wang</dc:creator>
+      <dc:creator>Hui Deng</dc:creator>
+      <dc:creator>Cuifang Kuang</dc:creator>
+      <dc:creator>Shuming Yang</dc:creator>
+      <dc:creator>Jinlong Zhu</dc:creator>
+      <dc:creator>Shiyuan Liu</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Jinsong Zhang, Xinping Ouyang, Hao Jiang, Jian Wang, Hui Deng, Cuifang Kuang, Shuming Yang, Jinlong Zhu, Shiyuan Liu&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/2631-7990/aebc1b&lt;/p&gt;&lt;p&gt;Conventional far-field optical microscopy fails to resolve nanoscale perturbations in symmetric nanostructures due to the diffraction limit. Here, we report a symmetry-matched Fourier phase modulation microscopy (SM-FPM 2 ), which enables the direct visualization of nanometric perturbations in symmetric nanostructures. SM-FPM 2 utilizes specifically designed binary π-phase Fourier modulation patterns to match the geometric symmetry of the target nanostructures. By converting in-phase scattering into out-of-phase interference, SM-FPM 2 creates engineered electromagnetic nulls, allowing for the high-contrast separation of subwavelength features. We experimentally demonstrate the visualization of 40 nm nanostructures spaced by 35 nm under 421 nm illumination, as well as the identification of cutting, extrusion, and particle-type defects in nanostructure assemblies. SM-FPM 2 operates in the far-field, requires neither labeling nor nonlinear effects, and integrates directly into standard bright-field microscopes. These attributes make it promising for wafer inspection, materials characterization, and biosensing, particularly for detecting structural irregularities in symmetric nanoscale assemblies.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Ultrastrong bonded metallization on non-weldable thermoset via additive manufacturing</title>
+      <link>https://doi.org/10.1088/2631-7990/aebb75</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/2631-7990/aebb75</guid>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Licheng Sun</dc:creator>
+      <dc:creator>Huihong Liu</dc:creator>
+      <dc:creator>Jiaxun Li</dc:creator>
+      <dc:creator>Yidi Wu</dc:creator>
+      <dc:creator>Zexi Wu</dc:creator>
+      <dc:creator>Hui Huang</dc:creator>
+      <dc:creator>Chun Cheng</dc:creator>
+      <dc:creator>Xiangming Wu</dc:creator>
+      <dc:creator>Weiren Zhu</dc:creator>
+      <dc:creator>Gaoqiang Chen</dc:creator>
+      <dc:creator>Peng Li</dc:creator>
+      <dc:creator>Yongbing Li</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Licheng Sun, Huihong Liu, Jiaxun Li, Yidi Wu, Zexi Wu, Hui Huang, Chun Cheng, Xiangming Wu, Weiren Zhu, Gaoqiang Chen, Peng Li, Yongbing Li&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/2631-7990/aebb75&lt;/p&gt;&lt;p&gt;The continuously increasing flight speed is the relentless pursuit of the high-speed aircraft (HSA). However, the weak bonding between metals and thermosets in HSA antennas, which are susceptible to peeling and detachment, strongly limits their capacity to bear high-speed thermal-vibrational loads. Accordingly, we pose the question that whether a multiscale interfacial interconnection strategy can provide a high-strength manufacturing solution for this hard-to-weld material combination characterized by vast physicochemical disparities. Herein, using a novel solid-state additive manufacturing (AM) strategy termed screw extrusion–plasticizing friction stir deposition (SEFSD) that allows direct metallization on thermosets substrates, we successfully achieved a multiscale-interconnected metallized thermoset comprising macroscale interlocking, microscale anchoring and nanoscale chemical bonding at the Zn/polyimide (PI) interface. We elucidated the friction-stir-driven in-situ formation mechanisms for connections at each scale and demonstrated that the composite load-bearing effect yields a lap-shear strength of (26.73 ± 2.14) MPa, remarkably surpassing the existing methods. Furthermore, the “integrated forming and joining” nature of this solid-state AM strategy highlights its great potential for fabricating robust, conformal hybrid components for advanced antennas and other related applications.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Spatiotemporal ion flux rectification via femtosecond laser-structured biomimetic shark-skin current collectors for high-performance anode-free zinc batteries</title>
+      <link>https://doi.org/10.1088/2631-7990/aebb06</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/2631-7990/aebb06</guid>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Wei Zeng</dc:creator>
+      <dc:creator>Jiaqiang Tian</dc:creator>
+      <dc:creator>Yuan Tao</dc:creator>
+      <dc:creator>Hao Wu</dc:creator>
+      <dc:creator>Bowen Chen</dc:creator>
+      <dc:creator>Dong Wu</dc:creator>
+      <dc:creator>Yanlei Hu</dc:creator>
+      <dc:creator>Jiaru Chu</dc:creator>
+      <dc:creator>Tianhong Pan</dc:creator>
+      <dc:creator>Jiawen Li</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Wei Zeng, Jiaqiang Tian, Yuan Tao, Hao Wu, Bowen Chen, Dong Wu, Yanlei Hu, Jiaru Chu, Tianhong Pan, Jiawen Li&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/2631-7990/aebb06&lt;/p&gt;&lt;p&gt;Anode-free zinc metal batteries (AFZMBs) offer exceptional energy density but suffer from poor reversibility caused by dendrite growth and parasitic reactions. Conventional 3D current collectors and interfacial coatings are often plagued by weak adhesion and poor scalability. Herein, a monolithic biomimetic shark-skin-patterned copper electrode (Bio-Cu) featuring hierarchical microgrooves is fabricated via femtosecond laser ablation. This non-thermal subtractive manufacturing mitigates native surface defects and exposes a clean architecture that facilitates intimate electrolyte wetting and homogenizes interfacial ion flux. Mechanistically, the Bio-Cu electrode synergistically regulates 3D Zn 2+ transport kinetics and interfacial electric fields. This favors compact Zn deposition with an enhanced Zn(002) orientation, thereby suppressing dendrite formation. Consequently, the Bio-Cu||Zn asymmetric cell delivers a lifespan exceeding 8 000 cycles at 10 mA·cm −2 with a 99.898% Coulombic efficiency. Notably, robust reversibility is maintained even under the stringent condition of 20 mA·cm −2 at a high areal capacity of 10 mAh·cm −2 . The Bio-Cu||Zn x MnO 2 anode-free full cell retains 80% capacity after 800 cycles at 1 A·g −1 , and the assembled pouch cells reliably power an LED display screen. Furthermore, this work demonstrates that scalable biomimetic interface engineering provides a promising route for advancing high-energy-density metal batteries toward practical operation.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Broadband geometric phase within topological complementary pairs for reconfigurable acoustic metalens</title>
+      <link>https://doi.org/10.1088/2631-7990/aebac7</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/2631-7990/aebac7</guid>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Xiujie Qian</dc:creator>
+      <dc:creator>Hanwen Zhang</dc:creator>
+      <dc:creator>Chengcheng Fu</dc:creator>
+      <dc:creator>Chuanjie Hu</dc:creator>
+      <dc:creator>Xiao Li</dc:creator>
+      <dc:creator>Changdong Chen</dc:creator>
+      <dc:creator>Yaoyao Shi</dc:creator>
+      <dc:creator>Youwen Liu</dc:creator>
+      <dc:creator>Chenkai Liu</dc:creator>
+      <dc:creator>Yangyang Fu</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Xiujie Qian, Hanwen Zhang, Chengcheng Fu, Chuanjie Hu, Xiao Li, Changdong Chen, Yaoyao Shi, Youwen Liu, Chenkai Liu, Yangyang Fu&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/2631-7990/aebac7&lt;/p&gt;&lt;p&gt;Geometric phase, arising from the cyclic evolution of orbital angular momentum (OAM) transformation, provides an effective phase manipulation mechanism for acoustic wavefront control. However, the potential of this geometric phase for broadband applications is largely unexplored, limiting the development of acoustic device applications. Here, we reveal the broadband mechanism of geometric phase generated by twisted topological complementarity pairs (TCPs) and demonstrate its capability to enable reconfigurable broadband metasurfaces. We find that the phase resolution ( ) within the TCP structure serves as a key control parameter, increasing it significantly enhances the operational bandwidth, as experimentally verified with a maximum bandwidth of approximately 1 800 Hz. Leveraging this broadband response of the geometric phase, we design and fabricate an acoustic geometric-phase metalens utilizing a TCP array, which exhibits versatile focusing functionalities, including on/off-axis focusing, needle-like focusing, and double-point focusing. This reconfigurable metalens with high-efficiency performance is observed across a wide frequency range. By decoupling functional reconfigurability from structural complexity, our work establishes a reliable manufacturing route for smart acoustic systems with a broadband response of the geometric phase, demonstrating promising application potential for extreme environments.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Multiscale damage mechanisms of polycrystalline diamond during mechanical polishing</title>
+      <link>https://doi.org/10.1088/2631-7990/aebac6</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/2631-7990/aebac6</guid>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Song Yuan</dc:creator>
+      <dc:creator>Chi Fai Cheung</dc:creator>
+      <dc:creator>Tao Liu</dc:creator>
+      <dc:creator>Shuming Yang</dc:creator>
+      <dc:creator>Chunjin Wang</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Song Yuan, Chi Fai Cheung, Tao Liu, Shuming Yang, Chunjin Wang&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/2631-7990/aebac6&lt;/p&gt;&lt;p&gt;Polycrystalline diamond (PCD) is widely used in semiconductor, optical, and thermal applications, where achieving a damage-free surface is essential. However, controlling surface/subsurface damage (SSD) remains a fundamental challenge during free-abrasives mechanical polishing (MP) of PCD. Specifically, it remains unclear how the interplay among grains, grain boundaries (GBs), and abrasives governs the material removal. To address this knowledge gap, an integrated approach combining MP experiments, tribological testing, and molecular dynamics (MD) simulations was developed. Through this combined methodology, this study presents an insight into how these processes occur in PCD during polishing. Accordingly, the critical thresholds governing SSD evolution with respect to the abrasive size and applied load are identified. The abrasive size primarily defines the roughness range, while the applied pressure controls the extent and severity of subsurface deformation and amorphization. Importantly, we demonstrate how microscale characterization provides critical feedback into the polishing process, revealing how GBs act as both stress concentrators promoting amorphization and barriers preventing intergranular stress transfer. These findings directly link microscale damage mechanisms to the macroscopic polishing outcomes, highlighting how process parameters influence SSD evolution. The MD simulations not only explain key experimental observations, such as sp 3 to sp 2 transitions, stacking fault formation, and GB-mediated crack deflection, but also provide dynamic insights into atomic-scale processes, confirming that GBs play a crucial role in SSD evolution. This study provides a solid scientific foundation for deciphering PCD polishing and optimizing process parameters to minimize SSD during free-abrasives polishing.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Electrochemical finishing of complex curved internal channels fabricated by metal additive manufacturing using a segmented multi-link cathode</title>
+      <link>https://doi.org/10.1088/2631-7990/aeba57</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/2631-7990/aeba57</guid>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Zhaoyang Song</dc:creator>
+      <dc:creator>Di Zhu</dc:creator>
+      <dc:creator>Dengyong Wang</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Zhaoyang Song, Di Zhu, Dengyong Wang&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/2631-7990/aeba57&lt;/p&gt;&lt;p&gt;The polishing of curved internal channels fabricated by metal additive manufacturing remains exceedingly challenging, primarily constrained by the limitations of the cathode structures and the intricate geometry of the internal channels. To address this issue, an electrochemical finishing method with a segmented multi-link cathode is proposed for the polishing of curved holes fabricated via selective laser melting. Simulation of the stress and offset amount revealed that the segmented multi-link cathode could flexibly bend to conform to the channel contour inside the curved hole. Moreover, the integration of the nylon brush facilitates the alignment of the center of the segmented multi-link cathode with that of the curved hole. In comparison, the monolithic twisted cathode showed a maximum offset amount of 0.21 mm, whereas the segmented multi-link cathode yielded negligible deviation. Current density distribution simulations further confirmed that a uniform side gap ensured a homogeneous current density distribution during electrochemical finishing. Such uniformity mitigates nonuniform material removal problems, such as overcut polishing and undercut polishing. Consequently, a curved hole with a diameter of 2 mm, a length of 60 mm and a curvature radius of 120 mm was successfully polished. The average surface roughness Ra was reduced from 11.36 μm to 1.59 μm. Meanwhile, the average roundness was improved from 0.138 mm (achieved via conventional electropolishing with a monolithic twisted cathode) to 0.011 mm using the proposed method. Furthermore, satisfactory finishing was achieved for spiral internal channels with variable curvature radii and reciprocal internal channels with small curvature radii. The average surface roughness Ra of the spiral and reciprocal internal channels are markedly reduced from 14.44 μm and 14.42 μm to 2.57 μm and 2.80 μm, respectively. Such a result cannot be attained using conventional electropolishing, thereby validating the superiority of the proposed method.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

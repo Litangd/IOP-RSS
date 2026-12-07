@@ -1,0 +1,399 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
+  <channel>
+    <title>Metrologia</title>
+    <link>https://iopscience.iop.org/journal/0026-1394</link>
+    <description>Recent Crossref articles from Metrologia.</description>
+    <ttl>1440</ttl>
+    <atom:link href="https://raw.githubusercontent.com/Litangd/IOP-RSS/main/feeds/metrologia.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Enhanced ranging signal design based on binary offset carrier modulation for two-way satellite time and frequency transfer</title>
+      <link>https://doi.org/10.1088/1681-7575/aec600</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/1681-7575/aec600</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Juhyun Lee</dc:creator>
+      <dc:creator>Ju-Ik Oh</dc:creator>
+      <dc:creator>Gyeong Won Choi</dc:creator>
+      <dc:creator>Young Kyu Lee</dc:creator>
+      <dc:creator>Jong Koo Lee</dc:creator>
+      <dc:creator>Sung-hoon Yang</dc:creator>
+      <dc:creator>Minji Hyun</dc:creator>
+      <dc:creator>Dai-Hyuk Yu</dc:creator>
+      <dc:creator>Myoung-Sun Heo</dc:creator>
+      <dc:creator>Joon Hyo Rhee</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Juhyun Lee, Ju-Ik Oh, Gyeong Won Choi, Young Kyu Lee, Jong Koo Lee, Sung-hoon Yang, Minji Hyun, Dai-Hyuk Yu, Myoung-Sun Heo, Joon Hyo Rhee&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1681-7575/aec600&lt;/p&gt;&lt;p&gt;Two-way satellite time and frequency transfer (TWSTFT), a primary technique for international time comparison, has long relied on direct-sequence binary phase-shift keying (DS-BPSK) modulation. It faces structural limitations: the legacy BPSK(2.5) signal, with a 2.5 Mcps chipping rate, has an autocorrelation main lobe about 400 ns wide, bounding the attainable tracking precision; operational links use only 1.6–2.5 MHz of leased transponder bandwidth; and conventional ranging-code sets retain high cross-correlation floors that restrict simultaneous multi-user operation. Within a 40 MHz bandwidth ceiling, a single-transponder-class band, and a low-cost omnidirectional-antenna deployment scenario, we propose a binary offset carrier (BOC) ranging signal with a 10 MHz subcarrier and a 10 Mcps chipping rate, BOC(10,10), that coexists spectrally with the legacy BPSK(2.5) in the same band, combined with a Best-30 code set of truncated maximal-length sequences (M-sequences). Compared with the legacy BPSK(2.5) and an equal-bandwidth BPSK(20) reference under identical receiver conditions, the proposed signal reduces the delay-locked-loop tracking jitter 3.7-fold (to 36 ps), tolerates 18 dB more co-channel interference than the legacy signal, suppresses the running-average multipath error approximately 4.0-fold at the 51 m urban budget, and limits the worst-pair maximum cross-correlation power to −30.88 dB. The proposed signal structure provides a signal-layer design basis for robust national standard-time infrastructure and for applications that demand precise time comparison.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Assessment of the calibration capability of KRISS for noble-metal thermocouples</title>
+      <link>https://doi.org/10.1088/1681-7575/aec3aa</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/1681-7575/aec3aa</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Yong-Gyoo Kim</dc:creator>
+      <dc:creator>Young Hee Lee</dc:creator>
+      <dc:creator>Sunghun Kim</dc:creator>
+      <dc:creator>Suyong Kweon</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Yong-Gyoo Kim, Young Hee Lee, Sunghun Kim, Suyong Kweon&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1681-7575/aec3aa&lt;/p&gt;&lt;p&gt;The Korea Research Institute of Standards and Science (KRISS) maintains the national temperature standards and provides high-accuracy calibration services exclusively for noble-metal thermocouples (Types R, S and B). Most industrial users prefer comparison calibration to primary fixed-point calibration because the latter is time-consuming and costly. Comparison calibrations, however, carry larger uncertainties, and values above 1100 °C must be obtained by extrapolation, which further increases the uncertainty. To establish the reliability of this practical approach, a comprehensive assessment of KRISS’s thermocouple calibration capability was undertaken. Three Type R reference thermocouples were prepared, characterized for thermoelectric inhomogeneity, and calibrated at the ITS-90 fixed points (Sn, Zn, Al, Ag, Cu), and Pd melting point realized by the KRISS cell together with selected metal–carbon eutectic points (Fe–C, Co–C and Pd–C) up to 1560 °C. The same thermocouples were then mutually intercompared in a fully automated comparison system up to 1100 °C, after which the deviation functions were extrapolated to 1600 °C. Temperature differences between the extrapolated comparison results and the independent fixed-point calibrations remained within ±0.3 °C across the entire range—substantially smaller than the expanded uncertainties assigned to routine comparison calibrations (0.8 °C from the ice point to 1100 °C and 1.6 °C from 1100 °C to 1600 °C). These results demonstrate that fixed-point-calibrated reference thermocouples can be used for routine comparison calibrations limited to 1100 °C with subsequent extrapolation to 1600 °C, while remaining fully consistent with the primary temperature scale. The combination of primary fixed-point realization, mutual inter-comparison, and validated extrapolation therefore provides a practical and fully traceable foundation for KRISS’s thermocouple calibration services.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Study on the long-term stability and consistency of realizations of the triple point of carbon dioxide</title>
+      <link>https://doi.org/10.1088/1681-7575/aec2ef</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/1681-7575/aec2ef</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Yu Liang</dc:creator>
+      <dc:creator>J T Zhang</dc:creator>
+      <dc:creator>X J Feng</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Yu Liang, J T Zhang, X J Feng&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1681-7575/aec2ef&lt;/p&gt;&lt;p&gt;The triple point of carbon dioxide (CO 2 TP) is one promising candidate for the alternative of the mercury triple point (Hg TP). The long-term stability and consistency realizing the CO 2 TP has the essential importance on the feasibility of the alternative. The experimental study described here addresses this point. In order to exclude unessential influences, we selected a single thermometer of high stability to be used in this work, spanning four years. We have constructed three cells for this study. During a four-years span, the realization of the CO 2 TP using the first cell demonstrates a long-term stability of 0.04 mK and a standard deviation of 0.04 mK. The realizations by the other two cells differ from that of the first cell by 0.02 mK and 0.08 mK, respectively. The standard deviations of measurement are less than 0.065 mK at F = 0.5, and 0.099 mK at F = 1.0 for the other two cells. The regular weighing of the cells shows minor leaks from the sample in the cell. The cumulative leakage of the first cell in the four-years span is 52 g. Nevertheless, the long-term stability exhibits no systematic drift and independence of sample mass leakage. In summary, this work demonstrates a perspective of long-term stability and consistency with the realizations of the CO 2 TP.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Luminance measurement model for high-dynamic-range imaging systems</title>
+      <link>https://doi.org/10.1088/1681-7575/aec0a6</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/1681-7575/aec0a6</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+      <dc:creator>A Ferrero</dc:creator>
+      <dc:creator>L Gevaux</dc:creator>
+      <dc:creator>C Bouroussis</dc:creator>
+      <dc:creator>M Šmíd</dc:creator>
+      <dc:creator>P Kliment</dc:creator>
+      <dc:creator>J Ledig</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; A Ferrero, L Gevaux, C Bouroussis, M Šmíd, P Kliment, J Ledig&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1681-7575/aec0a6&lt;/p&gt;&lt;p&gt;The measurements of high-contrast scenes, where there are very different levels of luminance simultaneously, is necessary for a growing number of applications in lighting. For evaluating this kind of scene, high-dynamic-range (HDR) measurements with imaging systems are required. A methodology must be established and verified to provide traceable HDR luminance measurements. A measurement model for these measurements is proposed and described, which allows traceability of HDR luminance measurements with imaging systems. This model includes the variables that need to be considered to properly evaluate the uncertainty of the measurement. The uncertainty is derived analytically from the measurement model for luminance measured at individual pixels, and the propagation of this uncertainty is considered when the average luminance across several pixels needs to be measured, including the correlations of the errors at different pixels and luminous sources in the scene. This analytical approach to the evaluation of uncertainty is important for understanding the impact of the different sources of uncertainties. The Monte Carlo approach, which is simpler and easier to implement, is also presented and discussed.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A machine-actionable knowledge model of the SI Brochure</title>
+      <link>https://doi.org/10.1088/1681-7575/aebed3</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/1681-7575/aebed3</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <dc:creator>M Gruber</dc:creator>
+      <dc:creator>J-L Hippolyte</dc:creator>
+      <dc:creator>G Dudle</dc:creator>
+      <dc:creator>S J Chalk</dc:creator>
+      <dc:creator>J R Miles</dc:creator>
+      <dc:creator>F Meynadier</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; M Gruber, J-L Hippolyte, G Dudle, S J Chalk, J R Miles, F Meynadier&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1681-7575/aebed3&lt;/p&gt;&lt;p&gt;A common understanding of measurement data is fundamental to our society and the Système International (SI) is a central foundation in that regard. To prepare the SI for upcoming decades, its underpinning knowledge model needs to be accessible by software agents for interoperable use of measurement data. In this work, the knowledge model is extracted from the SI Brochure and implemented using Semantic Web standards. In addition, web services are developed around the knowledge model to showcase and simplify the use of the developed ontology. The quality of the implementation is tested based on key questions which the knowledge model will be expected to answer.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Monte Carlo uncertainty propagation in efficiency calculations for 4 π γ counting of 134 Cs and 137 Cs</title>
+      <link>https://doi.org/10.1088/1681-7575/aebe35</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/1681-7575/aebe35</guid>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Baoji Zhu</dc:creator>
+      <dc:creator>Lingze Meng</dc:creator>
+      <dc:creator>Shunhe Yao</dc:creator>
+      <dc:creator>Yuntao Liu</dc:creator>
+      <dc:creator>Wen Xia</dc:creator>
+      <dc:creator>Mingjie Luo</dc:creator>
+      <dc:creator>Lijun Xu</dc:creator>
+      <dc:creator>Xufeng Chen</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Baoji Zhu, Lingze Meng, Shunhe Yao, Yuntao Liu, Wen Xia, Mingjie Luo, Lijun Xu, Xufeng Chen&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1681-7575/aebe35&lt;/p&gt;&lt;p&gt;4 π γ counting is an important method for radionuclide activity standardization, with relatively simple source preparation and experimental operation. However, its accuracy depends strongly on the calculated nuclide-specific total detection efficiency. The efficiency calculation involves numerous input quantities, including detector dimensions, material properties, source geometry, nuclear decay data, photon interaction cross sections, and energy threshold. A comprehensive evaluation of the uncertainties associated with these inputs therefore remains challenging. Detailed particle-transport simulations provide considerable flexibility in efficiency calculations, but become computationally intensive when embedded in a Monte Carlo uncertainty propagation procedure. In this study, the framework described in Supplement 1 to the Guide to the Expression of Uncertainty in Measurement was implemented for 4 π γ counting using a custom-built well-type NaI(Tl) detector. The principal input uncertainties were propagated through detailed particle-transport simulations based on a Geant4 model for 134 Cs and 137 Cs . The convergence of the estimated efficiency uncertainty with the number of trials was examined, and 4000 trials were adopted for each calculation. The relative standard uncertainties of the calculated total detection efficiencies were 0.15% and 0.64% for 134 Cs and 137 Cs , respectively. Activity concentrations determined by 4 π γ counting agreed with independent results obtained by 4 π β ( PC ) – γ coincidence counting and efficiency tracing. This implementation provides a practical means of evaluating detection-efficiency uncertainty in 4 π γ counting based on detailed particle-transport simulations.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Spectral irradiance and power responsivity calibrations from 200 nm to 400 nm using the new NIST Ultraviolet Spectral Comparator Facility</title>
+      <link>https://doi.org/10.1088/1681-7575/aebd9c</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/1681-7575/aebd9c</guid>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Elizabeth Gretarsson</dc:creator>
+      <dc:creator>Heather Hill</dc:creator>
+      <dc:creator>Jeanne M Houston</dc:creator>
+      <dc:creator>C. Cameron Miller</dc:creator>
+      <dc:creator>Howard W Yoon</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Elizabeth Gretarsson, Heather Hill, Jeanne M Houston, C. Cameron Miller, Howard W Yoon&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1681-7575/aebd9c&lt;/p&gt;&lt;p&gt;Ultraviolet radiation is becoming increasingly popular for applications such as germicidal disinfection and photo-polymer additive manufacturing. However, calibrations of UV detectors have been limited by relative expanded uncertainties typically larger than 2% and a lack of National Measurement Institutes that measure wavelengths from 200 nm to 250 nm because of the difficulty working in that range. The National Institute of Standards and Technology (NIST) has established a new facility that achieves diode-to-diode spectral power responsivity transfers with uncertainties of 0.1% or better across the 200 nm to 400 nm wavelength range and a relative expanded uncertainty ( k =2) of less than 1%. The Ultraviolet Spectral Comparator Facility (UVSCF) provides spectral power and spectral irradiance responsivity calibrations of detectors and filter radiometers from 200 nm to 1800 nm. Its low UV transfer uncertainties derive from a combination of common-mode rejection, nitrogen purging the ozone from the system, a careful selection of mirrors, and strategic usage of broadband optical radiation sources, including a laser-driven light source and a deuterium lamp. The measurement stability over long time periods enables spatial mapping of detectors’ responsivities using calibrated x-y motion stages, which allows the facility to directly calibrate the spectral irradiance responsivity. Spectral irradiance is a critical measurement in many UV applications, and legacy calibration methods for spectral irradiance require multiple facilities and measurements. Our detector-based spectral irradiance responsivity method determines the spectral irradiance responsivity of silicon carbide detectors with 1% relative expanded uncertainty ( k =2). Those results agreed to within 0.70% with spectrally integrated irradiance measurements using a calibrated deuterium lamp with an independent scale traceability. This novel comparison of UVC scales validates the performance and uncertainties of the UVSCF and the efficacy of scanning spectral irradiance calibrations down to 200 nm.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Day-boundary discontinuity elimination method of PPP time transfer with ‘0 to 0’ orbit and clock products</title>
+      <link>https://doi.org/10.1088/1681-7575/aebd9b</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/1681-7575/aebd9b</guid>
+      <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Siyao Wang</dc:creator>
+      <dc:creator>Yanming Guo</dc:creator>
+      <dc:creator>Runzhi Zhang</dc:creator>
+      <dc:creator>Jurica Kaponja</dc:creator>
+      <dc:creator>Nenad Sikirica</dc:creator>
+      <dc:creator>Shuaihe Gao</dc:creator>
+      <dc:creator>Yuping Gao</dc:creator>
+      <dc:creator>Rui Tu</dc:creator>
+      <dc:creator>Xiaochun Lu</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Siyao Wang, Yanming Guo, Runzhi Zhang, Jurica Kaponja, Nenad Sikirica, Shuaihe Gao, Yuping Gao, Rui Tu, Xiaochun Lu&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1681-7575/aebd9b&lt;/p&gt;&lt;p&gt;Day-boundary discontinuities at 00:00 in daily GNSS orbit and clock products can introduce nanosecond-level jumps into precise point positioning (PPP) clock estimates and degrade the continuity of station-to-station time transfer. Leveraging recently released ‘0 to 0’ products, this study proposes a new processing strategy that explicitly uses the precisely determined day-boundary jumps. The method first computes the satellite-wise orbit and clock discontinuities at 00:00 from two consecutive ‘0 to 0’ files, then distributes these jumps over a short correction interval on the second day and applies a small process noise to the ionosphere-free ambiguities so that they gradually absorb the residual boundary-induced errors. The approach is implemented within a PPP time-transfer framework and evaluated using 31 d of COD (IGS three-letter product identifier for the Center for Orbit Determination in Europe, CODE) final and GBM (IGS MGEX three-letter product identifier for the German Research Centre for Geosciences, GFZ) rapid products, together with Global Positioning System (GPS) and Galileo observations from four International GNSS Service stations forming three time-transfer links. Conventional PPP processing produces clock jumps ranging from less than 1 ns to approximately 6 ns. The proposed method effectively removes these discontinuities while preserving subsequent clock variations. For the three links, the mean absolute difference between the results at 00:00:00 and 00:00:30 decreases from 0.056–0.225 ns to 0.012–0.027 ns, corresponding to reductions of approximately 79–93%. The corrected results are also consistent with COD precise receiver-clock products within 1 ns. These findings demonstrate that the proposed strategy provides a practical way to achieve nanosecond-level continuity across day boundaries in GNSS-based time transfer.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Thermomechanical modelling and uncertainty reduction in cryogenic defined solid-angle alpha counting for primary Radon-222 standardisation</title>
+      <link>https://doi.org/10.1088/1681-7575/aeb895</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/1681-7575/aeb895</guid>
+      <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Behnam Khanbabaee</dc:creator>
+      <dc:creator>Anja Honig</dc:creator>
+      <dc:creator>Stefan Röttger</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Behnam Khanbabaee, Anja Honig, Stefan Röttger&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1681-7575/aeb895&lt;/p&gt;&lt;p&gt;In defined solid-angle (DSA) alpha counting for the primary standardisation of Radon-222 activity, cryogenic operation can modify the measurement geometry through thermomechanical deformation of the source assembly and changes in the potential extent of the deposited source. Coupled heat-transfer and thermomechanical finite-element simulations were used to investigate the influence of nickel support rod length on the source–diaphragm distance and on the radial region in which Radon-222 condensation is thermodynamically possible. Thermomechanical deformation was found to be the dominant contribution to the uncertainty of the source–diaphragm distance for the investigated configurations. Shortening the support rod reduced this contribution but increased the thermally affected source radius. These effects were propagated to the geometry factor using a GUM-compliant uncertainty analysis. Under the assumed uncertainties of the investigated geometrical parameters, the calculated relative combined standard uncertainty associated with the geometry factor decreases from approximately 0.16% for a 120 mm support rod to approximately 0.03% for a 5 mm rod. The results provide quantitative guidance for optimising cryogenic DSA source assemblies, while a complete uncertainty evaluation of the primary Radon-222 standardisation requires consideration of the actual spatial distribution of deposited activity and other measurement-model contributions.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Ytterbium lattice clock with systematic uncertainty of 1.3 × 10 −18 and instability at the 10 −19 level</title>
+      <link>https://doi.org/10.1088/1681-7575/aeb809</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/1681-7575/aeb809</guid>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Qiang Zhu</dc:creator>
+      <dc:creator>Jingran Shi</dc:creator>
+      <dc:creator>Yuechen Zhang</dc:creator>
+      <dc:creator>Xiatian Xu</dc:creator>
+      <dc:creator>Bing Wang</dc:creator>
+      <dc:creator>Dezhi Xiong</dc:creator>
+      <dc:creator>Zhuanxian Xiong</dc:creator>
+      <dc:creator>Pengcheng Fang</dc:creator>
+      <dc:creator>Qunfeng Chen</dc:creator>
+      <dc:creator>Lingxiang He</dc:creator>
+      <dc:creator>Baolong Lyu</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Qiang Zhu, Jingran Shi, Yuechen Zhang, Xiatian Xu, Bing Wang, Dezhi Xiong, Zhuanxian Xiong, Pengcheng Fang, Qunfeng Chen, Lingxiang He, Baolong Lyu&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1681-7575/aeb809&lt;/p&gt;&lt;p&gt;We report an optical lattice clock based on 171 Yb atoms with a total systematic uncertainty of 1.3 × 10 − 18 . An in-vacuum buildup cavity was employed to enhance the lattice light power. Differential frequency measurement between two identical clocks facilitates the evaluation of systematic shifts. Synchronous comparison of the two clocks reached a stability level of 2.7 × 10 − 19 in an averaging time of 216 000 s. The blackbody radiation (BBR) shield which is placed in vacuum provides a well-characterized BBR environment, enabling an uncertainty contribution of 8.7 × 10 − 19 from the BBR Stark shift. Lattice light shifts were measured at different lattice depths U , and fitted with a fourth-order polynomial of U . The zero-linear-shift frequency ν zero was determined to be 394 798 260.6(3) MHz. The lattice light shift can be controlled at an uncertainty level of 6.3 × 10 − 19 under typical operating conditions. Other systematic shifts have also been evaluated. The two clocks will be used for remote frequency comparisons between Shanghai and Wuhan.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Calibration of X-ray multimeters for half-value layer: measurement methods and uncertainty evaluation</title>
+      <link>https://doi.org/10.1088/1681-7575/aeaeeb</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/1681-7575/aeaeeb</guid>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Aino Tietäväinen</dc:creator>
+      <dc:creator>Paula Toroi</dc:creator>
+      <dc:creator>Bartel Jansen</dc:creator>
+      <dc:creator>Katy Klauenberg</dc:creator>
+      <dc:creator>Siarhei Saroka</dc:creator>
+      <dc:creator>Jaroslav Šolc</dc:creator>
+      <dc:creator>Gerd Wübbeler</dc:creator>
+      <dc:creator>Milos Zivanovic</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Aino Tietäväinen, Paula Toroi, Bartel Jansen, Katy Klauenberg, Siarhei Saroka, Jaroslav Šolc, Gerd Wübbeler, Milos Zivanovic&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1681-7575/aeaeeb&lt;/p&gt;&lt;p&gt;The first half-value layer (HVL), defined as the thickness of material required to reduce the x-ray beam intensity (air kerma) to 50%, is a key radiation quality specifier. Although HVL has been measured for decades using ionization chambers and aluminum filters, the detailed measurement procedures and associated uncertainties remain insufficiently established. With the growing use of x-ray multimeters (XMMs) capable of measuring HVL directly from the x-ray beam, reliable calibration and uncertainty evaluation are needed. This work presents a detailed approach for determining the first HVL and calibrating XMMs for RQR 2, RQR 5, and RQR 10 standard radiation qualities for radiography as defined in IEC 61 267. The uncertainty budget is structured into three steps: measured HVL, reference HVL, and HVL calibration coefficient, emphasizing the effects of ionization chamber energy dependence and field size. The reference HVLs for RQR 2, RQR 5, and RQR 10 were 1.417 mm Al, 2.570 mm Al, and 6.510 mm Al, respectively, with expanded uncertainties ( k = 2) of 1.0%, 1.1%, and 1.7%. The corresponding HVL calibration coefficients had uncertainties of 1.4%, 1.3%, and 1.8%.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Quantum yield of silicon in the spectral range from ultraviolet to visible</title>
+      <link>https://doi.org/10.1088/1681-7575/aeaba7</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/1681-7575/aeaba7</guid>
+      <pubDate>Tue, 06 Oct 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Toomas Kübarsepp</dc:creator>
+      <dc:creator>Meelis-Mait Sildoja</dc:creator>
+      <dc:creator>Jaanus Vahi</dc:creator>
+      <dc:creator>Aarre Kilpeläinen</dc:creator>
+      <dc:creator>Farshid Manoocheri</dc:creator>
+      <dc:creator>Peter Meindl</dc:creator>
+      <dc:creator>Tobias Pohl</dc:creator>
+      <dc:creator>Lutz Werner</dc:creator>
+      <dc:creator>Marek Šmid</dc:creator>
+      <dc:creator>Geiland Porrovecchio</dc:creator>
+      <dc:creator>Trinh Tran</dc:creator>
+      <dc:creator>Jarle Gran</dc:creator>
+      <dc:creator>Erkki Ikonen</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Toomas Kübarsepp, Meelis-Mait Sildoja, Jaanus Vahi, Aarre Kilpeläinen, Farshid Manoocheri, Peter Meindl, Tobias Pohl, Lutz Werner, Marek Šmid, Geiland Porrovecchio, Trinh Tran, Jarle Gran, Erkki Ikonen&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1681-7575/aeaba7&lt;/p&gt;&lt;p&gt;The essential steps for simulating the quantum yield of silicon have been thoroughly studied in the wavelength range from ultraviolet to visible. We have separately estimated excess quantum yield contributions arising from primary carriers created after photon absorption using the Quantum Espresso software. This is acheived by calculating the distribution functions of charge carriers over the available energy range and the probabilities of charge carriers generating secondary carriers. The resulting quantum yield values are compared to those obtained using high-accuracy measurement data from different types of silicon-based predictable quantum efficient detectors (PQEDs), indicating better than ±2.5% relative agreement within the spectral interval 200 nm—480 nm.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The use of a digital twin to improve the stability of a fibre optic for frequency transfer</title>
+      <link>https://doi.org/10.1088/1681-7575/aea99b</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/1681-7575/aea99b</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Carlos Pires</dc:creator>
+      <dc:creator>Manuel Abreu</dc:creator>
+      <dc:creator>Isabel Godinho</dc:creator>
+      <dc:creator>Rui Agostinho</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Carlos Pires, Manuel Abreu, Isabel Godinho, Rui Agostinho&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1681-7575/aea99b&lt;/p&gt;&lt;p&gt;Digital transformation in metrology, essential for Industry 4.0 and digital quality infrastructure, is driving the development of digital twins (DTs) to improve accuracy, traceability, and automation. In this work, we developed and experimentally validated a DT at the Portuguese National Metrology Institute to monitor and optimize standard frequency transfer through an optical fibre link, with the aim of reducing phase instability induced by thermal disturbances, the main uncertainty source in such systems. The DT combines real-time sensor data, simulation, and machine learning algorithms to reproduce the physical link. A long short-term memory network predicts ambient temperature, which feeds a neural network to forecast phase drift. These predictions are used to calculate fractional frequency offsets and apply compensating corrections every 5 and 30 min. Measurement uncertainty from the physical and digital components, including the ML models, was quantified using Monte Carlo dropout to capture random and epistemic contributions. The global expanded uncertainty for phase measurements was estimated as 2.10 ps ( k = 2). The performance was evaluated using a special form of Allan deviation (ADEVS) and TIE_rms. Periodic corrections significantly improved link stability. At τ = 60 s, ADEVS decreased from 1.64 × 10 −11 s without correction to 4.48 × 10 −12 s with 5 min corrections and 4.94 × 10 −12 s with 30 min corrections. The 5 min scheme performed better at short integration times below 120 s, whereas the 30 min scheme gave lower ADEVS between τ = 240 s and τ = 1200 s. Up to 1200 s, both compensated signals improved by more than 50% compared with the uncorrected signal. This work demonstrates, for the first time, that a DT incorporating machine learning–based phase prediction and uncertainty quantification can act as a low-cost, algorithm-driven compensation mechanism for optical frequency transfer links used as secondary links, where primary-laboratory accuracy is not required.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Reply to comment on ‘electric polarizabilities of CH 4 , CO, and O 2 determined by an optical refractometer’</title>
+      <link>https://doi.org/10.1088/1681-7575/aea424</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/1681-7575/aea424</guid>
+      <pubDate>Fri, 18 Sep 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Zi-Fan 赵 Zhao 子凡</dc:creator>
+      <dc:creator>Zhong-Liang 聂 Nie 中梁</dc:creator>
+      <dc:creator>Jin 王 Wang 进</dc:creator>
+      <dc:creator>Shui-Ming 胡 Hu 水明</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Zi-Fan 赵 Zhao 子凡, Zhong-Liang 聂 Nie 中梁, Jin 王 Wang 进, Shui-Ming 胡 Hu 水明&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1681-7575/aea424&lt;/p&gt;&lt;p&gt;We respond to the comment by Egan on our paper (2026 Metrologia 63 025007). We acknowledge that, due to the inadvertent use of molecular magnetic susceptibility data from the literature expressed in cgs units without conversion to SI units, the results for the electric polarizability in the original paper require correction. As the magnetic susceptibility of O 2 is large, its correction is about 0.275%, leading to a revised value of 3.947 33(19) cm 3 mol − 1 . For CH 4 and CO, whose magnetic susceptibilities are much smaller, the corrections are below 1 × 10 − 5 , resulting in revised values of 6.440 39(30) cm 3 mol − 1 and 4.881 51(24) cm 3 mol − 1 , respectively. We also provide clarification on each of the four points raised in the comment, including the relevance of microwave absorption, the two-color measurement comparison, and the long-term stability of the Fabry–Pérot cavity deformation coefficients. All other conclusions of the original paper remain unchanged.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Comment on ‘Electric polarizabilities of CH 4 , CO, and O 2 determined by an optical refractometer’</title>
+      <link>https://doi.org/10.1088/1681-7575/aea423</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/1681-7575/aea423</guid>
+      <pubDate>Fri, 18 Sep 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Patrick F Egan</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Patrick F Egan&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1681-7575/aea423&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Uncertainty evaluation of the SIR Transfer Instrument (SIRTI) using Monte-Carlo simulations</title>
+      <link>https://doi.org/10.1088/1681-7575/aea6e0</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/1681-7575/aea6e0</guid>
+      <pubDate>Wed, 23 Sep 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Virginia Peyres</dc:creator>
+      <dc:creator>Carine Michotte</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Virginia Peyres, Carine Michotte&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1681-7575/aea6e0&lt;/p&gt;&lt;p&gt;A transportable instrument, the SIR Transfer Instrument (SIRTI), was developed at the Bureau International des Poids et mesures (BIPM) to enable National metrology institutes located far from the BIPM to participate in comparisons of short-lived radionuclides. This work presents Monte-Carlo calculations of detection-efficiency uncertainties arising from ampoule geometry and solution parameters for six radionuclides: 99m Tc, 18 F, 11 C, 153 Sm, 56 Mn, and 212 Pb (including its progeny). The results identify the most significant contributions to total uncertainty. The dominant sources of uncertainty were found to be the ampoule internal diameter and the solution volume, whose effects increase at lower photon energies. These findings support refinement of the uncertainty budget for future key comparisons using the SIRTI system.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A micro time projection chamber (μTPC) toward a primary detector concept for neutron metrology between first 565 keV and 5 MeV, and potentially 24 keV and 19 MeV</title>
+      <link>https://doi.org/10.1088/1681-7575/aea622</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/1681-7575/aea622</guid>
+      <pubDate>Thu, 01 Oct 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Michaël Petit</dc:creator>
+      <dc:creator>Amokrane Allaoua</dc:creator>
+      <dc:creator>Olivier Guillaudin</dc:creator>
+      <dc:creator>Daniel Santos</dc:creator>
+      <dc:creator>Nadine Sauzet</dc:creator>
+      <dc:creator>Benjamin Tampon</dc:creator>
+      <dc:creator>Thibaut Vinchon</dc:creator>
+      <dc:creator>Steven Hertay</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Michaël Petit, Amokrane Allaoua, Olivier Guillaudin, Daniel Santos, Nadine Sauzet, Benjamin Tampon, Thibaut Vinchon, Steven Hertay&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1681-7575/aea622&lt;/p&gt;&lt;p&gt;Neutron metrology requires primary detectors able to determine the fluence energy distribution according to the usual metrological standards. A primary detector design is challenging and only a few operational detectors achieve this required performance. The present work proposes a new type of neutron primary detector design based on a time-projection chamber detector (µTPC) associated with a dedicated data analysis approach. Results show that µTPC would have all the characteristics required to become a primary detector for determining neutron fluence energy distribution between at least 565 keV and 5 MeV, and possibly down to 24 keV and up to 19 MeV. The proposed data analysis approach applies to measures performed with the µTPC at the United Kingdom’s National Metrology Institute (i.e. the National Physical Laboratory (NPL)) in the neutron fields of 565 keV, 1.2 MeV and 5 MeV. Each neutron fluence energy distribution is estimated and compared with the reference provided by the NPL. The deviations are between −2.47% and +3.44% within the NPL’s referenced uncertainties. A preliminary uncertainties budget for the µTPC fluence measurement is proposed. After finalization, the total uncertainty of the µTPC measurement would be around 2.5%, an interesting target for a primary detector.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Absolute frequency measurement of a 176 Lu + ( 3 D 1 ) standard against the NRC-FCs2 fountain with 2.6 × 10 −16 uncertainty</title>
+      <link>https://doi.org/10.1088/1681-7575/aea166</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/1681-7575/aea166</guid>
+      <pubDate>Fri, 11 Sep 2026 00:00:00 GMT</pubDate>
+      <dc:creator>K J Arnold</dc:creator>
+      <dc:creator>Bin Jian</dc:creator>
+      <dc:creator>Zhao Zhang</dc:creator>
+      <dc:creator>Qi Zhao</dc:creator>
+      <dc:creator>Qin Qichen</dc:creator>
+      <dc:creator>N Jayjong</dc:creator>
+      <dc:creator>M D K Lee</dc:creator>
+      <dc:creator>Scott Beattie</dc:creator>
+      <dc:creator>M D Barrett</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; K J Arnold, Bin Jian, Zhao Zhang, Qi Zhao, Qin Qichen, N Jayjong, M D K Lee, Scott Beattie, M D Barrett&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1681-7575/aea166&lt;/p&gt;&lt;p&gt;We report an improved absolute frequency measurement of a a 176 Lu a + ( 3 D 1 ) optical frequency standard, operated at the National University of Singapore, evaluated via a remote link to the National Research Council Canada-FCs2 caesium fountain primary frequency standard. Operating a single ion clock with 94.2% uptime over 10 days, and using an ambiguity-resolved precise point positioning link over the Global Positioning System, we determine an absolute frequency of 353 638 794 073 800.332 ( 91 ) Hz at a fractional uncertainty of 2.6 × 10 − 16 . This agrees with our previous result, which underpins the Comité international des poids et mesures recommended frequency value, and reduces the uncertainty by a factor of 3.6.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Digital precision in metrology: significant figures and trailing zeros as machine readable metadata</title>
+      <link>https://doi.org/10.1088/1681-7575/aea165</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/1681-7575/aea165</guid>
+      <pubDate>Fri, 11 Sep 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Alex A Volinsky</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Alex A Volinsky&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1681-7575/aea165&lt;/p&gt;&lt;p&gt;Digital data pipelines routinely discard information that authors intend to convey through the number of significant figures and trailing zeros in a reported value. This paper examines when that loss matters and when it does not. It separates three concepts that are often conflated in discussions of digital precision: measurement uncertainty as defined in the Guide to the Expression of Uncertainty in Measurement, the reporting convention of significant figures, and the mechanics of numerical representation in computing systems. Building on this separation, the paper proposes a taxonomy of digital precision loss with three distinct mechanisms and three distinct remedies: storage-layer loss of trailing zeros in schemas that use native numeric types, computation layer artifacts introduced by Institute of Electrical and Electronics Engineers 754 floating-point arithmetic, and display layer formatting failures such as fixed decimal truncation of small probabilities. The paper argues that trailing zero notation retains a legitimate, limited role as a redundant, human-readable check on precision even where explicit uncertainty metadata are present, and that this role is largest for legacy data, provisional measurement readings, and manually reported values that lack a formal uncertainty budget. Case studies from dimensional metrology, optical frequency metrology, interferometric length measurement, and x-ray diffraction lattice parameter measurement illustrate where each failure mode has practical consequences. Recommendations are offered for schema design, software validation, and editorial practice, framed as extensions of existing infrastructure.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Measurement uncertainty for common surface form metrics</title>
+      <link>https://doi.org/10.1088/1681-7575/ae9bc9</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/1681-7575/ae9bc9</guid>
+      <pubDate>Fri, 11 Sep 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Markus Schake</dc:creator>
+      <dc:creator>Gerd Ehret</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Markus Schake, Gerd Ehret&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1681-7575/ae9bc9&lt;/p&gt;&lt;p&gt;We propose a method to assign a statement of measurement uncertainty to the ISO 14999-4:2026 surface form metrics, specifically the peak-to-valley (PV) value, clipped PV (PV%), robust PV (PVr) and the root mean square (RMS) value. We process surface form measurement data with a Monte Carlo simulation method to observe the variations in those metrics in dependence of the known instrument uncertainty and alignment errors. We found, that considering the use case of null testing Fizeau interferometry with a cropped subaperture, the measurement uncertainty significantly varies with lateral displacement errors and surface topography. The expanded uncertainty U topo = 11 nm (with coverage factor k p = 2 ) of the instrument in topography height values causes a PV value uncertainty estimate of U PV ≈ 7 nm , U PVr ≈ 1 nm and U PV % ≈ 1 nm . Adding the new model for lateral displacement uncertainty U lateral = 0.5 mm proposed in this work results in uncertainty estimates of U PV ≈ 20 nm , U PVr ≈ 3 nm and U PV % ≈ 15 nm . The increase in uncertainty is linked to the sample’s surface form deviations. We conclude that it is possible to assign a measurement uncertainty to ISO 14999-4:2026 metrics and it is mandatory to consider the instrument uncertainty, lateral displacement uncertainty and surface form deviations to get a feasible estimate of measurement uncertainty in these metrics. This is a new model to assign a statement of uncertainty to the clipped PV (PV%) and robust PV (PVr) value and a novel attempt to include the instrument uncertainty together with the lateral displacement uncertainty and surface form deviation. Therefore, this article offers a more complete, instrument and sample-specific description of the measurement uncertainty in peak to valley (PV) value, clipped PV (PV%), robust PV (PVr) and the RMS value as represented by the state-of-the-art.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Sub-eV uncertainties on gamma-ray energies using a magnetic microcalorimeter—potential new reference energies</title>
+      <link>https://doi.org/10.1088/1681-7575/ae99e9</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/1681-7575/ae99e9</guid>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Matias Rodrigues</dc:creator>
+      <dc:creator>Mostafa Lokman Zahir</dc:creator>
+      <dc:creator>Martin Loidl</dc:creator>
+      <dc:creator>Lucille Chambon</dc:creator>
+      <dc:creator>Quentin Drenne</dc:creator>
+      <dc:creator>Michael Müller</dc:creator>
+      <dc:creator>Sebastian Kempf</dc:creator>
+      <dc:creator>Etienne Nigron</dc:creator>
+      <dc:creator>Ferid Haddad</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Matias Rodrigues, Mostafa Lokman Zahir, Martin Loidl, Lucille Chambon, Quentin Drenne, Michael Müller, Sebastian Kempf, Etienne Nigron, Ferid Haddad&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1681-7575/ae99e9&lt;/p&gt;&lt;p&gt;We present new measurements of 27 gamma-ray energies ranging from 14 keV to 136 keV, obtained using magnetic microcalorimeters for energy-dispersive spectrometry. The spectrometer has eight pixels and achieves a high energy resolution between 15 eV and 30 eV across the entire energy range. It faces a cryogenic source sampler with four movable sources, each containing a mixture of radionuclides, including 169 Yb and 57 Co. Four gamma-ray lines from 169 Yb and one from 57 Co were used to calibrate the spectrometer and correct for its non-linearity in the energy range 14 keV–130 keV. The gamma-ray energies, emitted through the decay of 57 Co, 109 Cd, 133 Ba, 153 Gd, 154 Eu, 155 Eu, 169 Yb, 170 Tm, 210 Pb, 239 Np, 241 Am and 243 Am, have been reassessed. This work significantly reduces the uncertainties upon previously reported gamma energies obtained by energy-dispersive spectrometry using semiconductor detectors: the lowest absolute uncertainty achieved is 0.13 eV at 105.3 keV, which corresponds to a relative uncertainty of 1.3 ppm. With respect to the available literature, among the 27 measured gamma-ray lines, the uncertainties of 10 energies were reduced by a factor of 5, while those of 4 additional energies were reduced by more than one order of magnitude.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Optical fibre power metre calibration against cryogenic radiometers at telecom wavelengths</title>
+      <link>https://doi.org/10.1088/1681-7575/ae987d</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/1681-7575/ae987d</guid>
+      <pubDate>Tue, 08 Sep 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Zeus E Ruiz Gutierrez</dc:creator>
+      <dc:creator>Geilland Porrovecchio</dc:creator>
+      <dc:creator>Malcolm White</dc:creator>
+      <dc:creator>Jeanne Houston</dc:creator>
+      <dc:creator>Marek Smid</dc:creator>
+      <dc:creator>Nathan Tomlin</dc:creator>
+      <dc:creator>Michelle Stephens</dc:creator>
+      <dc:creator>John Lehman</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Zeus E Ruiz Gutierrez, Geilland Porrovecchio, Malcolm White, Jeanne Houston, Marek Smid, Nathan Tomlin, Michelle Stephens, John Lehman&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1681-7575/ae987d&lt;/p&gt;&lt;p&gt;A study of optical fibre power metre calibrations is presented based on comparison with fibre-coupled cryogenic radiometry. Three nearly identical cryogenic radiometers are used together with a free-space absolute spectral responsivity measurement facility. The results show that the dominant sources of uncertainty originate not from the radiometers or the transfer standard detector, but from the optical path components used to convey light from the source to the detector. The properties of the optical radiation, defined by wavelength, polarization, and modal quality, together with system components such as optical fibres, fibre switches, fibre splitters, polarization controllers, and external influences including temperature and vibration, limit the achievable uncertainty. Measurements are performed at optical power levels near 100 µW, a regime in which the underlying measurement technology has matured over several decades. The absolute uncertainty ranges from approximately 0.0010 A W −1 to 0.0043 A W −1 , depending on the wavelength and components. The results provide a quantitative basis for assessing the limits of uncertainty reduction in fibre-based optical power measurements and are relevant to future uncertainty analyses of fibre-coupled single-photon detector efficiency in quantum communications and quantum technologies in general.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>UTC(NPL) steering using on-demand estimation of time offset from UTC</title>
+      <link>https://doi.org/10.1088/1681-7575/ae987c</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/1681-7575/ae987c</guid>
+      <pubDate>Thu, 20 Aug 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Josh Whale</dc:creator>
+      <dc:creator>Rich Hendricks</dc:creator>
+      <dc:creator>Krzysztof Szymaniec</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Josh Whale, Rich Hendricks, Krzysztof Szymaniec&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1681-7575/ae987c&lt;/p&gt;&lt;p&gt;The National Physical Laboratory generates the UK’s local realisation of Coordinated Universal Time, UTC(NPL), using an active hydrogen maser steered by a caesium atomic fountain primary frequency standard. We present the results of improvements to the time scale steering algorithm used at NPL. The novel algorithm incorporates a technique for real-time estimation of the time offset between UTC and UTC(NPL), to maintain close alignment of the two in the interim period between monthly publications of Circular T by the Bureau International des Poids et Mesures. This technique is particularly effective in situations where the oscillator generating the time scale behaves unpredictably. Over such a period lasting one year the new algorithm reduced the maximum time offset between UTC and UTC(NPL) relative to a simulated application of the previous algorithm by either 11.9 ns or 1.0 ns, depending on whether Circular T or Rapid UTC reports were used as input to the phase lock. The success of this technique relies on the high uptime of the caesium fountain measuring the frequency of the maser flywheel. Here we explore the limits of such a technique and describe potential changes to the time scale operation to further improve the stability.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Recent updates to the SI Brochure concerning non-SI units and informative marginal notes</title>
+      <link>https://doi.org/10.1088/1681-7575/ae97ed</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/1681-7575/ae97ed</guid>
+      <pubDate>Wed, 19 Aug 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Richard J C Brown</dc:creator>
+      <dc:creator>Michael Stock</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Richard J C Brown, Michael Stock&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1681-7575/ae97ed&lt;/p&gt;&lt;p&gt;This paper describes recent updates to the SI Brochure, the authoritative document describing the International System of Units (SI), the only globally agreed system of units. The changes implemented in the most recent version of the 9th edition of the SI Brochure—version 4.01, published in June 2026—are explained, along with the rationale for making these updates. The revisions have been to the section on non-SI units and to the informative marginal notes. The new section on non-SI units responds to feedback from stakeholders and removes ambiguous and incomplete rules concerning non-SI units. It also makes clear, for the first time since the SI was formalised, that non-SI units no longer have any special status within the SI. The update also incorporates the informative notes, that previously appeared in the margins of the SI Brochure, into the main body of the text with the aim of aiding the digitalisation of the SI Brochure. The explanation of these changes provides for end users increased transparency and a better understanding of the ongoing development of metrology’s essential document.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Absolute frequency measurement of the SrII optical lattice clock at NTSC using TAI for one year</title>
+      <link>https://doi.org/10.1088/1681-7575/ae9772</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/1681-7575/ae9772</guid>
+      <pubDate>Tue, 25 Aug 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Feng Guo</dc:creator>
+      <dc:creator>Yan-Yan Liu</dc:creator>
+      <dc:creator>Jing-Jing Xia</dc:creator>
+      <dc:creator>Qin-Fang Xu</dc:creator>
+      <dc:creator>Ye-Bing Wang</dc:creator>
+      <dc:creator>Xiao-Tong Lu</dc:creator>
+      <dc:creator>Wen-Jun Wu</dc:creator>
+      <dc:creator>Hong Chang</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Feng Guo, Yan-Yan Liu, Jing-Jing Xia, Qin-Fang Xu, Ye-Bing Wang, Xiao-Tong Lu, Wen-Jun Wu, Hong Chang&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1681-7575/ae9772&lt;/p&gt;&lt;p&gt;We present a measurement of the absolute frequency of the | 5 s 2 1 S 0 ⟩ → | 5 s 5 p 3 P 0 ⟩ transition in the SrII optical lattice clock at National Time Service Center, performed using a frequency link to International Atomic Time to provide traceability to the International System of Units second. Spanning one-year period with a total oprational duration of approximately 2700 hours, the measurement yields an absolute frequency to be 429 228 004 229 872.95(7) Hz, corresponding to a relative frequency uncertainty of 1.6 × 10 − 16 . This result is in good agreement with the 2025 Bureau of Weights and Measures recommended frequency and is anticipated to contribute to the future update of the CIPM recommendation frequency of the secondary frequency standards.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Comprehensive analysis of mW to kW laser-power meter agreement between PTB and NIST</title>
+      <link>https://doi.org/10.1088/1681-7575/ae9771</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/1681-7575/ae9771</guid>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Paul A Williams</dc:creator>
+      <dc:creator>Brian J Simonds</dc:creator>
+      <dc:creator>Holger Lecher</dc:creator>
+      <dc:creator>John H Lehman</dc:creator>
+      <dc:creator>Marco López</dc:creator>
+      <dc:creator>Kyle A Rogers</dc:creator>
+      <dc:creator>Matthew Spidell</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Paul A Williams, Brian J Simonds, Holger Lecher, John H Lehman, Marco López, Kyle A Rogers, Matthew Spidell&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1681-7575/ae9771&lt;/p&gt;&lt;p&gt;We have undertaken laser-power comparisons of Physikalisch-Technische Bundesanstalt and National Institute of Standards and Technology primary- and secondary-standard laser power meters spanning the range from 300 mW to 2 kW and included previous measurements to yield 18 separate comparisons. This aggregated ensemble represents seven standards covering four orders of magnitude in power using four different means of traceability to the international system of units. Each of the instrument comparisons demonstrated agreement with a degree of equivalence below the expanded uncertainties that ranged from 0.24% to 1.5%. These results are then used to test whether Type A uncertainties alone can quantify the agreement between primary and/or secondary standards that cannot be measured in head-to-head comparisons due to non-overlapping power or wavelength ranges. We conclude that this ‘virtual’ comparison approach produces comparison factors that agree to within our estimated Type A uncertainties for thermal power meters. In this case, the comparison factors disagreed by at most 0.26% which is less than our mean estimated Type A expanded uncertainty of 0.37%. However, for radiation pressure power meters, the simple measurement standard deviation does not always predict the full Type A measurement uncertainties in such virtual comparisons. In that case, we found the comparison factors disagreed by up to 1.5%, which exceeded the average Type A expanded uncertainty estimate of only 0.87%.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Passive TWSTFT: a cost-effective alternative for robust UTC(k) dissemination</title>
+      <link>https://doi.org/10.1088/1681-7575/ae9310</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/1681-7575/ae9310</guid>
+      <pubDate>Wed, 12 Aug 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Michael Plumaris</dc:creator>
+      <dc:creator>Tung Thai</dc:creator>
+      <dc:creator>Daniele Rovera</dc:creator>
+      <dc:creator>Luciano Iess</dc:creator>
+      <dc:creator>Dominic Dirkx</dc:creator>
+      <dc:creator>Ilaria Sesia</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Michael Plumaris, Tung Thai, Daniele Rovera, Luciano Iess, Dominic Dirkx, Ilaria Sesia&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1681-7575/ae9310&lt;/p&gt;&lt;p&gt;Two-way satellite time and frequency transfer (TWSTFT) is among the most accurate techniques for comparing clocks over (inter)continental baselines, exchanging bidirectional signals through a geostationary satellite—but the cost and complexity of an active (Tx &amp;amp; Rx) terminal restrict it to a handful of Coordinated Universal Time (UTC)(k) laboratories. We show that a passive, receive-only user can reach those same laboratories by reducing a one-way pseudorange for the satellite-motion, atmospheric, and equipment delays. Using active-network observations over 130 d, the satellite ephemeris is reconstructed by orbit determination (OD). A portable terminal—a commercial TV dish and a software-defined-radio receiver—was calibrated in common-clock mode at INRiM and deployed to the Côte d”Azur Observatory (OCA). Over a 40 d campaign, time transfer to three UTC(k) laboratories agreed with independent GNSS and active-TWSTFT links at the nanosecond level; despite larger short-term noise from solar-radiation-pressure and wet-tropospheric mismodelling, the overlapping Allan deviation reaches ≈ 10 − 14 at one day, matching GNSS performance. The accuracy is bounded by an ≈ 7 ns ( 1 σ ) budget, and an INRiM–OCA–INRiM closure sequence confirmed robustness to relocation and traceability to UTC(k). Passive TWSTFT thus offers a scalable, interference-resilient, and low-cost route to UTC(k) dissemination, with future work targeting automated OD for quasi-real-time operation.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>On the thermodynamic status of The Provisional Low Temperature Scale from 0.9 mK to 1 K , PLTS-2000, evaluated by primary thermometry</title>
+      <link>https://doi.org/10.1088/1681-7575/ae8e7f</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/1681-7575/ae8e7f</guid>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Jost Engert</dc:creator>
+      <dc:creator>Alexander Kirste</dc:creator>
+      <dc:creator>Gerd Wübbeler</dc:creator>
+      <dc:creator>Andrew Casey</dc:creator>
+      <dc:creator>Lev Levitin</dc:creator>
+      <dc:creator>John Saunders</dc:creator>
+      <dc:creator>Ossi Hahtela</dc:creator>
+      <dc:creator>Matthias Gramich</dc:creator>
+      <dc:creator>Joonas Peltonen</dc:creator>
+      <dc:creator>Jukka Pekola</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Jost Engert, Alexander Kirste, Gerd Wübbeler, Andrew Casey, Lev Levitin, John Saunders, Ossi Hahtela, Matthias Gramich, Joonas Peltonen, Jukka Pekola&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1681-7575/ae8e7f&lt;/p&gt;&lt;p&gt;In this paper we present a new evaluation of the thermodynamic status of The Provisional Low Temperature Scale from 0.9 mK to 1 K (PLTS-2000) based on comparison measurements with different primary thermometers. The evaluation includes new experimental data for the ultra-low temperature range down to 0.9 mK as well as data already published for the higher temperature range up to 0.7 K. In our data the PLTS-2000 agrees with thermodynamic temperature better than 0.33% from 1 K down to about 3 mK. Below 3 mK, PLTS-2000 is systematically higher than thermodynamic temperature with a deviation of 1% at 1.72 mK, which grows up to about 3.84% at 0.902 mK. A polynomial fit is given for the deviation of PLTS-2000 from thermodynamic temperature for the whole temperature range of the PLTS-2000. All data on which the current evaluation is based are provided in appendices. As the PLTS-2000 is thermodynamically correct better than 1% over almost its whole definition range, it is justified to consider the PLTS-2000 as a validated temperature scale and remove its provisional status.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>TT(BIPM): its realization and use as a reference timescale</title>
+      <link>https://doi.org/10.1088/1681-7575/ae8c45</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/1681-7575/ae8c45</guid>
+      <pubDate>Wed, 12 Aug 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Gérard Petit</dc:creator>
+      <dc:creator>Gianna Panfilo</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Gérard Petit, Gianna Panfilo&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1681-7575/ae8c45&lt;/p&gt;&lt;p&gt;The BIPM has computed and published a realization of Terrestrial Time, named TT(BIPM), since 1987 and has formalized its yearly publication since 2005. We review the history of this computation and detail the algorithm and the operational parameters along with their evolution over the years. We emphasize the evolution in the frequency accuracy of TT(BIPM) obtained from the uncertainty of the monthly estimates of a frequency comparison to all available evaluations of primary and secondary frequency standards (PSFS). We show how TT(BIPM) aims at providing the best realization of TT over the long term and detail some applications of using TT(BIPM) as a reference timescale e.g. for pulsar analysis, for evaluating TAI or for estimating the performance of PSFS. Finally we provide some directions to acheive further improvements in the years to come.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Primary calibration of hydrophones in the frequency range 100 kHz to 60 Mhz</title>
+      <link>https://doi.org/10.1088/1681-7575/ae8bb6</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/1681-7575/ae8bb6</guid>
+      <pubDate>Tue, 08 Sep 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Christopher R Fury</dc:creator>
+      <dc:creator>Raphaela de Melo Baesso</dc:creator>
+      <dc:creator>Srinath Rajagopal</dc:creator>
+      <dc:creator>Bajram Zeqiri</dc:creator>
+      <dc:creator>Ben Ford</dc:creator>
+      <dc:creator>Justin Ablitt</dc:creator>
+      <dc:creator>Stephen P Robinson</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Christopher R Fury, Raphaela de Melo Baesso, Srinath Rajagopal, Bajram Zeqiri, Ben Ford, Justin Ablitt, Stephen P Robinson&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1681-7575/ae8bb6&lt;/p&gt;&lt;p&gt;Acoustic pressure determined in water is a critical parameter for many applications of underwater acoustics (UW) and medical ultrasound (US). These areas cover diverse drivers, from the need to measure ocean acoustics in support of noise pollution regulation, to the acoustic output of diagnostic and therapeutic medical equipment to ensure safe clinical exposure levels. Within the metrology community, one of the lowest uncertainty primary realisations of the relevant unit, the acoustic Pascal, has been through optical interferometry. Here, an optical interferometer was used to probe picometre displacements of a thin, quasi-acoustically transparent, membrane suspended within acoustic fields to measure the acoustic Pascal at a specific spatial location. At the UK National Physical Laboratory, this SI unit is realised and disseminated to the user community through secondary calibration of user hydrophones. This manuscript describes a new realisation of the acoustic Pascal built around a commercial optical heterodyne-type vibrometer which allows limitations of the previous homodyne realisations to be overcome. These limitations included: sensitivity to external vibration, limited linear dynamic range and the need to individually calibrate multiple onboard electronics, including frequency response of the photodiodes. We demonstrate continuity in the realisation of the acoustic Pascal and hydrophone calibrations, with good agreement over a variety of hydrophone types. The new interferometer has shown good agreement with the previous optical primary standards, with free-field reciprocity, current secondary standard disseminations, and the key comparison reference values derived for hydrophones used in International Committee for Weights and Measures key comparisons spanning both UW and US frequency ranges. A novel aspect of the work is the improvement in hydrophone calibration uncertainties at high frequencies through the application of spatially broad acoustic fields using acoustic signals generated by finite amplitude distortion. Hydrophone calibration uncertainty budgets are presented demonstrating uncertainties which vary from 9.41% at 100 kHz to 14.03% at 60 MHz ( k = 2).&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
