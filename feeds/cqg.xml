@@ -7,13 +7,58 @@
     <ttl>1440</ttl>
     <atom:link href="https://raw.githubusercontent.com/Litangd/IOP-RSS/main/feeds/cqg.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Time-dependent population statistics of gravitational-wave driven compact binaries</title>
-      <link>https://doi.org/10.1088/1361-6382/aeca9b</link>
-      <guid isPermaLink="true">https://doi.org/10.1088/1361-6382/aeca9b</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <dc:creator>Vincenzo Pierro</dc:creator>
-      <dc:creator>Alessandro D. A. M. Spallicci</dc:creator>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Vincenzo Pierro, Alessandro D. A. M. Spallicci&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1361-6382/aeca9b&lt;/p&gt;&lt;p&gt;We develop a fully time-dependent analytical framework for the statistical evolution of compact binary populations driven by gravitational-wave emission. &amp;amp;#xD;Starting from the non-stationary continuity equation in the period-eccentricity phase space, we derive an exact solution via the method of characteristics, &amp;amp;#xD;exploiting the solvability in analytic closed-form of the&amp;amp;#xD;Peters--Mathews equations. The population density is expressed as a causal hereditary integral of the formation history, &amp;amp;#xD;while accounting for the compression or dilation of phase-space volume induced by the gravitational-wave--driven inspiral.&amp;amp;#xD;Moreover, the framework is extended to the cosmological context to handle redshift and time-dilation effects.&amp;amp;#xD;This formulation generalises the current classical steady-state population statistics to arbitrary time-dependent birth-rates &amp;amp;#xD;and finite evolution times, recovering the steady-state solution as the asymptotic limit of the dynamical evolution.&amp;amp;#xD;&amp;amp;#xD;Prescribed absorbing boundaries are incorporated self-consistently,&amp;amp;#xD;with intrinsic crossing rates expressed as boundary fluxes.&amp;amp;#xD;In the illustrative PM benchmark, merger is represented by&amp;amp;#xD;absorption at a circular-ISCO reference surface.&amp;amp;#xD;&amp;amp;#xD;The resulting analytical propagator provides a computationally efficient&amp;amp;#xD;description of the GW-driven transport stage and can serve as a building block&amp;amp;#xD;for population models supplied with externally specified astrophysical source&amp;amp;#xD;distributions.&amp;amp;#xD;We illustrate the formalism with a controlled globular-cluster-inspired&amp;amp;#xD;benchmark of equal-mass binary black holes.&lt;/p&gt;</description>
+      <title>Measurement and Suppression Method for Electrostatic Actuation Cross-Coupling in Space Inertial Sensors</title>
+      <link>https://doi.org/10.1088/1361-6382/aecbed</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/1361-6382/aecbed</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Jinfeng Lu</dc:creator>
+      <dc:creator>Chujie Zhang</dc:creator>
+      <dc:creator>Yiyan Jiang</dc:creator>
+      <dc:creator>Ouyang Chaoli</dc:creator>
+      <dc:creator>Junjie Zhou</dc:creator>
+      <dc:creator>Yanchong Liu</dc:creator>
+      <dc:creator>Ming Hu</dc:creator>
+      <dc:creator>Yanzheng Bai</dc:creator>
+      <dc:creator>Ze-Bing Zhou</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Jinfeng Lu, Chujie Zhang, Yiyan Jiang, Ouyang Chaoli, Junjie Zhou, Yanchong Liu, Ming Hu, Yanzheng Bai, Ze-Bing Zhou&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1361-6382/aecbed&lt;/p&gt;&lt;p&gt;Space inertial sensors are the core payloads of space-based gravitational wave detection missions. In science mode, the sensitive axis operates under drag-free control, while the non-sensitive axes (especially the φ axis) employ AC electrostatic actuation. Owing to non-idealities in the circuits and sensor head, actuation signals from the non-sensitive axes can cross-couple into the sensitive axis. This paper focuses on the measurement and suppression of the φ-to-x electrostatic actuation coupling. Capacitance calibration of a real sensor head yields a sensor-head contribution on the order of 10 -3 , whereas the gain mismatch among the four actuator channels, mainly caused by the limited precision of gain-setting resistors, can produce a coupling coefficient as large as ∼ 5 × 10 -3 . Both effects lead to excessive φ-axis noise leakage into the sensitive axis. To overcome this, we propose an online method based on weak modulated excitation and synchronous demodulation for measuring the coupling coefficient, together with a feedforward compensation strategy that adjusts the actuator channel gains. An optimal gain allocation criterion is derived to minimize the additional noise introduced, thereby enabling effective coupling cancellation with negligible extra disturbance. Simulink closed-loop simulations demonstrate that the scheme suppresses the φ → x coupling coefficient from 4.7 × 10 -3 to below 0(2) × 10 -7 , thereby meeting the required limit of 4 × 10 -4 . The additional acceleration noise introduced by the compensation remains below 10 -18 m/s 2 /Hz 1/2 , fully satisfying the mission noise budget. This work presents a potential approach for autonomous online correction of the electrostatic actuation coupling coefficient in space inertial sensors.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Gravitational charges and radiation in asymptotically locally de Sitter spacetimes</title>
+      <link>https://doi.org/10.1088/1361-6382/aecbec</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/1361-6382/aecbec</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Aaron Poole</dc:creator>
+      <dc:creator>Kostas Skenderis</dc:creator>
+      <dc:creator>Marika Taylor</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Aaron Poole, Kostas Skenderis, Marika Taylor&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1361-6382/aecbec&lt;/p&gt;&lt;p&gt;We present a comprehensive discussion of gravitational charges and radiation in four-dimensional asymptotically locally de Sitter (AldS) spacetimes. Such spacetimes have compact spatial sections and possess spacelike past and future infinities, I ± . We show that the variational problem is well-posed if one specifies a conformal class up to three-dimensional diffeomorpshims at I ± , provided one adds at I ± suitable local terms. These are analogues of the AdS covariant counterterms of holographic renormalisation. Radiation is possible only when the conformal class at infinity is non-trivial. Bulk diffeomorphisms that asymptote to conformal Killing vectors at I ± lead to gravitational charges that are conserved under radial translations, while transformations that asymptote to a general three-dimensional vector imply that the gravitational charges satisfy flux-balance laws. We also present quantities that are invariant under temporal translations, if gravitational flux is absent, but otherwise satisfy flux-balance laws. We derive these results using first principles application of Noether&amp;#x27;s method as well as covariant phase space methods. We apply our formalism to several exact solutions, including the Robinson-Trautman-dS class, which we use to demonstrate the existence of conserved charges even in the absence of asymptotic conformal Killing vectors and the existence of monotonic charges, including the Bondi mass.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Impact of the gravitomagnetic charge on the repetitive Penrose process</title>
+      <link>https://doi.org/10.1088/1361-6382/aecbea</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/1361-6382/aecbea</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Mirzabek Alloqulov</dc:creator>
+      <dc:creator>Bobomurat Ahmedov</dc:creator>
+      <dc:creator>Chengxun Yuan</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Mirzabek Alloqulov, Bobomurat Ahmedov, Chengxun Yuan&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1361-6382/aecbea&lt;/p&gt;&lt;p&gt;In this article, we study the repetitive Penrose process for the Kerr-Taub-NUT (KTN) black hole (BH). First of all, we briefly review the spacetime of the KTN BH, including horizon and ergosphere structures. The results indicate that the event horizon and ergosphere radii increase under the influence of the gravitomagnetic charge $l$. Subsequently, we find that, using the minimum mass of the BH, the extractable energy decreases as the gravitomagnetic charge increases. &amp;amp;#xD;We then turn to the repetitive Penrose process by writing the conservation laws and setting the corresponding iterative stopping conditions. Furthermore, we numerically calculate the change in the BH&amp;#x27;s parameters, along with the corresponding quantities of the repetitive Penrose process, for each iteration.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The Quantum Timescales of Inflation</title>
+      <link>https://doi.org/10.1088/1361-6382/aecbeb</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/1361-6382/aecbeb</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Gerasimos Kouniatalis</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Gerasimos Kouniatalis&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1361-6382/aecbeb&lt;/p&gt;&lt;p&gt;How much expansion is required for an inflationary perturbation to evolve away from its state at horizon crossing? We calculate the return probability of a real tensor harmonic in the Euclidean vacuum on an expanding closed de Sitter branch. The probability decreases monotonically after frequency crossing. Its half-return occurs after approximately one e-fold. Even at late times the maximum success probability for distinguishing the two preparations by one strain measurement is about 58.3\% for equal prior probabilities. We compute the Mandelstam--Tamm lower bound and the change in the passage time for a rolling exponential potential. For the homogeneous geometry, an exact outgoing Wheeler--DeWitt state crosses two prescribed radii in less proper time than the classical solution. The difference is dominated by the vicinity of the classical turning radius. The expanding component of the no-boundary state gives the same conditional clock. Finally, a rolling plateau admits exterior initial configurations arbitrarily close to slow-roll entry. A positive duration is therefore a property of a specified preparation and transition. A bound on the potential height follows when an independent proper-time deadline is supplied.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Analog event horizons from magnetoelectric materials</title>
+      <link>https://doi.org/10.1088/1361-6382/aecbe9</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/1361-6382/aecbe9</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Vitorio A De Lorenci</dc:creator>
+      <dc:creator>Lucas Tobias de Paula</dc:creator>
+      <dc:creator>Caio Cesar Holanda Ribeiro</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Vitorio A De Lorenci, Lucas Tobias de Paula, Caio Cesar Holanda Ribeiro&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1361-6382/aecbe9&lt;/p&gt;&lt;p&gt;Analog models of gravity provide a laboratory setting for investigating curved spacetime phenomena. In this context, linear magnetoelectric materials offer interesting possibilities for modeling such analog geometries. Here, general conditions under which a light ray enters a one-way (trapped) region, bounded by an analog event horizon, are identified. It is shown that the magnetoelectric coupling induces a transverse spatial drift on light rays, providing a static analog to the frame-dragging effect of rotating spacetimes, suggesting that the medium acts as an extended effective ergoregion. The results, thereby, establish linear magnetoelectric materials as a new platform for analog black hole physics.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Axions on de Sitter space</title>
@@ -23,6 +68,15 @@
       <dc:creator>Vasileios A Letsios</dc:creator>
       <dc:creator>Stathis Vitouladitis</dc:creator>
       <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Vasileios A Letsios, Stathis Vitouladitis&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1361-6382/aeca9a&lt;/p&gt;&lt;p&gt;We study a massless minimally coupled compact scalar, or axion, on global D-dimensional de Sitter space (dS D ). From a Lorentzian perspective, we quantise the theory canonically, determine the quantum dS charges, and find that the axion zero mode supplies a quantum-mechanical factor beyond the oscillator Fock space F. The full Hilbert space is H = L 2 (S 1 )⊗F, with the integer quantum-mechanical momentum on L 2 (S 1 ) identified with the conserved U(1) shift charge. The relevant single-particle unitary irreducible representation (UIR) of the dS group, SO(D,1), captures the oscillator sector, but misses the zero mode. We find that the neutral zero-particle state is dS-invariant and normalisable. Charged zero-particle states are normalisable, but only SO(D) invariant. This implies that geodesic observers related by dS boosts do not agree on the number of particles in a charged sector, an effect absent in QFTs equipped only with the standard Bunch-Davies vacuum. We further compute field-strength Wightman two-point functions in charged sectors and find that they are Hadamard. For non-zero charge they are not dS-invariant at finite global times, but they are asymptotically so at early and late times. We complement this analysis with a Euclidean perspective. The ordinary D-sphere path integral, Z S D , written in terms of Harish-Chandra characters, has access only to the neutral sector. Charged sectors require vertex-operator insertions, and summing over them gives a decorated sphere path integral, Ẑ S D = Z QM Z S D that captures the entire Hilbert space, with Z QM denoting the partition function of a quantum rotor at a dimension-dependent effective temperature. Finally, in dS 3 , we use the duality between an axion and a photon to translate our results to electromagnetism. The oscillator sector relates to the photon UIR, while the axion zero mode gives rise to magnetic monopole sectors, which are allowed by the topology of global dS 3 .&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Time-dependent population statistics of gravitational-wave driven compact binaries</title>
+      <link>https://doi.org/10.1088/1361-6382/aeca9b</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/1361-6382/aeca9b</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Vincenzo Pierro</dc:creator>
+      <dc:creator>Alessandro D. A. M. Spallicci</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Vincenzo Pierro, Alessandro D. A. M. Spallicci&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1361-6382/aeca9b&lt;/p&gt;&lt;p&gt;We develop a fully time-dependent analytical framework for the statistical evolution of compact binary populations driven by gravitational-wave emission. &amp;amp;#xD;Starting from the non-stationary continuity equation in the period-eccentricity phase space, we derive an exact solution via the method of characteristics, &amp;amp;#xD;exploiting the solvability in analytic closed-form of the&amp;amp;#xD;Peters--Mathews equations. The population density is expressed as a causal hereditary integral of the formation history, &amp;amp;#xD;while accounting for the compression or dilation of phase-space volume induced by the gravitational-wave--driven inspiral.&amp;amp;#xD;Moreover, the framework is extended to the cosmological context to handle redshift and time-dilation effects.&amp;amp;#xD;This formulation generalises the current classical steady-state population statistics to arbitrary time-dependent birth-rates &amp;amp;#xD;and finite evolution times, recovering the steady-state solution as the asymptotic limit of the dynamical evolution.&amp;amp;#xD;&amp;amp;#xD;Prescribed absorbing boundaries are incorporated self-consistently,&amp;amp;#xD;with intrinsic crossing rates expressed as boundary fluxes.&amp;amp;#xD;In the illustrative PM benchmark, merger is represented by&amp;amp;#xD;absorption at a circular-ISCO reference surface.&amp;amp;#xD;&amp;amp;#xD;The resulting analytical propagator provides a computationally efficient&amp;amp;#xD;description of the GW-driven transport stage and can serve as a building block&amp;amp;#xD;for population models supplied with externally specified astrophysical source&amp;amp;#xD;distributions.&amp;amp;#xD;We illustrate the formalism with a controlled globular-cluster-inspired&amp;amp;#xD;benchmark of equal-mass binary black holes.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Characterization of the Scattered Light Noise in KAGRA Interferometer</title>
@@ -70,13 +124,13 @@
       <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Milena V Skvortsova&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1361-6382/aec9b9&lt;/p&gt;&lt;p&gt;We study Hawking radiation of the Dymnikova regular black hole. This model replaces the central singularity by a smooth de Sitter core while remaining Schwarzschild-like far from the hole, and its black-hole branch ends in a cold extremal remnant. We compute the greybody factors of the Standard Model test fields and gravitons, compare the precise numerical scattering results with WKB estimates, and use the resulting spectra to estimate an adiabatic evaporation history. The main effect is not a dramatic change in the transmission probabilities: the greybody thresholds move only slightly as the geometry approaches the remnant. Instead, the rapid decrease of the Hawking temperature strongly suppresses the total luminosity. The photon, light-fermion and graviton channels all fade near the endpoint, with the gravitational contribution remaining subdominant. The residual massless flux becomes increasingly fermion dominated because the photon channel is suppressed more efficiently. The black hole approaches the cold remnant only asymptotically, so the quoted lifetime estimates should be interpreted as cutoff times to near-extremal configurations rather than as complete evaporation times.&lt;/p&gt;</description>
     </item>
     <item>
-      <title>GRADIENT N -QUASI-EINSTEIN STRUCTURES ON KERR-NEWMAN-(A)DS SPACETIMES</title>
+      <title>Gradient N -quasi-Einstein structures on Kerr–Newman–(A)dS spacetimes</title>
       <link>https://doi.org/10.1088/1361-6382/aec833</link>
       <guid isPermaLink="true">https://doi.org/10.1088/1361-6382/aec833</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
       <dc:creator>Zosangzuala Chhakchhuak</dc:creator>
       <dc:creator>Uday Chand De</dc:creator>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Zosangzuala Chhakchhuak, Uday Chand De&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1361-6382/aec833&lt;/p&gt;&lt;p&gt;We study finite-$N$ gradient quasi-Einstein structures on the&amp;amp;#xD;four-dimensional Kerr--Newman--(anti-)de Sitter family through intrinsic curvature identities. Passing from the potential $f$ to the positive warping function $w=e^{-f/N}$ converts the problem into a Hessian equation. Its trace, divergence, curvature integrability, and conformal compactification are combined with the aligned $2+2$ Ricci eigensplitting of the Einstein--Maxwell field.&amp;amp;#xD;&amp;amp;#xD;We first apply the established constant-scalar-curvature Ricci-spectral identity. It implies that every charged Kerr--Newman--(A)dS domain admits no gradient $N$-quasi-Einstein structure when $N\neq1$. On the vacuum Kerr--(A)dS branch with nonzero mass, Weyl-nullity rigidity shows that every finite-$N$ structure is trivial. The exceptional charged value $N=1$ is resolved for the de Sitter and anti-de Sitter black-hole branches under the stated stationary-axisymmetric horizon, axis, and conformal-boundary assumptions. For de Sitter domains an exact horizon-flux law gives nonexistence between two nondegenerate horizons. For subextremal anti-de Sitter domains with $\Xi&amp;gt;0$, we prove nonexistence in the stated polyhomogeneous conformal-boundary class: the non-normalizable coefficient is shown to be an almost-Einstein scale on the conformal cylinder and is incompatible with positivity, while the normalizable mode has zero asymptotic flux and contradicts the same flux law. Thus no stationary-axisymmetric, horizon- and axis-regular, conformally admissible positive gradient $1$-quasi-Einstein warping function exists on such a charged Kerr--Newman--AdS domain of outer communications. The fully rotating asymptotically flat charged branch at $N=1$ is identified as the remaining open case. We also obtain complete rigidity for the charged Reissner--Nordstr&amp;quot;om--(A)dS branch for stationary, spherically symmetric potentials $w=W(r)$, and prove a parallel rigidity theorem for ordinary gradient Ricci solitons on the black-hole domains considered here.&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Zosangzuala Chhakchhuak, Uday Chand De&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1361-6382/aec833&lt;/p&gt;&lt;p&gt;We study finite- N gradient quasi-Einstein structures on the four-dimensional Kerr–Newman–(anti-)de Sitter family through intrinsic curvature identities. Passing from the potential f to the positive warping function w = e − f / N converts the problem into a Hessian equation. Its trace, divergence, curvature integrability, and conformal compactification are combined with the aligned 2 + 2 Ricci eigensplitting of the Einstein–Maxwell field. We first apply the established constant-scalar-curvature Ricci-spectral identity. It implies that every charged Kerr–Newman–(A)dS domain admits no gradient N -quasi-Einstein structure when N ≠ 1 . On the vacuum Kerr–(A)dS branch with nonzero mass, Weyl-nullity rigidity shows that every finite- N structure is trivial. The exceptional charged value N = 1 is resolved for the de Sitter and anti-de Sitter black-hole branches under the stated stationary-axisymmetric horizon, axis, and conformal-boundary assumptions. For de Sitter domains an exact horizon-flux law gives nonexistence between two nondegenerate horizons. For subextremal anti-de Sitter domains with Ξ &amp;gt; 0 , we prove nonexistence in the stated polyhomogeneous conformal-boundary class: the non-normalizable coefficient is shown to be an almost-Einstein scale on the conformal cylinder and is incompatible with positivity, while the normalizable mode has zero asymptotic flux and contradicts the same flux law. Thus no stationary-axisymmetric, horizon- and axis-regular, conformally admissible positive gradient 1 -quasi-Einstein warping function exists on such a charged Kerr–Newman–AdS domain of outer communications. The fully rotating asymptotically flat charged branch at N = 1 is identified as the remaining open case. We also obtain complete rigidity for the charged Reissner–Nordström–(A)dS branch for stationary, spherically symmetric potentials w = W ( r ) , and prove a parallel rigidity theorem for ordinary gradient Ricci solitons on the black-hole domains considered here.&lt;/p&gt;</description>
     </item>
     <item>
       <title>An Exact Ordering Obstruction and Domain Mismatch at a Clock Turning Point in Quadratic f (R) Quantum Cosmology</title>
@@ -120,10 +174,10 @@
       <title>Image of a wormhole with an arbitrary throat profile</title>
       <link>https://doi.org/10.1088/1361-6382/aec82f</link>
       <guid isPermaLink="true">https://doi.org/10.1088/1361-6382/aec82f</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
       <dc:creator>Valeria A Ishkaeva</dc:creator>
       <dc:creator>Sergey V Sushkov</dc:creator>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Valeria A Ishkaeva, Sergey V Sushkov&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1361-6382/aec82f&lt;/p&gt;&lt;p&gt;We investigate the observable signatures -- the shadow, the throat silhouette, and the frequency-shift map of the inner plunging flow of an accretion disk -- for a family of static, spherically symmetric wormholes with an arbitrary throat profile. First, we derive expressions for the shadow radius, the throat silhouette radius, and the photon energy shift for a general static, spherically symmetric metric. Then we apply these results to a specific wormhole metric containing three free parameters: the throat radius $a$, the throat length $\lambda$, and the parameter $u_0$ that controls the depth of the gravitational well. We numerically obtain the shadow and silhouette radii as functions of $\lambda$, $u_0$, and $a$, construct the frequency-shift map of the inner plunging flow of an accretion disk for three representative parameter sets, and compare the results with those for a Schwarzschild black hole. We find that the wormhole shadow and the throat silhouette radii can coincide separately with the shadow and event horizon silhouette of a Schwarzschild black hole of the same mass.&amp;amp;#xD;Nevertheless, the frequency-shift distributions of the inner flow for the wormhole and the black hole differ substantially. In wormhole images, the Doppler effect plays a major role, not the gravitational redshift.&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Valeria A Ishkaeva, Sergey V Sushkov&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1361-6382/aec82f&lt;/p&gt;&lt;p&gt;We investigate the observable signatures—the shadow, the throat silhouette, and the frequency-shift map of the inner plunging flow of an accretion disk—for a family of static, spherically symmetric wormholes with an arbitrary throat profile. First, we derive expressions for the shadow radius, the throat silhouette radius, and the photon energy shift for a general static, spherically symmetric metric. Then we apply these results to a specific wormhole metric containing three free parameters: the throat radius a , the throat length λ , and the parameter u 0 that controls the depth of the gravitational well. We numerically obtain the shadow and silhouette radii as functions of λ , u 0 , and a , construct the frequency-shift map of the inner plunging flow of an accretion disk for three representative parameter sets, and compare the results with those for a Schwarzschild black hole. We find that the wormhole shadow and the throat silhouette radii can coincide separately with the shadow and event horizon silhouette of a Schwarzschild black hole of the same mass. Nevertheless, the frequency-shift distributions of the inner flow for the wormhole and the black hole differ substantially. In wormhole images, the Doppler effect plays a major role, not the gravitational redshift.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Fundamental Noise and Gravitational-Wave Sensitivity of the Laser Interferometer Lunar Antenna (LILA)</title>
@@ -170,41 +224,283 @@
       <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Erdem Sucu, İzzet SAKALLI, Orhan Donmez, Ghulam Mustafa&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1361-6382/aec753&lt;/p&gt;&lt;p&gt;We investigate a static, spherically symmetric black hole arising from Einstein gravity coupled to a confining nonlinear electrodynamics model in which Maxwell theory is recovered in the strong-field regime while nonlinear corrections govern the weak-field domain. The metric function is asymptotically Schwarzschild but carries a Q3/(9ξ2r4) correction, with the standard Reissner-Nordstr¨om Q2/r2 term absent.The Maxwell limit thus appears in the ultraviolet rather than in the infrared, opposite to Born-Infeld, Bardeen-type, and exponential-logarithmic models [ 1 –5 ], and the parameter combination Q3/ξ2 defines an observable axis without counterpart in those constructions. We map this axis onto the horizon structure, weak-field deflection in vacuum and in plasma and axion-plasmon media, gravitational redshift, photon sphere (governed by a quartic equation), Lyapunov exponent, and shadow size, with all leading corrections proportional to Q3/ξ2 rather than Q2. The Joule-Thomson expansion coefficient and heat capacity locate a second-order phase transition with mean-field exponents β = 1/2 and γ = 1, the constant-pressure heat capacity diverging there as a simple pole, while the inversion-to-critical temperature ratio Ti/Tc ≈ 0.46 at (M, Q, ξ) = (1, 0.5, 0.5) deviates from the value 1/2 characteristic of charged AdS black holes, providing a model-distinguishing thermodynamic quantity. Fully relativistic Bondi-Hoyle-Lyttleton simulations show that the confining geometry enhances the mass accretion rate by a factor of about 1.4 relative to Schwarzschild and generates stable 3 : 2 and 2 : 1 HFQPO commensurabilities matching observations from black hole X-ray binaries. Discriminants from shadow imaging, X-ray spectroscopy, and timing data are collected in Table II. The model reproduces HFQPO pairs without invoking black hole spin.&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Out-of-Equilibrium Effects in Non-Radial Relativistic Stellar Perturbations: A Model-Agnostic Formulation and Mode Analysis</title>
+      <title>Out-of-equilibrium effects in non-radial relativistic stellar perturbations: a model-agnostic formulation and mode analysis</title>
       <link>https://doi.org/10.1088/1361-6382/aec6eb</link>
       <guid isPermaLink="true">https://doi.org/10.1088/1361-6382/aec6eb</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
       <dc:creator>Takuya Katagiri</dc:creator>
       <dc:creator>Victor Guedes</dc:creator>
       <dc:creator>Kent Yagi</dc:creator>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Takuya Katagiri, Victor Guedes, Kent Yagi&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1361-6382/aec6eb&lt;/p&gt;&lt;p&gt;We present a systematic, model-agnostic analysis of out-of-equilibrium effects, including viscosity and thermal conductivity, in non-radial oscillations of relativistic stars. Extending the Lindblom-Detweiler formalism, we construct, to our knowledge, the first general framework for linear, non-radial relativistic stellar perturbations that incorporates generic nonequilibrium corrections to the perfect-fluid sector in both the even- and odd-parity channels. Our framework is formulated in terms of the tensorial structure and thermodynamic decomposition of generic corrections without relying on any specific constitutive relations, thereby allowing us to elucidate, at a structural level, how these effects enter the perturbation equations and contribute to geometric deformations and fluid fluctuations. As an application, we consider the Bemfica-Disconzi-Noronha-Kovtun fluid and perturbatively investigate shifts in the frequencies and damping times of modes connected to their perfect-fluid counterparts in the limit of vanishing transport coefficients. We also identify structural features of the closed eigenvalue problem that suggest the possibility of additional mode families. Our formalism provides a unified framework for analyzing how different relativistic fluid theories modify the structure of non-radial stellar perturbations.&amp;amp;#xD;&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Takuya Katagiri, Victor Guedes, Kent Yagi&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1361-6382/aec6eb&lt;/p&gt;&lt;p&gt;We present a systematic, model-agnostic analysis of out-of-equilibrium effects, including viscosity and thermal conductivity, in non-radial oscillations of relativistic stars. Extending the Lindblom–Detweiler formalism, we construct, to our knowledge, the first general framework for linear, non-radial relativistic stellar perturbations that incorporates generic nonequilibrium corrections to the perfect-fluid sector in both the even- and odd-parity channels. Our framework is formulated in terms of the tensorial structure and thermodynamic decomposition of generic corrections without relying on any specific constitutive relations, thereby allowing us to elucidate, at a structural level, how these effects enter the perturbation equations and contribute to geometric deformations and fluid fluctuations. As an application, we consider the Bemfica–Disconzi–Noronha–Kovtun fluid and perturbatively investigate shifts in the frequencies and damping times of modes connected to their perfect-fluid counterparts in the limit of vanishing transport coefficients. We also identify structural features of the closed eigenvalue problem that suggest the possibility of additional mode families. Our formalism provides a unified framework for analyzing how different relativistic fluid theories modify the structure of non-radial stellar perturbations.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Narrow spectral artifact investigation and mitigation in LIGO data from the fourth LIGO-Virgo-KAGRA observing run</title>
       <link>https://doi.org/10.1088/1361-6382/aec67d</link>
       <guid isPermaLink="true">https://doi.org/10.1088/1361-6382/aec67d</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-      <dc:creator>Evan Goetz</dc:creator>
-      <dc:creator>Ansel Neunzert</dc:creator>
-      <dc:creator>Alan Matthew Knee</dc:creator>
-      <dc:creator>Alicia Calafat</dc:creator>
-      <dc:creator>Xuanye Fan</dc:creator>
-      <dc:creator>Joan-René Mérou</dc:creator>
-      <dc:creator>Kiet Anh Pham</dc:creator>
-      <dc:creator>Taylor Starkman</dc:creator>
-      <dc:creator>Nancy Aggarwal</dc:creator>
-      <dc:creator>Zain Singh Bhalla</dc:creator>
-      <dc:creator>Joe Bayley</dc:creator>
-      <dc:creator>Yutong Bu</dc:creator>
-      <dc:creator>Julian Carlin</dc:creator>
-      <dc:creator>Philip Charlton</dc:creator>
-      <dc:creator>Xingyu Chen</dc:creator>
-      <dc:creator>Gong Cheng</dc:creator>
-      <dc:creator>Thippayawis Cheunchitra</dc:creator>
-      <dc:creator>Nelson Christensen</dc:creator>
-      <dc:creator>Ann-Adley Claveus</dc:creator>
-      <dc:creator>Camilla Compton</dc:creator>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Evan Goetz, Ansel Neunzert, Alan Matthew Knee, Alicia Calafat, Xuanye Fan, Joan-René Mérou, Kiet Anh Pham, Taylor Starkman, Nancy Aggarwal, Zain Singh Bhalla, Joe Bayley, Yutong Bu, Julian Carlin, Philip Charlton, Xingyu Chen, Gong Cheng, Thippayawis Cheunchitra, Nelson Christensen, Ann-Adley Claveus, Camilla Compton&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1361-6382/aec67d&lt;/p&gt;&lt;p&gt;We present efforts to identify, characterize, and mitigate narrow spectral artifacts in LIGO detector data during the fourth LIGO-Virgo-KAGRA observing run. Narrow spectral artifacts in gravitational-wave detectors are non-astrophysical noise sources that can degrade searches for narrowband persistent gravitational waves. Identifying and, where possible, mitigating these noise sources is one of the core efforts of the LIGO Detector Characterization group. Key software tools have been updated and new tools deployed for the fourth LIGO-Virgo-KAGRA observing run to facilitate investigations and data monitoring. We discuss these tool upgrades, and present several identified narrowband artifacts that have been successfully investigated and mitigated in LIGO data and others that remain unresolved. Regardless of whether artifacts are mitigated or not, narrowband persistent gravitational-wave searches require information on which frequency bands contain non-astrophysical artifacts. Minimizing the number of bands containing non-astrophysical artifacts is essential to maximize the potential for discovery of a new class of gravitational-wave signals.&lt;/p&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>E Goetz</dc:creator>
+      <dc:creator>A Neunzert</dc:creator>
+      <dc:creator>A M Knee</dc:creator>
+      <dc:creator>A Calafat</dc:creator>
+      <dc:creator>X Fan</dc:creator>
+      <dc:creator>J R Mérou</dc:creator>
+      <dc:creator>K A Pham</dc:creator>
+      <dc:creator>T Starkman</dc:creator>
+      <dc:creator>N Aggarwal</dc:creator>
+      <dc:creator>Z Bhalla</dc:creator>
+      <dc:creator>P Baxi</dc:creator>
+      <dc:creator>J Bayley</dc:creator>
+      <dc:creator>Y Bu</dc:creator>
+      <dc:creator>J B Carlin</dc:creator>
+      <dc:creator>P Charlton</dc:creator>
+      <dc:creator>X Chen</dc:creator>
+      <dc:creator>G Cheng</dc:creator>
+      <dc:creator>T Cheunchitra</dc:creator>
+      <dc:creator>N Christensen</dc:creator>
+      <dc:creator>A Claveus</dc:creator>
+      <dc:creator>C M Compton</dc:creator>
+      <dc:creator>M W Coughlin</dc:creator>
+      <dc:creator>F De Lillo</dc:creator>
+      <dc:creator>L Dunn</dc:creator>
+      <dc:creator>S E Dwyer</dc:creator>
+      <dc:creator>A Effler</dc:creator>
+      <dc:creator>T A Ferreira</dc:creator>
+      <dc:creator>B Finkel</dc:creator>
+      <dc:creator>P Goodarzi</dc:creator>
+      <dc:creator>A E Granados</dc:creator>
+      <dc:creator>H Guo</dc:creator>
+      <dc:creator>C Hsiung</dc:creator>
+      <dc:creator>K Janssens</dc:creator>
+      <dc:creator>S Kandhasamy</dc:creator>
+      <dc:creator>K Kawabe</dc:creator>
+      <dc:creator>Y-M Kim</dc:creator>
+      <dc:creator>T Kimpson</dc:creator>
+      <dc:creator>R Krismer</dc:creator>
+      <dc:creator>M Lalleman</dc:creator>
+      <dc:creator>Y S C Lee</dc:creator>
+      <dc:creator>N K Y Low</dc:creator>
+      <dc:creator>J C Martins</dc:creator>
+      <dc:creator>H Middleton</dc:creator>
+      <dc:creator>C-A Miritescu</dc:creator>
+      <dc:creator>D Nykamp</dc:creator>
+      <dc:creator>J O’Leary</dc:creator>
+      <dc:creator>A Renzini</dc:creator>
+      <dc:creator>K Riles</dc:creator>
+      <dc:creator>A Romero-Rodríguez</dc:creator>
+      <dc:creator>J R Sanders</dc:creator>
+      <dc:creator>R M S Schofield</dc:creator>
+      <dc:creator>D Singh</dc:creator>
+      <dc:creator>D Singh</dc:creator>
+      <dc:creator>R Slocum</dc:creator>
+      <dc:creator>Q Song</dc:creator>
+      <dc:creator>J Suresh</dc:creator>
+      <dc:creator>S Suyamprakasam</dc:creator>
+      <dc:creator>J D Tasson</dc:creator>
+      <dc:creator>A Tripathee</dc:creator>
+      <dc:creator>A F Vargas</dc:creator>
+      <dc:creator>A Wang</dc:creator>
+      <dc:creator>K Wu</dc:creator>
+      <dc:creator>J Yee</dc:creator>
+      <dc:creator>J Yi</dc:creator>
+      <dc:creator>Z Zhang</dc:creator>
+      <dc:creator>R Abbott</dc:creator>
+      <dc:creator>I Abouelfettouh</dc:creator>
+      <dc:creator>R X Adhikari</dc:creator>
+      <dc:creator>A Ananyeva</dc:creator>
+      <dc:creator>S Appert</dc:creator>
+      <dc:creator>S K Apple</dc:creator>
+      <dc:creator>K Arai</dc:creator>
+      <dc:creator>N Aritomi</dc:creator>
+      <dc:creator>S M Aston</dc:creator>
+      <dc:creator>M Ball</dc:creator>
+      <dc:creator>S W Ballmer</dc:creator>
+      <dc:creator>D Barker</dc:creator>
+      <dc:creator>L Barsotti</dc:creator>
+      <dc:creator>B K Berger</dc:creator>
+      <dc:creator>J Betzwieser</dc:creator>
+      <dc:creator>D Bhattacharjee</dc:creator>
+      <dc:creator>G Billingsley</dc:creator>
+      <dc:creator>S Biscans</dc:creator>
+      <dc:creator>C D Blair</dc:creator>
+      <dc:creator>N Bode</dc:creator>
+      <dc:creator>E Bonilla</dc:creator>
+      <dc:creator>V Bossilkov</dc:creator>
+      <dc:creator>A Branch</dc:creator>
+      <dc:creator>A F Brooks</dc:creator>
+      <dc:creator>D D Brown</dc:creator>
+      <dc:creator>J Bryant</dc:creator>
+      <dc:creator>C Cahillane</dc:creator>
+      <dc:creator>S R Callos</dc:creator>
+      <dc:creator>H Cao</dc:creator>
+      <dc:creator>E Capote</dc:creator>
+      <dc:creator>F Clara</dc:creator>
+      <dc:creator>J Collins</dc:creator>
+      <dc:creator>G Connolly</dc:creator>
+      <dc:creator>R Cottingham</dc:creator>
+      <dc:creator>D C Coyne</dc:creator>
+      <dc:creator>R Crouch</dc:creator>
+      <dc:creator>J Csizmazia</dc:creator>
+      <dc:creator>A Cumming</dc:creator>
+      <dc:creator>L P Dartez</dc:creator>
+      <dc:creator>D Davis</dc:creator>
+      <dc:creator>N Demos</dc:creator>
+      <dc:creator>E Dohmen</dc:creator>
+      <dc:creator>K L Dooley</dc:creator>
+      <dc:creator>J C Driggers</dc:creator>
+      <dc:creator>A Ejlli</dc:creator>
+      <dc:creator>T Etzel</dc:creator>
+      <dc:creator>M Evans</dc:creator>
+      <dc:creator>J Feicht</dc:creator>
+      <dc:creator>R Frey</dc:creator>
+      <dc:creator>W Frischhertz</dc:creator>
+      <dc:creator>P Fritschel</dc:creator>
+      <dc:creator>V V Frolov</dc:creator>
+      <dc:creator>M Fuentes-Garcia</dc:creator>
+      <dc:creator>P Fulda</dc:creator>
+      <dc:creator>M Fyffe</dc:creator>
+      <dc:creator>D Ganapathy</dc:creator>
+      <dc:creator>B Gateley</dc:creator>
+      <dc:creator>T Gayer</dc:creator>
+      <dc:creator>J A Giaime</dc:creator>
+      <dc:creator>K D Giardina</dc:creator>
+      <dc:creator>J Glanzer</dc:creator>
+      <dc:creator>R Goetz</dc:creator>
+      <dc:creator>A W Goodwin-Jones</dc:creator>
+      <dc:creator>S Gras</dc:creator>
+      <dc:creator>C Gray</dc:creator>
+      <dc:creator>D Griffith</dc:creator>
+      <dc:creator>H Grote</dc:creator>
+      <dc:creator>T Guidry</dc:creator>
+      <dc:creator>J Gurs</dc:creator>
+      <dc:creator>E D Hall</dc:creator>
+      <dc:creator>J Hanks</dc:creator>
+      <dc:creator>J Hanson</dc:creator>
+      <dc:creator>M C Heintze</dc:creator>
+      <dc:creator>A F Helmling-Cornell</dc:creator>
+      <dc:creator>N A Holland</dc:creator>
+      <dc:creator>D Hoyland</dc:creator>
+      <dc:creator>H Y Huang</dc:creator>
+      <dc:creator>Y Inoue</dc:creator>
+      <dc:creator>A L James</dc:creator>
+      <dc:creator>A Jamies</dc:creator>
+      <dc:creator>R Jaume</dc:creator>
+      <dc:creator>A Jennings</dc:creator>
+      <dc:creator>W Jia</dc:creator>
+      <dc:creator>D H Jones</dc:creator>
+      <dc:creator>H B Kabagoz</dc:creator>
+      <dc:creator>S Karat</dc:creator>
+      <dc:creator>S Karki</dc:creator>
+      <dc:creator>M Kasprzack</dc:creator>
+      <dc:creator>D Keitel</dc:creator>
+      <dc:creator>N Kijbunchoo</dc:creator>
+      <dc:creator>P J King</dc:creator>
+      <dc:creator>J S Kissel</dc:creator>
+      <dc:creator>K Komori</dc:creator>
+      <dc:creator>A Kontos</dc:creator>
+      <dc:creator>R Kumar</dc:creator>
+      <dc:creator>K Kuns</dc:creator>
+      <dc:creator>M Landry</dc:creator>
+      <dc:creator>B Lantz</dc:creator>
+      <dc:creator>M Laxen</dc:creator>
+      <dc:creator>K Lee</dc:creator>
+      <dc:creator>M Lesovsky</dc:creator>
+      <dc:creator>F Llamas Villarreal</dc:creator>
+      <dc:creator>M Lormand</dc:creator>
+      <dc:creator>H A Loughlin</dc:creator>
+      <dc:creator>R Macas</dc:creator>
+      <dc:creator>M MacInnis</dc:creator>
+      <dc:creator>C N Makarem</dc:creator>
+      <dc:creator>B Mannix</dc:creator>
+      <dc:creator>G L Mansell</dc:creator>
+      <dc:creator>R M Martin</dc:creator>
+      <dc:creator>K Mason</dc:creator>
+      <dc:creator>F Matichard</dc:creator>
+      <dc:creator>N Mavalvala</dc:creator>
+      <dc:creator>N Maxwell</dc:creator>
+      <dc:creator>G McCarrol</dc:creator>
+      <dc:creator>R McCarthy</dc:creator>
+      <dc:creator>D E McClelland</dc:creator>
+      <dc:creator>S McCormick</dc:creator>
+      <dc:creator>T McRae</dc:creator>
+      <dc:creator>F Mera</dc:creator>
+      <dc:creator>E L Merilh</dc:creator>
+      <dc:creator>F Meylahn</dc:creator>
+      <dc:creator>R Mittleman</dc:creator>
+      <dc:creator>D Moraru</dc:creator>
+      <dc:creator>G Moreno</dc:creator>
+      <dc:creator>A Mullavey</dc:creator>
+      <dc:creator>M Nakano</dc:creator>
+      <dc:creator>T J N Nelson</dc:creator>
+      <dc:creator>J Notte</dc:creator>
+      <dc:creator>J Oberling</dc:creator>
+      <dc:creator>T O’Hanlon</dc:creator>
+      <dc:creator>R Oram</dc:creator>
+      <dc:creator>C Osthelder</dc:creator>
+      <dc:creator>D J Ottaway</dc:creator>
+      <dc:creator>H Overmier</dc:creator>
+      <dc:creator>W Parker</dc:creator>
+      <dc:creator>O Patane</dc:creator>
+      <dc:creator>A Pele</dc:creator>
+      <dc:creator>H Pham</dc:creator>
+      <dc:creator>M Pirello</dc:creator>
+      <dc:creator>J Pullin</dc:creator>
+      <dc:creator>V Quetschke</dc:creator>
+      <dc:creator>K E Ramirez</dc:creator>
+      <dc:creator>K Ransom</dc:creator>
+      <dc:creator>J Reyes</dc:creator>
+      <dc:creator>J W Richardson</dc:creator>
+      <dc:creator>M Robinson</dc:creator>
+      <dc:creator>J G Rollins</dc:creator>
+      <dc:creator>C L Romel</dc:creator>
+      <dc:creator>J H Romie</dc:creator>
+      <dc:creator>M P Ross</dc:creator>
+      <dc:creator>B I Rotimi</dc:creator>
+      <dc:creator>K Ryan</dc:creator>
+      <dc:creator>T Sadecki</dc:creator>
+      <dc:creator>A Sanchez</dc:creator>
+      <dc:creator>E J Sanchez</dc:creator>
+      <dc:creator>L E Sanchez</dc:creator>
+      <dc:creator>R L Savage</dc:creator>
+      <dc:creator>D Schaetzl</dc:creator>
+      <dc:creator>M G Schiworski</dc:creator>
+      <dc:creator>R Schnabel</dc:creator>
+      <dc:creator>E Schwartz</dc:creator>
+      <dc:creator>D Sellers</dc:creator>
+      <dc:creator>T Shaffer</dc:creator>
+      <dc:creator>R W Short</dc:creator>
+      <dc:creator>D Sigg</dc:creator>
+      <dc:creator>A M Sintes</dc:creator>
+      <dc:creator>B J J Slagmolen</dc:creator>
+      <dc:creator>C Soike</dc:creator>
+      <dc:creator>S Soni</dc:creator>
+      <dc:creator>V Srivastava</dc:creator>
+      <dc:creator>L Sun</dc:creator>
+      <dc:creator>D B Tanner</dc:creator>
+      <dc:creator>M Thomas</dc:creator>
+      <dc:creator>P Thomas</dc:creator>
+      <dc:creator>K A Thorne</dc:creator>
+      <dc:creator>M R Todd</dc:creator>
+      <dc:creator>C I Torrie</dc:creator>
+      <dc:creator>G Traylor</dc:creator>
+      <dc:creator>A S Ubhi</dc:creator>
+      <dc:creator>G Vajente</dc:creator>
+      <dc:creator>J Vanosky</dc:creator>
+      <dc:creator>A Vecchio</dc:creator>
+      <dc:creator>P J Veitch</dc:creator>
+      <dc:creator>A M Vibhute</dc:creator>
+      <dc:creator>E R G von Reis</dc:creator>
+      <dc:creator>J Warner</dc:creator>
+      <dc:creator>B Weaver</dc:creator>
+      <dc:creator>R Weiss</dc:creator>
+      <dc:creator>C Whittle</dc:creator>
+      <dc:creator>B Willke</dc:creator>
+      <dc:creator>C C Wipf</dc:creator>
+      <dc:creator>J L Wright</dc:creator>
+      <dc:creator>V A Xu</dc:creator>
+      <dc:creator>H Yamamoto</dc:creator>
+      <dc:creator>L Zhang</dc:creator>
+      <dc:creator>M E Zucker</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; E Goetz, A Neunzert, A M Knee, A Calafat, X Fan, J R Mérou, K A Pham, T Starkman, N Aggarwal, Z Bhalla, P Baxi, J Bayley, Y Bu, J B Carlin, P Charlton, X Chen, G Cheng, T Cheunchitra, N Christensen, A Claveus, C M Compton, M W Coughlin, F De Lillo, L Dunn, S E Dwyer, A Effler, T A Ferreira, B Finkel, P Goodarzi, A E Granados, H Guo, C Hsiung, K Janssens, S Kandhasamy, K Kawabe, Y-M Kim, T Kimpson, R Krismer, M Lalleman, Y S C Lee, N K Y Low, J C Martins, H Middleton, C-A Miritescu, D Nykamp, J O’Leary, A Renzini, K Riles, A Romero-Rodríguez, J R Sanders, R M S Schofield, D Singh, D Singh, R Slocum, Q Song, J Suresh, S Suyamprakasam, J D Tasson, A Tripathee, A F Vargas, A Wang, K Wu, J Yee, J Yi, Z Zhang, R Abbott, I Abouelfettouh, R X Adhikari, A Ananyeva, S Appert, S K Apple, K Arai, N Aritomi, S M Aston, M Ball, S W Ballmer, D Barker, L Barsotti, B K Berger, J Betzwieser, D Bhattacharjee, G Billingsley, S Biscans, C D Blair, N Bode, E Bonilla, V Bossilkov, A Branch, A F Brooks, D D Brown, J Bryant, C Cahillane, S R Callos, H Cao, E Capote, F Clara, J Collins, G Connolly, R Cottingham, D C Coyne, R Crouch, J Csizmazia, A Cumming, L P Dartez, D Davis, N Demos, E Dohmen, K L Dooley, J C Driggers, A Ejlli, T Etzel, M Evans, J Feicht, R Frey, W Frischhertz, P Fritschel, V V Frolov, M Fuentes-Garcia, P Fulda, M Fyffe, D Ganapathy, B Gateley, T Gayer, J A Giaime, K D Giardina, J Glanzer, R Goetz, A W Goodwin-Jones, S Gras, C Gray, D Griffith, H Grote, T Guidry, J Gurs, E D Hall, J Hanks, J Hanson, M C Heintze, A F Helmling-Cornell, N A Holland, D Hoyland, H Y Huang, Y Inoue, A L James, A Jamies, R Jaume, A Jennings, W Jia, D H Jones, H B Kabagoz, S Karat, S Karki, M Kasprzack, D Keitel, N Kijbunchoo, P J King, J S Kissel, K Komori, A Kontos, R Kumar, K Kuns, M Landry, B Lantz, M Laxen, K Lee, M Lesovsky, F Llamas Villarreal, M Lormand, H A Loughlin, R Macas, M MacInnis, C N Makarem, B Mannix, G L Mansell, R M Martin, K Mason, F Matichard, N Mavalvala, N Maxwell, G McCarrol, R McCarthy, D E McClelland, S McCormick, T McRae, F Mera, E L Merilh, F Meylahn, R Mittleman, D Moraru, G Moreno, A Mullavey, M Nakano, T J N Nelson, J Notte, J Oberling, T O’Hanlon, R Oram, C Osthelder, D J Ottaway, H Overmier, W Parker, O Patane, A Pele, H Pham, M Pirello, J Pullin, V Quetschke, K E Ramirez, K Ransom, J Reyes, J W Richardson, M Robinson, J G Rollins, C L Romel, J H Romie, M P Ross, B I Rotimi, K Ryan, T Sadecki, A Sanchez, E J Sanchez, L E Sanchez, R L Savage, D Schaetzl, M G Schiworski, R Schnabel, E Schwartz, D Sellers, T Shaffer, R W Short, D Sigg, A M Sintes, B J J Slagmolen, C Soike, S Soni, V Srivastava, L Sun, D B Tanner, M Thomas, P Thomas, K A Thorne, M R Todd, C I Torrie, G Traylor, A S Ubhi, G Vajente, J Vanosky, A Vecchio, P J Veitch, A M Vibhute, E R G von Reis, J Warner, B Weaver, R Weiss, C Whittle, B Willke, C C Wipf, J L Wright, V A Xu, H Yamamoto, L Zhang, M E Zucker&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1361-6382/aec67d&lt;/p&gt;&lt;p&gt;We present efforts to identify, characterize, and mitigate narrow spectral artifacts in laser interferometer gravitational-wave observatory (LIGO) detector data during the fourth LIGO-Virgo-KAGRA (LVK) observing run. Narrow spectral artifacts in gravitational-wave detectors are non-astrophysical noise sources that can degrade searches for narrowband persistent gravitational waves. Identifying and, where possible, mitigating these noise sources is one of the core efforts of the LIGO detector characterization group. Key software tools have been updated and new tools deployed for the fourth LVK observing run to facilitate investigations and data monitoring. We discuss these tool upgrades, and present several identified narrowband artifacts that have been successfully investigated and mitigated in LIGO data and others that remain unresolved. Regardless of whether artifacts are mitigated or not, narrowband persistent gravitational-wave searches require information on which frequency bands contain non-astrophysical artifacts. Minimizing the number of bands containing non-astrophysical artifacts is essential to maximize the potential for discovery of a new class of gravitational-wave signals.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Hilbert–Huang transform analysis of SASI signatures in core-collapse supernova gravitational waves</title>
@@ -245,12 +541,12 @@
       <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Parinya Karndumri&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1361-6382/aec5eb&lt;/p&gt;&lt;p&gt;We find a large class of supersymmetric Janus solutions from five-dimensional N = 4 gauged supergravity coupled to five vector multiplets with S O ( 2 ) D × S O ( 3 ) × S O ( 3 ) gauge group. The gauged supergravity admits four supersymmetric A d S 5 vacua, two N = 4 with S O ( 2 ) D × S O ( 3 ) × S O ( 3 ) and S O ( 2 ) D × S O ( 3 ) diag symmetric A d S 5 vacua and two N = 2 with S O ( 2 ) diag × S O ( 3 ) and S O ( 2 ) diag symmetric ones. In a truncation to three vector multiplets, the gauge group is given by S O ( 2 ) × S O ( 3 ) × S O ( 3 ) , and the resulting gauged supergravity admits only two N = 4 supersymmetric A d S 5 vacua with S O ( 2 ) × S O ( 3 ) × S O ( 3 ) and S O ( 2 ) × S O ( 3 ) diag residual symmetries. By considering the S O ( 2 ) diag invariant sector within this truncation, we find a number of supersymetric Janus interfaces between the two N = 4 vacua on both sides as well as an RG-flow interface between S O ( 2 ) × S O ( 3 ) × S O ( 3 ) and S O ( 2 ) × S O ( 3 ) diag symmetric vacua on each side. By repeating the analysis in the full S O ( 2 ) D × S O ( 3 ) × S O ( 3 ) gauged supergravity, we find Janus solutions interpolating between the aforementioned four supersymmetric A d S 5 vacua as well as examples of multi-Janus interfaces between these vacua.&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Killing tensors of Weyl's Class</title>
+      <title>Killing tensors of Weyl’s class</title>
       <link>https://doi.org/10.1088/1361-6382/aec52a</link>
       <guid isPermaLink="true">https://doi.org/10.1088/1361-6382/aec52a</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
       <dc:creator>Dionysios Kokkinos</dc:creator>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Dionysios Kokkinos&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1361-6382/aec52a&lt;/p&gt;&lt;p&gt;In this work we focus on Weyl&amp;#x27;s class, a simple yet algebraically general class of solutions of static, axisymmetric geometries. Employing the canonical forms of rank-2 Killing tensors, we systematically derive, for all separable coordinate systems at once, the constraints that must be satisfied for these spacetimes to admit genuine hidden symmetries. Our analysis yields an analytical characterization of the obstructions to integrability within subclasses of Weyl&amp;#x27;s class, both in vacuum and electro-vacuum. In particular, we find that no two-Killing-vector member of Weyl&amp;#x27;s class in vacuum admits an irreducible Killing tensor capable of supplying the additional integral of motion required for complete integrability, with Schwarzschild being the only exception. In electro-vacuum, the same holds for charged particles when the Killing tensor is aligned with the electromagnetic field, with Reissner-Nordstr&amp;quot;om as the only exception. As a matter of fact, members of Weyl&amp;#x27;s class admitting a third Killing-vector isometry (i.e. Levi-Civita) are already completely integrable through their manifest symmetries alone, and an explicit integration of the Killing equations shows that they admit only reducible Killing tensors. This result provides an analytic complement to previous analytical and numerical investigations, and establishes a systematic connection between the absence of hidden symmetries and the absence of quadratic integrals beyond the isometries. Beyond the specific classification obtained here, these results demonstrate the potential of our approach regarding the canonical forms of Killing tensor as a systematic tool for probing hidden symmetries in Petrov type I spacetimes.&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Dionysios Kokkinos&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1361-6382/aec52a&lt;/p&gt;&lt;p&gt;In this work we focus on Weyl’s class, a simple yet algebraically general class of solutions of static, axisymmetric geometries. Employing the canonical forms of rank-2 Killing tensors, we systematically derive, for all separable coordinate systems at once, the constraints that must be satisfied for these spacetimes to admit genuine hidden symmetries. Our analysis yields an analytical characterization of the obstructions to integrability within subclasses of Weyl’s class, both in vacuum and electro-vacuum. In particular, we find that no two-Killing-vector member of Weyl’s class in vacuum admits an irreducible Killing tensor capable of supplying the additional integral of motion required for complete integrability, with Schwarzschild being the only exception. In electro-vacuum, the same holds for charged particles when the Killing tensor is aligned with the electromagnetic field, with Reissner–Nordström as the only exception. As a matter of fact, members of Weyl’s class admitting a third Killing-vector isometry (i.e. Levi-Civita) are already completely integrable through their manifest symmetries alone, and an explicit integration of the Killing equations shows that they admit only reducible Killing tensors. This result provides an analytic complement to previous analytical and numerical investigations, and establishes a systematic connection between the absence of hidden symmetries and the absence of quadratic integrals beyond the isometries. Beyond the specific classification obtained here, these results demonstrate the potential of our approach regarding the canonical forms of Killing tensor as a systematic tool for probing hidden symmetries in Petrov type I spacetimes.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Cosmological spacetimes with sign-changing spatial curvature and topological transitions</title>
@@ -266,64 +562,13 @@
       <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Gerardo García-Moreno, Bert Janssen, Alejandro Jiménez Cano, Marc Mars, Miguel Sánchez, Raül Vera&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1361-6382/aec529&lt;/p&gt;&lt;p&gt;Observational evidence, together with practical computations and modeling, supports a Euclidean spatial sector in the current cosmological model based on the Friedman–Lemaître–Robertson–Walker (FLRW) metric. This, however, would imply that the total amount of matter and energy immediately after the Big Bang must have been infinite, an implication that could only be avoided through a transition from a closed to an open Universe, a process forbidden in standard FLRW models. In this article, we investigate the spacetimes resulting from promoting the spatial curvature k in FLRW spacetimes to a time-dependent function, k → k ( t ) , allowing it to change sign and thereby allowing changes in the topology of the constant- t slices. We show that such transitions are consistent with global hyperbolicity when the comoving time is different from a Cauchy time, as recent work by one of the authors demonstrates, since Geroch’s theorem only forbids changes in the topology of the Cauchy surfaces. We construct three distinct geometries exhibiting this behavior using different representations of constant-curvature spaces. We analyze their global properties and identify mild conditions under which they remain globally hyperbolic. Furthermore, we characterize their Killing vectors, proving a general result for spherically symmetric spacetimes and compare them with known geometries in the literature.&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Charged-Particle Orbits and Azimuthal Reversals in the Melvin-Curzon Spacetime</title>
+      <title>Charged-particle orbits and azimuthal reversals in the Melvin-Curzon spacetime</title>
       <link>https://doi.org/10.1088/1361-6382/aec409</link>
       <guid isPermaLink="true">https://doi.org/10.1088/1361-6382/aec409</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
       <dc:creator>Özay Gürtug</dc:creator>
       <dc:creator>S Habib Mazharimousavi</dc:creator>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Özay Gürtug, S Habib Mazharimousavi&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1361-6382/aec409&lt;/p&gt;&lt;p&gt;We investigate the geometry, magnetic-field structure, and charged-particle&amp;amp;#xD;dynamics of the Melvin-Curzon spacetime, an exact Einstein-Maxwell solution&amp;amp;#xD;that combines the directional gravitational field of the Curzon source with&amp;amp;#xD;the magnetic confinement of the Melvin universe. The magnetic field has both&amp;amp;#xD;radial and axial components, in contrast with the purely axial field of the&amp;amp;#xD;Melvin universe, and its axial component reverses across a distinguished&amp;amp;#xD;surface. After deriving the first integrals and the two-dimensional&amp;amp;#xD;effective potential, we specialize to timelike motion on the&amp;amp;#xD;reflection-symmetric equatorial plane. The radial motion is bounded by an&amp;amp;#xD;effective potential that diverges at large radius for every nonzero magnetic&amp;amp;#xD;parameter. Most importantly, the condition for vanishing azimuthal velocity&amp;amp;#xD;is governed by the nonmonotonic function $X^{2}\exp(2/X)$ and can therefore&amp;amp;#xD;admit zero, one degenerate, or two positive stopping radii. This differs&amp;amp;#xD;qualitatively from the pure Melvin case, in which at most one positive&amp;amp;#xD;stopping radius exists. Proper-time integrations reveal cusped, curled,&amp;amp;#xD;rosette-like, and precessing bounded trajectories, depending on whether&amp;amp;#xD;none, one, or both stopping radii belong to the energetically allowed&amp;amp;#xD;interval. The results isolate the Curzon mass deformation as the origin of&amp;amp;#xD;the two-stopping-point structure. \rev{A simple stopping radius crossed in the&amp;amp;#xD;interior of the allowed interval produces a genuine reversal, whereas a&amp;amp;#xD;stopping radius reached at a radial turning point can generate a cusp without&amp;amp;#xD;reversing the azimuthal motion.}&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Cyclic-quadrature intracavity signal amplification for gravitational-wave detectors</title>
-      <link>https://doi.org/10.1088/1361-6382/aec408</link>
-      <guid isPermaLink="true">https://doi.org/10.1088/1361-6382/aec408</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <dc:creator>Kaido Suzuki</dc:creator>
-      <dc:creator>Ryo Iden</dc:creator>
-      <dc:creator>Ken-ichi Harada</dc:creator>
-      <dc:creator>Kentaro Somiya</dc:creator>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Kaido Suzuki, Ryo Iden, Ken-ichi Harada, Kentaro Somiya&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1361-6382/aec408&lt;/p&gt;&lt;p&gt;The high-frequency sensitivity of laser-interferometric gravitational-wave detectors is limited by quantum shot noise. Increasing the circulating optical power reduces shot noise, but is constrained by thermal effects and optomechanical instabilities. We propose cyclic-quadrature intracavity signal amplification, in which an optical parametric amplifier (OPA) acts as a phase-sensitive amplifier for the gravitational-wave signal quadrature. The OPA is placed in a quadrature-rotation cavity formed by adding a quadrature-rotation mirror on the output side of the main interferometer. With this cavity detuned by π / 4 , the optical quadratures rotate by π / 2 on each round trip, so a signal generated in the phase quadrature contributes to the readout phase quadrature only after odd-numbered passes through the OPA. Successive contributions to the readout phase quadrature, which are separated by two round trips, have alternating signs, making this two-round-trip evolution anti-resonant. During each two-round-trip cycle, however, the same field experiences one amplification and one deamplification, so neither vacuum squeezing nor parametric gain accumulates. Despite the destructive interference between signal contributions separated by two round trips, the OPA increases the signal component extracted through the output coupler, thereby improving the signal-to-noise ratio. When the OPA gain is sufficiently large, the response approaches that of an interferometer with an effective power enhancement of 1 / τ 2 , where τ is the amplitude transmissivity of the quadrature-rotation mirror that forms the amplifier cavity. We apply the proposed scheme to a current gravitational-wave detector with a near-future upgrade and show that it improves the quantum-noise-limited sensitivity over a broad frequency range extending into the kilohertz band.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Detecting classical nova-like explosions with LISA</title>
-      <link>https://doi.org/10.1088/1361-6382/aec407</link>
-      <guid isPermaLink="true">https://doi.org/10.1088/1361-6382/aec407</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-      <dc:creator>Ethan McKeever</dc:creator>
-      <dc:creator>Shu Yan Lau</dc:creator>
-      <dc:creator>Hang Yu</dc:creator>
-      <dc:creator>Neil J Cornish</dc:creator>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Ethan McKeever, Shu Yan Lau, Hang Yu, Neil J Cornish&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1361-6382/aec407&lt;/p&gt;&lt;p&gt;Gravitational waves from close binary white dwarfs will form the bulk of measurements obtained by the Laser Interferometer Space Antenna (LISA). Previous studies have highlighted the importance of including the effects of steady-state mass transfer in waveform models as many individually resolvable white dwarf binaries will be interacting during the LISA observation window. However, few studies have considered the effect of novae on gravitational wave observations and parameter estimations. We fill in this gap by analyzing the detectability of novae in these systems and the biases in physical parameters when these bursts are not considered. We model a nova burst as a rapid loss of mass from the accretor that suddenly shifts the gravitational wave frequency. We analytically predict the signal-to-noise ratios for direct detection of the nova and where bias from mismodeling becomes greater than the statistical uncertainty. We also consider comparison of two halves of future LISA data to detect bursts in a model agnostic way. Our work has implications for identifying and classifying individual nova events as well as constraining the galactic nova rate throughout the entire galaxy, a challenging task for optical surveys.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Quasibound states of a charged Dirac field around regular black holes</title>
-      <link>https://doi.org/10.1088/1361-6382/aec406</link>
-      <guid isPermaLink="true">https://doi.org/10.1088/1361-6382/aec406</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-      <dc:creator>Shao-Jun Zhang</dc:creator>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Shao-Jun Zhang&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1361-6382/aec406&lt;/p&gt;&lt;p&gt;Charged regular black holes can respond differently from Reissner–Nordström (RN) black holes to charged scalar perturbations, raising the question of whether their exterior structure also leaves a distinct imprint on fermionic fields, for which classical superradiant amplification is absent. We address this question by studying quasibound states of a massive charged Dirac field on the Ayón–Beato–García (ABG) regular black-hole background. We derive the separated radial equations and the leading far-field trapping condition M μ 2 − q Q ω R &amp;gt; 0 , and compute the complex spectrum in the frequency domain, with an independent check through time-domain evolution. The identical Newtonian and Coulomb tails of ABG and RN produce the same leading hydrogenic spectrum, so their real frequencies differ only through subleading corrections and full radial matching. The damping rates are much more sensitive to the near-horizon exterior structure, which affects the leakage of the fermionic cloud into the horizon. Some ABG modes live more than an order of magnitude longer than their RN counterparts despite having nearly identical real frequencies. All modes found in the explored parameter range remain damped. Thus the regular geometry changes the lifetime, rather than the leading binding energy, of the fermionic cloud without generating a Dirac superradiant instability.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Geometric distinguishability of two-source gravitational-wave signals from the extrinsic geometry of the single-source waveform manifold</title>
-      <link>https://doi.org/10.1088/1361-6382/aec405</link>
-      <guid isPermaLink="true">https://doi.org/10.1088/1361-6382/aec405</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-      <dc:creator>Cezar V Ionescu</dc:creator>
-      <dc:creator>Laurentiu Ioan Caramete</dc:creator>
-      <dc:creator>Paul-Adrian Gogîță</dc:creator>
-      <dc:creator>Ana Caramete</dc:creator>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Cezar V Ionescu, Laurentiu Ioan Caramete, Paul-Adrian Gogîță, Ana Caramete&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1361-6382/aec405&lt;/p&gt;&lt;p&gt;Overlapping gravitational-wave signals can produce strong degeneracies in which a multi-source waveform is accurately represented by a single effective source. We formulate this source-confusion problem geometrically by treating the family of single-source waveforms as an embedded manifold in the noise-weighted detector Hilbert space. We introduce the distance-to-manifold statistic, defined as the minimum residual obtained by fitting a waveform with the single-source model, and show that its squared value is directly related to the maximized likelihood difference between two-source and single-source hypotheses in the noiseless limit. For two sources with nearby parameters, perturbative minimization demonstrates that the effective single-source fit absorbs all leading tangent-space deformations. The first irreducible residual lies in the normal space of the waveform manifold and is governed by its second fundamental form. We validate our approach using a six-parameter frequency-domain inspiral model with a LISA-like time-delay-interferometry response. Direct optimization reproduces the predicted quartic scaling over the numerically resolved regime, while two-dimensional confusion-zone maps reveal strongly anisotropic distinguishability boundaries. These results establish extrinsic waveform-manifold curvature as a coordinate-independent diagnostic of local multi-source confusion and provide a practical framework for identifying parameter-space directions in which overlapping gravitational-wave sources are most difficult to resolve.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Black hole evolutions: lessons from bifurcation theory</title>
-      <link>https://doi.org/10.1088/1361-6382/aec404</link>
-      <guid isPermaLink="true">https://doi.org/10.1088/1361-6382/aec404</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <dc:creator>Ivan Booth</dc:creator>
-      <dc:creator>Graham Cox</dc:creator>
-      <dc:creator>Chiamaka Mary Okpala</dc:creator>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Ivan Booth, Graham Cox, Chiamaka Mary Okpala&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1361-6382/aec404&lt;/p&gt;&lt;p&gt;We explore the role of the stability operator in regulating the evolution of marginally outer trapped surfaces (MOTSs). In 2005, Andersson, Mars and Simon showed that if the stability operator is invertible, then the time evolution of a MOTS is unique. Here we focus on moments at which the stability operator is not invertible. Understanding MOTSs as analogous to fixed points, and the stability operator as a linearization of the system of MOTS-defining equations, bifurcation theory can be used to classify possible non-unique evolutions. MOTS pair creation/annihilation is an example of a saddle-node bifurcation but other possibilities can occur, including pitchfork and transcritical bifurcations. Analytical and numerical tools are used to identify examples of the various bifurcations in a variety of spacetimes. To help analyze those results, we define a generalized MOTS stability operator and discuss the (partial) barrier properties of unstable MOTSs. Spherically symmetric examples are given in the Reissner–Nordström–de Sitter spacetime and axisymmetric examples are studied in Reissner–Nordström and Weyl-distorted Schwarzschild. This application of bifurcation theory is very general and so applies to any theory of gravity containing MOTSs (or some generalization thereof). Possible bifurcations of those structures are constrained in any such theory in the same way.&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Özay Gürtug, S Habib Mazharimousavi&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1361-6382/aec409&lt;/p&gt;&lt;p&gt;We investigate the geometry, magnetic-field structure, and charged-particle dynamics of the Melvin-Curzon spacetime, an exact Einstein–Maxwell solution that combines the directional gravitational field of the Curzon source with the magnetic confinement of the Melvin Universe. The magnetic field has both radial and axial components, in contrast with the purely axial field of the Melvin Universe, and its axial component reverses across a distinguished surface. After deriving the first integrals and the two-dimensional effective potential, we specialize to timelike motion on the reflection-symmetric equatorial plane. The radial motion is bounded by an effective potential that diverges at large radius for every nonzero magnetic parameter. Most importantly, the condition for vanishing azimuthal velocity is governed by the nonmonotonic function X 2 exp ⁡ ( 2 / X ) and can therefore admit zero, one degenerate, or two positive stopping radii. This differs qualitatively from the pure Melvin case, in which at most one positive stopping radius exists. Proper-time integrations reveal cusped, curled, rosette-like, and precessing bounded trajectories, depending on whether none, one, or both stopping radii belong to the energetically allowed interval. The results isolate the Curzon mass deformation as the origin of the two-stopping-point structure. A simple stopping radius crossed in the interior of the allowed interval produces a genuine reversal, whereas a stopping radius reached at a radial turning point can generate a cusp without reversing the azimuthal motion.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

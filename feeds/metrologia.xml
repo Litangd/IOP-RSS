@@ -7,6 +7,54 @@
     <ttl>1440</ttl>
     <atom:link href="https://raw.githubusercontent.com/Litangd/IOP-RSS/main/feeds/metrologia.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Sub-range inconsistency bias of ITS-90 SPRT sub-ranges</title>
+      <link>https://doi.org/10.1088/1681-7575/aecad3</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/1681-7575/aecad3</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Patrick Michael Carl Rourke</dc:creator>
+      <dc:creator>Richard L Rusby</dc:creator>
+      <dc:creator>Andrea Peruzzi</dc:creator>
+      <dc:creator>Fernando Sparasci</dc:creator>
+      <dc:creator>Richmond S Wang</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Patrick Michael Carl Rourke, Richard L Rusby, Andrea Peruzzi, Fernando Sparasci, Richmond S Wang&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1681-7575/aecad3&lt;/p&gt;&lt;p&gt;Sub-range inconsistency (SRI) is a significant source of uncertainty in the calibration of Standard Platinum Resistance Thermometers (SPRTs) on the International Temperature Scale of 1990 (ITS-90). A new approach to the calculation of the intrinsic SRI bias between the ITS-90 SPRT sub-ranges is proposed, based on attributing the two widest sub-ranges (from the triple point of equilibrium hydrogen to the triple point of water, and from the freezing point of water to the freezing point of silver) the role of reference sub-ranges against which the intrinsic bias of each sub-range is computed. Following this newly proposed approach, the bias of all other ITS-90 SPRT sub-ranges is calculated, using a combined CSPRT, LSPRT and HTSPRT ensemble drawn from six data sources. Its absolute magnitude is proposed as a more meaningful estimate of the SRI uncertainty component when calibrating SPRTs in ITS-90 sub-ranges than other existing uncertainty estimates. The main cause of the calculated SRI bias between the ITS-90 SPRT sub-ranges is identified as the non-optimal reference ratio values W r, i attributed by the ITS-90 to some of the defining fixed points, and we show that, when a different set of W r, i values is used, the SRI bias can be nearly eliminated from all sub-ranges.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>CORRIGENDUM: Thermodynamic temperature of the triple point of xenon measured by refractive index gas thermometry (2020 Metrologia 57 024001)</title>
+      <link>https://doi.org/10.1088/1681-7575/aec71c</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/1681-7575/aec71c</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Patrick M C Rourke</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Patrick M C Rourke&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1681-7575/aec71c&lt;/p&gt;&lt;p&gt;In this corrigendum, equation (8) for resonator compressibility extrapolation is corrected: in the original manuscript, this equation was missing a ‘ C 0 ’ within the square brackets. The correct version of equation (8) is given below, and should be used by readers instead of that from the original manuscript. The correct equation was already used for the underlying data analysis contained in the original work, so the figures, tables and numerical results remain correct as originally published.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Transfer standard light source of spectral irradiance in the ultraviolet region based on LEDs and fluorescent dye</title>
+      <link>https://doi.org/10.1088/1681-7575/aecad1</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/1681-7575/aecad1</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Petri Kärhä</dc:creator>
+      <dc:creator>Oskari Kuittinen</dc:creator>
+      <dc:creator>Afsaneh Eghbali Yeldagermani</dc:creator>
+      <dc:creator>Aarre Viljami Kilpeläinen</dc:creator>
+      <dc:creator>Saulius Nevas</dc:creator>
+      <dc:creator>Peter Sperfeld</dc:creator>
+      <dc:creator>Julian Gröbner</dc:creator>
+      <dc:creator>Erkki Ikonen</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Petri Kärhä, Oskari Kuittinen, Afsaneh Eghbali Yeldagermani, Aarre Viljami Kilpeläinen, Saulius Nevas, Peter Sperfeld, Julian Gröbner, Erkki Ikonen&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1681-7575/aecad1&lt;/p&gt;&lt;p&gt;A solid-state light source emitting radiation in the UV region has been designed, built and tested. The source consists of an LED matrix emitting radiation at the wavelength of 277 nm and a quartz disk containing fluorescent dye (phosphor) that absorbs part of the LED radiation and re-emits it at longer wavelengths. The source can be used as a transfer standard of spectral irradiance in the wavelength range 250 nm–450 nm. The radiation emitted by the phosphor disk is slightly collimated with a plano-convex lens to reach spectral irradiance comparable to that of a 1 kW incandescent lamp of type FEL at a distance of 500 mm. The stability of the source is satisfactory. The intensity decreases by -0.03 %/h at the wavelengths corresponding to the LED peak, and by -0.11 %/h at the wavelengths emitted by the phosphor. Spatial uniformity of the produced irradiance introduces an uncertainty of the order of 0.9 %–0.2 % in spectroradiometer measurements. The estimated uncertainty of the transfer of spectral irradiance using the source, excluding scale realisation, is of the order of 1.0 %–2.3 %. The source was tested in intercomparisons demonstrating its capabilities and challenges.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>WMO Comparison for the realisation of the long-wave irradiance scale during the IPgC-IV</title>
+      <link>https://doi.org/10.1088/1681-7575/aecad2</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/1681-7575/aecad2</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Julian Gröbner</dc:creator>
+      <dc:creator>Bruce W Forgan</dc:creator>
+      <dc:creator>Michael Milner</dc:creator>
+      <dc:creator>Nozomu Ohkawara</dc:creator>
+      <dc:creator>Ibrahim Reda</dc:creator>
+      <dc:creator>Stefan Wacker</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Julian Gröbner, Bruce W Forgan, Michael Milner, Nozomu Ohkawara, Ibrahim Reda, Stefan Wacker&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1681-7575/aecad2&lt;/p&gt;&lt;p&gt;The comparison for the realisation of the long-wave irradiance scale was held in conjunction with the Fourth International Pyrgeometer&amp;amp;#xD;Comparison (IPgC-IV) from 15 August to 13 October 2025 at the Physikalisch-Meteorologisches Observatorium Davos, World Radiation Center (PMOD/WRC). 6 Infrared Integrating Sphere Radiometers (IRIS), and 6 Absolute Cavity Pyrgeometers (ACP) took part in the comparison. In total 7992 one-minute average measurements traceable to the SI were obtained on 14 nights. This resulted in Comparison Reference Values (CRV) between 216 Wm -2 and 305 Wm -2 , which represent downwelling long-wave irradiances traceable to the&amp;amp;#xD;SI, with expanded uncertainties (k=2) between 0.6 Wm -2 and 1.0 Wm -2 . The Degrees of Equivalence determined for all radiometers are consistent with their stated uncertainty budgets. The resulting CRVs were used to redefine the responsivities of the pyrgeometers making up the World Infrared Standard Group (WISG), which increased by approximately 5 % to 6 % with respect to the ones&amp;amp;#xD;currently in use. This corresponds to an increase of about 5 Wm -2 in downwelling long-wave irradiances under cloud-free conditions. The redefined WISG based on the CRVs will define a long-wave irradiance scale traceable to the SI, with expanded uncertainties between approximately 0.26 Wm -2 and 1.36 Wm -2 for overcast and cloud-free conditions respectively, significantly improving the traceability of downwelling long-wave radiation (DLR) measurements obtained with pyrgeometers.&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Enhanced ranging signal design based on binary offset carrier modulation for two-way satellite time and frequency transfer</title>
       <link>https://doi.org/10.1088/1681-7575/aec600</link>
       <guid isPermaLink="true">https://doi.org/10.1088/1681-7575/aec600</guid>
@@ -341,59 +389,6 @@
       <dc:creator>Kyle A Rogers</dc:creator>
       <dc:creator>Matthew Spidell</dc:creator>
       <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Paul A Williams, Brian J Simonds, Holger Lecher, John H Lehman, Marco López, Kyle A Rogers, Matthew Spidell&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1681-7575/ae9771&lt;/p&gt;&lt;p&gt;We have undertaken laser-power comparisons of Physikalisch-Technische Bundesanstalt and National Institute of Standards and Technology primary- and secondary-standard laser power meters spanning the range from 300 mW to 2 kW and included previous measurements to yield 18 separate comparisons. This aggregated ensemble represents seven standards covering four orders of magnitude in power using four different means of traceability to the international system of units. Each of the instrument comparisons demonstrated agreement with a degree of equivalence below the expanded uncertainties that ranged from 0.24% to 1.5%. These results are then used to test whether Type A uncertainties alone can quantify the agreement between primary and/or secondary standards that cannot be measured in head-to-head comparisons due to non-overlapping power or wavelength ranges. We conclude that this ‘virtual’ comparison approach produces comparison factors that agree to within our estimated Type A uncertainties for thermal power meters. In this case, the comparison factors disagreed by at most 0.26% which is less than our mean estimated Type A expanded uncertainty of 0.37%. However, for radiation pressure power meters, the simple measurement standard deviation does not always predict the full Type A measurement uncertainties in such virtual comparisons. In that case, we found the comparison factors disagreed by up to 1.5%, which exceeded the average Type A expanded uncertainty estimate of only 0.87%.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Passive TWSTFT: a cost-effective alternative for robust UTC(k) dissemination</title>
-      <link>https://doi.org/10.1088/1681-7575/ae9310</link>
-      <guid isPermaLink="true">https://doi.org/10.1088/1681-7575/ae9310</guid>
-      <pubDate>Wed, 12 Aug 2026 00:00:00 GMT</pubDate>
-      <dc:creator>Michael Plumaris</dc:creator>
-      <dc:creator>Tung Thai</dc:creator>
-      <dc:creator>Daniele Rovera</dc:creator>
-      <dc:creator>Luciano Iess</dc:creator>
-      <dc:creator>Dominic Dirkx</dc:creator>
-      <dc:creator>Ilaria Sesia</dc:creator>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Michael Plumaris, Tung Thai, Daniele Rovera, Luciano Iess, Dominic Dirkx, Ilaria Sesia&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1681-7575/ae9310&lt;/p&gt;&lt;p&gt;Two-way satellite time and frequency transfer (TWSTFT) is among the most accurate techniques for comparing clocks over (inter)continental baselines, exchanging bidirectional signals through a geostationary satellite—but the cost and complexity of an active (Tx &amp;amp; Rx) terminal restrict it to a handful of Coordinated Universal Time (UTC)(k) laboratories. We show that a passive, receive-only user can reach those same laboratories by reducing a one-way pseudorange for the satellite-motion, atmospheric, and equipment delays. Using active-network observations over 130 d, the satellite ephemeris is reconstructed by orbit determination (OD). A portable terminal—a commercial TV dish and a software-defined-radio receiver—was calibrated in common-clock mode at INRiM and deployed to the Côte d”Azur Observatory (OCA). Over a 40 d campaign, time transfer to three UTC(k) laboratories agreed with independent GNSS and active-TWSTFT links at the nanosecond level; despite larger short-term noise from solar-radiation-pressure and wet-tropospheric mismodelling, the overlapping Allan deviation reaches ≈ 10 − 14 at one day, matching GNSS performance. The accuracy is bounded by an ≈ 7 ns ( 1 σ ) budget, and an INRiM–OCA–INRiM closure sequence confirmed robustness to relocation and traceability to UTC(k). Passive TWSTFT thus offers a scalable, interference-resilient, and low-cost route to UTC(k) dissemination, with future work targeting automated OD for quasi-real-time operation.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>On the thermodynamic status of The Provisional Low Temperature Scale from 0.9 mK to 1 K , PLTS-2000, evaluated by primary thermometry</title>
-      <link>https://doi.org/10.1088/1681-7575/ae8e7f</link>
-      <guid isPermaLink="true">https://doi.org/10.1088/1681-7575/ae8e7f</guid>
-      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
-      <dc:creator>Jost Engert</dc:creator>
-      <dc:creator>Alexander Kirste</dc:creator>
-      <dc:creator>Gerd Wübbeler</dc:creator>
-      <dc:creator>Andrew Casey</dc:creator>
-      <dc:creator>Lev Levitin</dc:creator>
-      <dc:creator>John Saunders</dc:creator>
-      <dc:creator>Ossi Hahtela</dc:creator>
-      <dc:creator>Matthias Gramich</dc:creator>
-      <dc:creator>Joonas Peltonen</dc:creator>
-      <dc:creator>Jukka Pekola</dc:creator>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Jost Engert, Alexander Kirste, Gerd Wübbeler, Andrew Casey, Lev Levitin, John Saunders, Ossi Hahtela, Matthias Gramich, Joonas Peltonen, Jukka Pekola&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1681-7575/ae8e7f&lt;/p&gt;&lt;p&gt;In this paper we present a new evaluation of the thermodynamic status of The Provisional Low Temperature Scale from 0.9 mK to 1 K (PLTS-2000) based on comparison measurements with different primary thermometers. The evaluation includes new experimental data for the ultra-low temperature range down to 0.9 mK as well as data already published for the higher temperature range up to 0.7 K. In our data the PLTS-2000 agrees with thermodynamic temperature better than 0.33% from 1 K down to about 3 mK. Below 3 mK, PLTS-2000 is systematically higher than thermodynamic temperature with a deviation of 1% at 1.72 mK, which grows up to about 3.84% at 0.902 mK. A polynomial fit is given for the deviation of PLTS-2000 from thermodynamic temperature for the whole temperature range of the PLTS-2000. All data on which the current evaluation is based are provided in appendices. As the PLTS-2000 is thermodynamically correct better than 1% over almost its whole definition range, it is justified to consider the PLTS-2000 as a validated temperature scale and remove its provisional status.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>TT(BIPM): its realization and use as a reference timescale</title>
-      <link>https://doi.org/10.1088/1681-7575/ae8c45</link>
-      <guid isPermaLink="true">https://doi.org/10.1088/1681-7575/ae8c45</guid>
-      <pubDate>Wed, 12 Aug 2026 00:00:00 GMT</pubDate>
-      <dc:creator>Gérard Petit</dc:creator>
-      <dc:creator>Gianna Panfilo</dc:creator>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Gérard Petit, Gianna Panfilo&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1681-7575/ae8c45&lt;/p&gt;&lt;p&gt;The BIPM has computed and published a realization of Terrestrial Time, named TT(BIPM), since 1987 and has formalized its yearly publication since 2005. We review the history of this computation and detail the algorithm and the operational parameters along with their evolution over the years. We emphasize the evolution in the frequency accuracy of TT(BIPM) obtained from the uncertainty of the monthly estimates of a frequency comparison to all available evaluations of primary and secondary frequency standards (PSFS). We show how TT(BIPM) aims at providing the best realization of TT over the long term and detail some applications of using TT(BIPM) as a reference timescale e.g. for pulsar analysis, for evaluating TAI or for estimating the performance of PSFS. Finally we provide some directions to acheive further improvements in the years to come.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Primary calibration of hydrophones in the frequency range 100 kHz to 60 Mhz</title>
-      <link>https://doi.org/10.1088/1681-7575/ae8bb6</link>
-      <guid isPermaLink="true">https://doi.org/10.1088/1681-7575/ae8bb6</guid>
-      <pubDate>Tue, 08 Sep 2026 00:00:00 GMT</pubDate>
-      <dc:creator>Christopher R Fury</dc:creator>
-      <dc:creator>Raphaela de Melo Baesso</dc:creator>
-      <dc:creator>Srinath Rajagopal</dc:creator>
-      <dc:creator>Bajram Zeqiri</dc:creator>
-      <dc:creator>Ben Ford</dc:creator>
-      <dc:creator>Justin Ablitt</dc:creator>
-      <dc:creator>Stephen P Robinson</dc:creator>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Christopher R Fury, Raphaela de Melo Baesso, Srinath Rajagopal, Bajram Zeqiri, Ben Ford, Justin Ablitt, Stephen P Robinson&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/1681-7575/ae8bb6&lt;/p&gt;&lt;p&gt;Acoustic pressure determined in water is a critical parameter for many applications of underwater acoustics (UW) and medical ultrasound (US). These areas cover diverse drivers, from the need to measure ocean acoustics in support of noise pollution regulation, to the acoustic output of diagnostic and therapeutic medical equipment to ensure safe clinical exposure levels. Within the metrology community, one of the lowest uncertainty primary realisations of the relevant unit, the acoustic Pascal, has been through optical interferometry. Here, an optical interferometer was used to probe picometre displacements of a thin, quasi-acoustically transparent, membrane suspended within acoustic fields to measure the acoustic Pascal at a specific spatial location. At the UK National Physical Laboratory, this SI unit is realised and disseminated to the user community through secondary calibration of user hydrophones. This manuscript describes a new realisation of the acoustic Pascal built around a commercial optical heterodyne-type vibrometer which allows limitations of the previous homodyne realisations to be overcome. These limitations included: sensitivity to external vibration, limited linear dynamic range and the need to individually calibrate multiple onboard electronics, including frequency response of the photodiodes. We demonstrate continuity in the realisation of the acoustic Pascal and hydrophone calibrations, with good agreement over a variety of hydrophone types. The new interferometer has shown good agreement with the previous optical primary standards, with free-field reciprocity, current secondary standard disseminations, and the key comparison reference values derived for hydrophones used in International Committee for Weights and Measures key comparisons spanning both UW and US frequency ranges. A novel aspect of the work is the improvement in hydrophone calibration uncertainties at high frequencies through the application of spatially broad acoustic fields using acoustic signals generated by finite amplitude distortion. Hydrophone calibration uncertainty budgets are presented demonstrating uncertainties which vary from 9.41% at 100 kHz to 14.03% at 60 MHz ( k = 2).&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
