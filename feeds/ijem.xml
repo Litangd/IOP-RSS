@@ -7,6 +7,39 @@
     <ttl>1440</ttl>
     <atom:link href="https://raw.githubusercontent.com/Litangd/IOP-RSS/main/feeds/ijem.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Robust high- Q acoustic sensing enabled by zero-index-media-induced bound states in the continuum</title>
+      <link>https://doi.org/10.1088/2631-7990/aec8d4</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/2631-7990/aec8d4</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Chen Shao</dc:creator>
+      <dc:creator>Chuanhao Ge</dc:creator>
+      <dc:creator>Chen Liu</dc:creator>
+      <dc:creator>Ruizhi Dong</dc:creator>
+      <dc:creator>Lujun Huang</dc:creator>
+      <dc:creator>Yong Li</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Chen Shao, Chuanhao Ge, Chen Liu, Ruizhi Dong, Lujun Huang, Yong Li&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/2631-7990/aec8d4&lt;/p&gt;&lt;p&gt;Bound states in the continuum (BICs) are localized modes embedded within the radiation continua while remaining decoupled from outgoing waves, representing an extreme wave-localization phenomenon. Existing realizations usually rely on delicate geometric tuning, rendering their strong confinement highly sensitive to structural perturbations. Here, we experimentally demonstrate acoustic BICs induced by zero-index media (ZIM). In the zero-index regime, vanishing phase accumulation removes the separation-dependent interference condition that constrains conventional Fabry–Pérot BICs. We derive the corresponding radiation-amplitude cancellation criterion and show that departing from the ideal zero-index condition produces quasi-bound states in the continuum (QBICs) with finite radiative linewidths. We further design a low-loss ZIM based on coupled Helmholtz resonators and experimentally observe the characteristic resonance suppression and position-robust high- Q localization associated with the ZIM-induced BIC limit. By converting the localized acoustic response into a light-emitting diode (LED)-based visual output, we further demonstrate visual monitoring of positional perturbations and temperature-dependent resonance shifts. These results establish ZIM-induced BICs as a practical route toward robust acoustic localization and compact sensing devices.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Deep sub-diffraction gigapixel parallel laser direct writing enabled by compensated angle-leveraged microsphere lithography</title>
+      <link>https://doi.org/10.1088/2631-7990/aec8d3</link>
+      <guid isPermaLink="true">https://doi.org/10.1088/2631-7990/aec8d3</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Zelin Chen</dc:creator>
+      <dc:creator>Kaiwen Ding</dc:creator>
+      <dc:creator>Zhiwen Gao</dc:creator>
+      <dc:creator>Kewen Pan</dc:creator>
+      <dc:creator>Xianjun Huang</dc:creator>
+      <dc:creator>Jiang Yu</dc:creator>
+      <dc:creator>Xiwen Lu</dc:creator>
+      <dc:creator>Honghua Fang</dc:creator>
+      <dc:creator>Sumei Wang</dc:creator>
+      <dc:creator>Dongfeng Qi</dc:creator>
+      <dc:creator>Yinzhou Yan</dc:creator>
+      <dc:creator>Wei Guo</dc:creator>
+      <dc:creator>Lin Li</dc:creator>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Zelin Chen, Kaiwen Ding, Zhiwen Gao, Kewen Pan, Xianjun Huang, Jiang Yu, Xiwen Lu, Honghua Fang, Sumei Wang, Dongfeng Qi, Yinzhou Yan, Wei Guo, Lin Li&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/2631-7990/aec8d3&lt;/p&gt;&lt;p&gt;The trade-off in resolution, throughput and fabrication efficiency blocks traditional laser nanomanufacturing strategies, e.g., direct writing, interference lithography, and laser-induced self-assembly, for scalable metasurface fabrication. Microsphere arrays have emerged as a powerful route for highly efficient parallel nanopatterning by generating billions of sub-diffraction focused spots in response to the incident optical wavefront. Leveraging the incident angle provides a straightforward strategy to steer these focused spots across the substrate, enabling programmable maskless parallel writing of designed periodic nanostructures. Unfortunately, spherical-aberration-induced curved localized near-field focus in microsphere lenses is inherently mismatched with the requirements of planar lithography, causing peak-intensity attenuation, focal-footprint broadening and pulse-accumulation deviation, thereby reducing fabrication precision. Here, we develop a compensated angle-leveraged microsphere lithography platform (CALML) for gigapixel parallel laser direct writing. CALML integrates microsphere-array parallel focusing, angle-leveraged steering control, and parameter compensation into a manufacturing framework. It can achieve deep sub-diffraction nanopatterning over 100 cm 2 , compatible with microsphere diameters ranging from 1.5 to 10 μm. A process-parameter optimization protocol is further established to guide compensation-controlled uniform fabrication. The nanofabrication performance is validated from simple trajectory-level 1D/2D structures to complex topology-level triskelion geometries, demonstrating outstanding pattern homogeneity. This work provides new opportunities for cost-effective and scalable metasurface manufacturing.&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Extreme Manufacturing in Thermally Drawn Multimaterial Fibers: From Mechanisms to Functionalities</title>
       <link>https://doi.org/10.1088/2631-7990/aecd4d</link>
       <guid isPermaLink="true">https://doi.org/10.1088/2631-7990/aecd4d</guid>
@@ -423,40 +456,6 @@
       <dc:creator>Peng Li</dc:creator>
       <dc:creator>Yongbing Li</dc:creator>
       <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Licheng Sun, Huihong Liu, Jiaxun Li, Yidi Wu, Zexi Wu, Hui Huang, Chun Cheng, Xiangming Wu, Weiren Zhu, Gaoqiang Chen, Peng Li, Yongbing Li&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/2631-7990/aebb75&lt;/p&gt;&lt;p&gt;The continuously increasing flight speed is the relentless pursuit of the high-speed aircraft (HSA). However, the weak bonding between metals and thermosets in HSA antennas, which are susceptible to peeling and detachment, strongly limits their capacity to bear high-speed thermal-vibrational loads. Accordingly, we pose the question that whether a multiscale interfacial interconnection strategy can provide a high-strength manufacturing solution for this hard-to-weld material combination characterized by vast physicochemical disparities. Herein, using a novel solid-state additive manufacturing (AM) strategy termed screw extrusion–plasticizing friction stir deposition (SEFSD) that allows direct metallization on thermosets substrates, we successfully achieved a multiscale-interconnected metallized thermoset comprising macroscale interlocking, microscale anchoring and nanoscale chemical bonding at the Zn/polyimide (PI) interface. We elucidated the friction-stir-driven in-situ formation mechanisms for connections at each scale and demonstrated that the composite load-bearing effect yields a lap-shear strength of (26.73 ± 2.14) MPa, remarkably surpassing the existing methods. Furthermore, the “integrated forming and joining” nature of this solid-state AM strategy highlights its great potential for fabricating robust, conformal hybrid components for advanced antennas and other related applications.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Spatiotemporal ion flux rectification via femtosecond laser-structured biomimetic shark-skin current collectors for high-performance anode-free zinc batteries</title>
-      <link>https://doi.org/10.1088/2631-7990/aebb06</link>
-      <guid isPermaLink="true">https://doi.org/10.1088/2631-7990/aebb06</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-      <dc:creator>Wei Zeng</dc:creator>
-      <dc:creator>Jiaqiang Tian</dc:creator>
-      <dc:creator>Yuan Tao</dc:creator>
-      <dc:creator>Hao Wu</dc:creator>
-      <dc:creator>Bowen Chen</dc:creator>
-      <dc:creator>Dong Wu</dc:creator>
-      <dc:creator>Yanlei Hu</dc:creator>
-      <dc:creator>Jiaru Chu</dc:creator>
-      <dc:creator>Tianhong Pan</dc:creator>
-      <dc:creator>Jiawen Li</dc:creator>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Wei Zeng, Jiaqiang Tian, Yuan Tao, Hao Wu, Bowen Chen, Dong Wu, Yanlei Hu, Jiaru Chu, Tianhong Pan, Jiawen Li&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/2631-7990/aebb06&lt;/p&gt;&lt;p&gt;Anode-free zinc metal batteries (AFZMBs) offer exceptional energy density but suffer from poor reversibility caused by dendrite growth and parasitic reactions. Conventional 3D current collectors and interfacial coatings are often plagued by weak adhesion and poor scalability. Herein, a monolithic biomimetic shark-skin-patterned copper electrode (Bio-Cu) featuring hierarchical microgrooves is fabricated via femtosecond laser ablation. This non-thermal subtractive manufacturing mitigates native surface defects and exposes a clean architecture that facilitates intimate electrolyte wetting and homogenizes interfacial ion flux. Mechanistically, the Bio-Cu electrode synergistically regulates 3D Zn 2+ transport kinetics and interfacial electric fields. This favors compact Zn deposition with an enhanced Zn(002) orientation, thereby suppressing dendrite formation. Consequently, the Bio-Cu||Zn asymmetric cell delivers a lifespan exceeding 8 000 cycles at 10 mA·cm −2 with a 99.898% Coulombic efficiency. Notably, robust reversibility is maintained even under the stringent condition of 20 mA·cm −2 at a high areal capacity of 10 mAh·cm −2 . The Bio-Cu||Zn x MnO 2 anode-free full cell retains 80% capacity after 800 cycles at 1 A·g −1 , and the assembled pouch cells reliably power an LED display screen. Furthermore, this work demonstrates that scalable biomimetic interface engineering provides a promising route for advancing high-energy-density metal batteries toward practical operation.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Broadband geometric phase within topological complementary pairs for reconfigurable acoustic metalens</title>
-      <link>https://doi.org/10.1088/2631-7990/aebac7</link>
-      <guid isPermaLink="true">https://doi.org/10.1088/2631-7990/aebac7</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
-      <dc:creator>Xiujie Qian</dc:creator>
-      <dc:creator>Hanwen Zhang</dc:creator>
-      <dc:creator>Chengcheng Fu</dc:creator>
-      <dc:creator>Chuanjie Hu</dc:creator>
-      <dc:creator>Xiao Li</dc:creator>
-      <dc:creator>Changdong Chen</dc:creator>
-      <dc:creator>Yaoyao Shi</dc:creator>
-      <dc:creator>Youwen Liu</dc:creator>
-      <dc:creator>Chenkai Liu</dc:creator>
-      <dc:creator>Yangyang Fu</dc:creator>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Xiujie Qian, Hanwen Zhang, Chengcheng Fu, Chuanjie Hu, Xiao Li, Changdong Chen, Yaoyao Shi, Youwen Liu, Chenkai Liu, Yangyang Fu&lt;/p&gt;&lt;p&gt;&lt;b&gt;DOI:&lt;/b&gt; 10.1088/2631-7990/aebac7&lt;/p&gt;&lt;p&gt;Geometric phase, arising from the cyclic evolution of orbital angular momentum (OAM) transformation, provides an effective phase manipulation mechanism for acoustic wavefront control. However, the potential of this geometric phase for broadband applications is largely unexplored, limiting the development of acoustic device applications. Here, we reveal the broadband mechanism of geometric phase generated by twisted topological complementarity pairs (TCPs) and demonstrate its capability to enable reconfigurable broadband metasurfaces. We find that the phase resolution ( ) within the TCP structure serves as a key control parameter, increasing it significantly enhances the operational bandwidth, as experimentally verified with a maximum bandwidth of approximately 1 800 Hz. Leveraging this broadband response of the geometric phase, we design and fabricate an acoustic geometric-phase metalens utilizing a TCP array, which exhibits versatile focusing functionalities, including on/off-axis focusing, needle-like focusing, and double-point focusing. This reconfigurable metalens with high-efficiency performance is observed across a wide frequency range. By decoupling functional reconfigurability from structural complexity, our work establishes a reliable manufacturing route for smart acoustic systems with a broadband response of the geometric phase, demonstrating promising application potential for extreme environments.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
